@@ -1,16 +1,16 @@
-import { MatchHeader, MatchPlayers } from '@/features/arena/MatchSurface';
-import React, { useEffect, useState } from "react";
-import type { Stone } from "./utils/rules";
-import {
-  createInitialState,
-  applyMove,
-  type GoState,
-} from "./engine/goEngine";
+import { MatchHeader,MatchPlayers } from '@/features/arena/MatchSurface';
 import { goRegions } from '@/features/arena/placement-model';
+import { useEffect,useState } from "react";
+import {
+applyMove,
+createInitialState,
+type GoState,
+} from "./engine/goEngine";
+import type { Stone } from "./utils/rules";
 
-import { GoBoard } from "./components/GoBoard";
-import { PopupModal } from "@/games/go/components/PopupModal";
 import { useSocket } from "@/context/SocketProvider";
+import { PopupModal } from "@/games/go/components/PopupModal";
+import { GoBoard } from "./components/GoBoard";
 
 const SIZE = 19;
 
@@ -36,8 +36,7 @@ export default function GoGame({ onExit }: { onExit: () => void }) {
   const [roomId, setRoomId] = useState("");
   const [playerColor, setPlayerColor] =
     useState<Exclude<Stone, null>>("black");
-  const [roomList, setRoomList] = useState<any[]>([]);
-  const [newRoomName, setNewRoomName] = useState("");
+  const [, setRoomList] = useState<any[]>([]);
 
   // ================= UI =================
   const [popup, setPopup] = useState<any>({ type: null });

@@ -17,3 +17,7 @@ for (const [game, path] of Object.entries(ruleSources)) {
   const output = `// Generated from ${path}. SHA256: ${hash}\n` + stripTypeScriptTypes(text, { mode: 'strip' });
   if (!existsSync(target) || readFileSync(target, 'utf8') !== output) writeFileSync(target, output);
 }
+const rulebook = new URL('../../ui_chess/src/features/arena/rulebook.ts', import.meta.url);
+const rulebookTarget = new URL('./rules/rulebook.js', import.meta.url);
+if (existsSync(rulebook)) writeFileSync(rulebookTarget, '// Generated from the shared rulebook.\n' + stripTypeScriptTypes(readFileSync(rulebook, 'utf8'), { mode: 'strip' }));
+else if (!existsSync(rulebookTarget)) throw Error('Missing published rulebook');

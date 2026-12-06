@@ -10,11 +10,16 @@ import { initGameMaintenance, assertGameAvailable } from './game-maintenance.js'
 import { initPromotions } from './promotions.js';
 import { initWalletAdjustments } from './wallet-adjustments.js';
 import { initTopupEvents } from './topup-events.js';
+import { RULEBOOK, RULESET_VERSION } from './rules/rulebook.js';
+import { newClock, chargeClock, switchClock, clockExpired } from './clocks.js';
+import { initAccounts,recordSession,touchSession } from './accounts.js';
+import { initPlayerHistory,recordFrame } from './player-history.js';
 
 const fail = message => { throw Error(message); };
 const hash = token => createHash('sha256').update(token).digest('hex');
 export class ArenaStore {
-  constructor(path) {
+  constructor(path, options = {}) {
+    this.now = options.now ?? Date.now;
     this.databasePath = path;
     if (path !== ':memory:') mkdirSync(dirname(path), { recursive: true });
     this.db = new DatabaseSync(path);
@@ -31,6 +36,8 @@ export class ArenaStore {
     initPromotions(this);
     initWalletAdjustments(this);
     initTopupEvents(this);
+    initAccounts(this);
+    initPlayerHistory(this);
   }
   transaction(fn) { this.db.exec('BEGIN IMMEDIATE'); try { const result = fn(); this.db.exec('COMMIT'); return result; } catch (e) { this.db.exec('ROLLBACK'); throw e; } }
   publicUser(id) {
@@ -63,11 +70,13 @@ export class ArenaStore {
     const token = randomBytes(32).toString('hex');
     this.db.prepare('DELETE FROM sessions WHERE expires<?').run(Date.now());
     this.db.prepare('INSERT INTO sessions VALUES(?,?,?)').run(hash(token), id, Date.now() + 7 * 86400000);
+    recordSession(this,token);
     return { token, user: this.publicUser(id) };
   }
   authenticate(token) {
     if (typeof token !== 'string' || token.length !== 64) return null;
     const row = this.db.prepare('SELECT user_id FROM sessions WHERE token=? AND expires>?').get(hash(token), Date.now());
+    if(row)touchSession(this,token);
     return row ? this.publicUser(row.user_id) : null;
   }
   logout(token) { if (token) this.db.prepare('DELETE FROM sessions WHERE token=?').run(hash(token)); }
@@ -95,12 +104,13 @@ export class ArenaStore {
   allMatches() { return this.db.prepare('SELECT data FROM matches ORDER BY rowid DESC').all().map(r => JSON.parse(r.data)); }
   activeMatch(id) { return this.allMatches().find(m => ['waiting', 'playing'].includes(m.status) && m.players.some(p => p.id === id)); }
   match(id) { const r = this.db.prepare('SELECT data FROM matches WHERE id=?').get(id); if (!r) fail('Bàn không tồn tại.'); return JSON.parse(r.data); }
-  save(m) { this.db.prepare('INSERT INTO matches VALUES(?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data').run(m.id, JSON.stringify(m)); syncMatch(this, m); return m; }
-  create(id, { name, game, stake, size, puzzle }) {
+  save(m,kind='state',actor=null) { this.db.prepare('INSERT INTO matches VALUES(?,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data').run(m.id, JSON.stringify(m)); syncMatch(this, m);recordFrame(this,m,kind,actor);return m; }
+  create(id, { name, game, stake, size, puzzle, clockControl = '10+0' }) {
     if (typeof name !== 'string' || !name.trim() || name.trim().length > 40) fail('Tên bàn cần từ 1 đến 40 ký tự.');
     if (!Number.isSafeInteger(stake) || stake < 0 || stake > 100000) fail('Mức cược cần là số nguyên từ 0 đến 100.000 xu.');
     if (game === 'cothe' && stake !== 0) fail('Cờ thế online là bàn luyện tập 0 xu vì hai bên có mục tiêu khác nhau.');
     const state = initialState(game, size, puzzle);
+    const clock = newClock(clockControl);
     return this.transaction(() => {
       if (this.activeMatch(id)) fail('Bạn đang ở một bàn khác.');
       assertGameAvailable(this, game);
@@ -108,7 +118,7 @@ export class ArenaStore {
       if (this.publicUser(id).balance < stake) fail('Không đủ xu tạo bàn.');
       if (this.allMatches().filter(m => m.status === 'waiting').length >= 100) fail('Sảnh đang đầy.');
       const u = this.publicUser(id);
-      return this.save({ id: randomUUID(), name: name.trim(), game, stake, state, wallet_mode: walletMode(this), version: 0, status: 'waiting', players: [{ id, username: u.username }], drawOffer: null, result: null, created: Date.now() });
+      return this.save({ id: randomUUID(), name: name.trim(), game, stake, state, clock, rules: { version: RULESET_VERSION, entry: RULEBOOK.find(rule => rule.id === game) }, wallet_mode: walletMode(this), version: 0, status: 'waiting', players: [{ id, username: u.username }], drawOffer: null, result: null, created: Date.now() });
     });
   }
   join(id, matchId) {
@@ -124,11 +134,12 @@ export class ArenaStore {
       // Both holds and the transition to playing are committed together.
       for (const p of m.players) if (m.stake) this.credit(p.id, -m.stake, 'stake_hold', m.id, null, m.wallet_mode ?? 'demo');
       if (m.state.native?.players) m.state.native.players.forEach((player, i) => { player.name = m.players[i].username; player.bot = false; });
-      m.status = 'playing'; m.version++; m.started = Date.now(); return this.save(m);
+      m.status = 'playing'; m.version++; m.started = Date.now(); if(m.clock)m.clock.activeSince=this.now(); return this.save(m);
     });
   }
   finish(m, winner, reason) {
     if (m.status !== 'playing') fail('Ván đã kết thúc.');
+    chargeClock(m,this.now());if(m.clock)m.clock.activeSince=null;
     if (m.stake) {
       if (winner === -1) for (const p of m.players) this.credit(p.id, m.stake, 'stake_refund', m.id, null, m.wallet_mode ?? 'demo');
       else this.credit(m.players[winner].id, m.stake * 2, 'win_payout', m.id, null, m.wallet_mode ?? 'demo');
@@ -141,6 +152,7 @@ export class ArenaStore {
       if (seat < 0) fail('Bạn không thuộc bàn này.');
       if (m.status !== 'playing') fail('Bàn chưa bắt đầu hoặc đã kết thúc.');
       if (action.version !== m.version) fail('Bàn vừa thay đổi. Hãy thử lại.');
+      if(clockExpired(m,this.now())){this.finish(m,1-m.state.turn,'Hết thời gian');m.version++;return this.save(m);}
       if (action.type === 'resign') this.finish(m, 1 - seat, 'Đối phương đầu hàng');
       else if (action.type === 'draw-offer') { if (m.drawOffer !== null) fail('Đang có đề nghị hòa.'); m.drawOffer = seat; }
       else if (action.type === 'draw-accept' || action.type === 'draw-reject') {
@@ -148,10 +160,12 @@ export class ArenaStore {
         if (action.type === 'draw-accept') this.finish(m, -1, 'Hai bên đồng ý hòa'); else m.drawOffer = null;
       } else if (action.type === 'move') {
         if (m.state.turn !== seat) fail('Chưa đến lượt bạn.');
+        chargeClock(m,this.now());
         const next = applyGameMove(m.game, m.state, action); m.state = next.state; m.drawOffer = null;
+        if(next.winner===null)switchClock(m,seat);
         if (next.winner !== null) this.finish(m, next.winner, next.reason);
       } else fail('Thao tác không hợp lệ.');
-      m.version++; return this.save(m);
+      m.version++; return this.save(m,action.type==='move'?(action.op??(action.pass?'pass':'move')):action.type,id);
     });
   }
   cancel(id, matchId) {
@@ -166,6 +180,10 @@ export class ArenaStore {
       const m = this.match(matchId); if (m.status !== 'playing') return m;
       this.finish(m, winner, winner === -1 ? 'Cả hai mất kết nối · hoàn cược' : 'Đối phương mất kết nối quá 60 giây'); m.version++; return this.save(m);
     });
+  }
+  expireClock(matchId) {
+    if(!clockExpired(this.match(matchId),this.now()))return false;
+    return this.transaction(()=>{const m=this.match(matchId);if(!clockExpired(m,this.now()))return false;this.finish(m,1-m.state.turn,'Hết thời gian');m.version++;this.save(m);return true;});
   }
   close() { this.db.close(); }
 }

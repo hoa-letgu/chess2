@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "files": 11,
+  "images": 1,
+  "screenshots": 6,
+  "method": "Node filesystem and manifest checks. Original Python audit unavailable: no installed Python runtime."
+}

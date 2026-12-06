@@ -1,27 +1,16 @@
 // src/games/go/utils/liberties.ts
-import type { Board, Stone } from "./rules";
-
-const DIRS = [
-  [1, 0],
-  [-1, 0],
-  [0, 1],
-  [0, -1],
-];
+import type { Board,Stone } from "./rules";
 
 export type GroupInfo = {
   stones: [number, number][];
   liberties: number;
 };
 
-export function getGroup(
-  board: Board,
-  r: number,
-  c: number
-): { stones: [number, number][], liberties: number } {
+export function getGroup(board:Board,r:number,c:number,externalVisited?:Set<string>): { stones: [number, number][], liberties: number } {
   const color = board[r][c];
   if (!color) return { stones: [], liberties: 0 };
 
-  const visited = new Set<string>();
+  const visited = externalVisited??new Set<string>();
   const liberties = new Set<string>();
   const stack = [[r, c]];
   const stones: [number, number][] = [];
@@ -35,6 +24,7 @@ export function getGroup(
 
     for (const [dx, dy] of [[1,0],[-1,0],[0,1],[0,-1]]) {
       const nx = x + dx, ny = y + dy;
+      if(nx<0||ny<0||nx>=board.length||ny>=board[0].length)continue;
       if (!board[nx]?.[ny]) {
         liberties.add(`${nx},${ny}`);
       } else if (board[nx][ny] === color) {

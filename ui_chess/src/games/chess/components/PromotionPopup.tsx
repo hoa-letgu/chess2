@@ -1,6 +1,5 @@
 // src/games/chess/components/PromotionPopup.tsx
-import React from "react";
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { Dialog,DialogContent,DialogHeader,DialogTitle } from "@/components/ui/dialog";
 import { PIECE_IMG } from "@/games/chess/utils/pieces";
 
 type PromotionPopupProps = {

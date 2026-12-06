@@ -1,0 +1,10 @@
+locator.click: Timeout 7000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Đăng nhập', exact: true })
+
+    at C:\Users\hoale\Downloads\chess_ui_shacn\chess2\qa\2026-12-01\auth.cjs:2:942 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Đăng nhập', exact: true })"
+  ],
+  name: 'TimeoutError'
+}

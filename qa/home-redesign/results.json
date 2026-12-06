@@ -1,0 +1,209 @@
+{
+  "checks": [
+    {
+      "name": "13 available games",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 1440",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 1440",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 1440",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 1024",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 1024",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 1024",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 820",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 820",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 820",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 768",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 768",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 768",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 390",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 390",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 390",
+      "pass": true
+    },
+    {
+      "name": "No horizontal overflow at 320",
+      "pass": true
+    },
+    {
+      "name": "44px controls at 320",
+      "pass": true
+    },
+    {
+      "name": "Account button reachable at 320",
+      "pass": true
+    },
+    {
+      "name": "Vietnamese accent-insensitive search",
+      "pass": true
+    },
+    {
+      "name": "Search reflected in URL",
+      "pass": true
+    },
+    {
+      "name": "Empty search state",
+      "pass": true
+    },
+    {
+      "name": "Category Chiến thuật",
+      "pass": true
+    },
+    {
+      "name": "Category Dân gian Việt",
+      "pass": true
+    },
+    {
+      "name": "Category Giải trí",
+      "pass": true
+    },
+    {
+      "name": "Category Tất cả",
+      "pass": true
+    },
+    {
+      "name": "Favorite action does not open game dialog",
+      "pass": true
+    },
+    {
+      "name": "Favorites filter",
+      "pass": true
+    },
+    {
+      "name": "Favorites persist across reload",
+      "pass": true
+    },
+    {
+      "name": "Empty favorites state",
+      "pass": true
+    },
+    {
+      "name": "Cờ vua: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ tướng: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ vây: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ caro: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ cá ngựa: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Ô ăn quan: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ chém: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ úp: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ tỷ phú: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Shogi: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ Đam: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Othello: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Cờ thế: bot and online entries",
+      "pass": true
+    },
+    {
+      "name": "Practice navigation opens game directly",
+      "pass": true
+    },
+    {
+      "name": "Online navigation opens room lobby",
+      "pass": true
+    },
+    {
+      "name": "Mobile account and wallet entry",
+      "pass": true
+    },
+    {
+      "name": "Admin login entry preserved",
+      "pass": true
+    },
+    {
+      "name": "Skip link first in keyboard order",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion supported",
+      "pass": true
+    },
+    {
+      "name": "No broken images",
+      "pass": true
+    },
+    {
+      "name": "No application runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

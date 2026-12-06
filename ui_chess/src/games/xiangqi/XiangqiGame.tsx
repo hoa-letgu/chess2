@@ -1,36 +1,36 @@
 import { BOT_PRESETS } from '@/features/arena/bot-presets';
 import { MatchHeader } from '@/features/arena/MatchSurface';
+import type { LegacyRoom,PopupState } from '@/games/common/ui-types';
 //src\games\xiangqi\XiangqiGame.tsx
-import React, { useState, useEffect } from "react";
-import "./xiangqi-offline.css";
-import { XiangqiBoard } from "./components/XiangqiBoard";
-import { useXiangqiMove } from "./hooks/useXiangqiMove";
-import { useXiangqiBot } from "./hooks/useXiangqiBot";
 import { useSocket } from "@/context/SocketProvider";
+import React,{ useEffect,useState } from "react";
+import { XiangqiBoard } from "./components/XiangqiBoard";
+import { useXiangqiBot } from "./hooks/useXiangqiBot";
+import { useXiangqiMove } from "./hooks/useXiangqiMove";
 import { initialBoard } from "./utils/initialBoard";
-import { squareToCoord, generateAllMoves } from "./utils/rules";
 import { isInCheck } from "./utils/isInCheck";
+import { generateAllMoves,squareToCoord } from "./utils/rules";
 import { boardToKey } from "./utils/xiangqiBotEngine";
+import "./xiangqi-offline.css";
 //src/games/xiangqi/XiangqiGame.tsx
 import type { XiangqiPieceKey } from "./utils/pieces";
 
 import { PopupModal } from "@/games/chess/components/PopupModal";
-import { boardToFen, fenToBoard } from "./utils/xfengenerator";
-import { showSuccess, showError,showLoading,dismissToast } from "@/games/common/toast";
-type Side = "red" | "black";
+import { dismissToast,showError,showLoading,showSuccess } from "@/games/common/toast";
+import { boardToFen,fenToBoard } from "./utils/xfengenerator";
 
 export default function XiangqiGame() {
   const socket = useSocket();
   const [board, setBoard] = useState(initialBoard);
   const [turn, setTurn] = useState<Side>("red");
 
-  const [mode, setMode] = useState<GameMode>("bot");
+  const [mode, setMode] = useState<'bot'|'online'>("bot");
   const botSide: Side = "black";
 
   type Seat = "red" | "black" | "spectator" | null;
 
 const [onlineSeat, setOnlineSeat] = useState<Seat>(null);
-const [fen, setFen] = useState<string>(() => boardToFen(initialBoard, "red"));
+const [, setFen] = useState<string>(() => boardToFen(initialBoard, "red"));
 
   const [botThinking, setBotThinking] = useState(false);
 const [drawToastId, setDrawToastId] = useState<string | number | null>(null);
@@ -39,16 +39,14 @@ const [drawToastId, setDrawToastId] = useState<string | number | null>(null);
   const [checkStatus, setCheckStatus] = useState<string>("");
   const [gameResult, setGameResult] = useState<string>("");
 
-  const [roomList, setRoomList] = useState([]);
-  const [newRoomName, setNewRoomName] = useState("");
+  const [, setRoomList] = useState<LegacyRoom[]>([]);
   const [roomId, setRoomId] = useState("");
-  const [connected, setConnected] = useState(false);
   const gameEndedRef = React.useRef(false);
   const [gameOver, setGameOver] = useState(false);
 
 
   // ============ UNDO / REDO HISTORY ============
-  const [history, setHistory] = useState([
+  const [history, setHistory] = useState<{board:(XiangqiPieceKey|null|'')[][];turn:Side;lastMove:{from:string;to:string}|null}[]>([
     { board: initialBoard, turn: "red", lastMove: null }
   ]);
 
@@ -57,7 +55,7 @@ const [drawToastId, setDrawToastId] = useState<string | number | null>(null);
 const [viewSide, setViewSide] = useState<Side>("red");
 
 
-    const [popup, setPopup] = useState({
+    const [popup, setPopup] = useState<PopupState>({
     type: null,
     message: "",
     onAccept: null,
@@ -85,7 +83,7 @@ const [viewSide, setViewSide] = useState<Side>("red");
   // ============================================
   // SAFE SET BOARD
   // ============================================
-  function safeSetBoard(b) {
+  function safeSetBoard(b:(XiangqiPieceKey|null|'')[][]) {
     if (!Array.isArray(b) || b.length !== 10) {
       console.error("Invalid board!", b);
       return;
@@ -96,7 +94,7 @@ const [viewSide, setViewSide] = useState<Side>("red");
         return;
       }
     }
-    setBoard(b);
+    setBoard(b.map(row=>row.map(cell=>cell||null)));
   }
 
   function isValidBoard(b: any): b is (XiangqiPieceKey | null | "")[][] {
@@ -126,23 +124,6 @@ const handleUndo = () => {
     return newIndex;
   });
 };
- const resetBoardState = () => {
-  const board = initialBoard;
-
-  setBoard(board);
-  setTurn("red");
-
-  setViewSide("red"); // ⭐ CHỈ RESET KHI THỰC SỰ CHƠI BOT
-
-  setHistory([{ board, turn: "red", lastMove: null }]);
-  setHistoryIndex(0);
-  setHistoryKeys([boardToKey(board, "red")]);
-
-  setLastMove(null);
-  setCheckStatus("");
-  setGameResult("");
-  setPausedAfterUndo(false);
-};
 
 
 
@@ -168,7 +149,7 @@ const handleRedo = () => {
   // ============================================
   // APPLY MOVE (ANIMATION + UPDATE STATE)
   // ============================================
-const applyMove = ({ from, to, piece, check }) => {
+const applyMove = ({ from, to, piece, check }: {from:string;to:string;piece:XiangqiPieceKey;check?:boolean}) => {
     const [r1, c1] = squareToCoord(from);
     const [r2, c2] = squareToCoord(to);
 
@@ -193,7 +174,7 @@ const applyMove = ({ from, to, piece, check }) => {
     if (mode === "online" && roomId && socket) {
       const fen = boardToFen(newBoard, nextTurn);
 
-      socket.emit("xiangqi:move", {
+      socket?.emit("xiangqi:move", {
         roomId,
         fen,
         turn: nextTurn,
@@ -233,7 +214,7 @@ const onRoomClosed = () => {
       setLastMove(state.lastMove || null);
     }
   };
-  const onDrawRequested = ({ from }) => {
+  const onDrawRequested = () => {
     dismissToast();
 
     setPopup({
@@ -242,16 +223,16 @@ const onRoomClosed = () => {
         "Đối phương xin cầu hòa.\nBạn có đồng ý không?",
       onAccept: () => {
 		  clearDrawToast();
-        socket.emit("xiangqi:draw:accept", { roomId });
+        socket?.emit("xiangqi:draw:accept", { roomId });
         setPopup({ type: null, message: "" });
       },
       onReject: () => {
-        socket.emit("xiangqi:draw:reject", { roomId });
+        socket?.emit("xiangqi:draw:reject", { roomId });
         setPopup({ type: null, message: "" });
       },
     });
   };
-const onDrawResult = ({ result }) => {
+const onDrawResult = ({ result }: {result:string}) => {
   if (result === "draw") {
     clearDrawToast();
     showSuccess("Ván đấu kết thúc: HÒA");
@@ -312,7 +293,7 @@ useEffect(() => {
   )
     return;
 
-  socket.emit("xiangqi:sync", { roomId });
+  socket?.emit("xiangqi:sync", { roomId });
 }, [socket, roomId, mode]);
 
 
@@ -391,7 +372,7 @@ const resetAllState = () => {
           ? "ĐỎ bị chiếu bí – ĐEN thắng"
           : "ĐEN bị chiếu bí – ĐỎ thắng";
     } else {
-      result = "Hòa: Hết nước đi";
+      result = turn === "red" ? "ĐỎ hết nước hợp lệ – ĐEN thắng" : "ĐEN hết nước hợp lệ – ĐỎ thắng";
     }
 
     setGameOver(true); // ⭐ QUAN TRỌNG
@@ -476,7 +457,7 @@ const clearDrawToast = () => {
     <div className="xq-board-viewport">
     <XiangqiBoard
       turnLabel={gameOver?'Ván đã kết thúc':undefined}
-      playerNames={mode==='bot'?[botSide==='red'?'Máy · Khó nhất':'Bạn',botSide==='black'?'Máy · Khó nhất':'Bạn']:undefined}
+      playerNames={mode==='bot'?['Bạn','Máy · Khó nhất']:undefined}
       turn={turn}
 	  board={board}
 	  viewSide={viewSide}
@@ -553,7 +534,7 @@ const clearDrawToast = () => {
 				  message:
 					"Bạn có chắc muốn thoát phòng?\nPhòng sẽ bị hủy và ván đấu kết thúc.",
 				  onAccept: () => {
-					socket.emit("xiangqi:leave", { roomId });
+					socket?.emit("xiangqi:leave", { roomId });
 					setPopup({ type: null, message: "" });
 				  },
 				  onReject: () => {
@@ -573,7 +554,7 @@ const clearDrawToast = () => {
 				<button
 				  className="px-4 py-2 bg-blue-600 rounded"
 				  onClick={() => {
-					  socket.emit("xiangqi:draw:request", { roomId });
+					  socket?.emit("xiangqi:draw:request", { roomId });
 					  const id = showLoading("Đang gửi yêu cầu xin hòa...");
 					  setDrawToastId(id);
 					}}

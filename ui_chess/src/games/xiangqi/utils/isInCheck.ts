@@ -1,6 +1,8 @@
+import type { XiangqiPieceKey } from './pieces';
+type TypedBoard=(XiangqiPieceKey|null|'')[][];
 import { getAllAttacks } from "./moveGenerator";
 
-export function isInCheck(board, side: "red" | "black") {
+export function isInCheck(board:(string|null)[][], side: "red" | "black") {
   // ⛔ Nếu board null / undefined → KHÔNG BÁO LỖI
   if (!board || !Array.isArray(board) || board.length !== 10) {
     return false;
@@ -27,7 +29,7 @@ export function isInCheck(board, side: "red" | "black") {
   if (gr === -1 || gc === -1) return false;
 
   // Lấy tất cả ô bị đối phương tấn công
-  const attacks = getAllAttacks(board, side === "red" ? "black" : "red");
+  const attacks = getAllAttacks(board as TypedBoard, side === "red" ? "black" : "red");
 
   if (!Array.isArray(attacks)) return false;
 

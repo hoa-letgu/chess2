@@ -1,0 +1,684 @@
+
+> api@1.0.0 pretest
+> node arena/sync-rules.mjs
+
+(node:20240) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> api@1.0.0 test
+> node --test arena/*.test.js
+
+TAP version 13
+# (node:18308) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recovery requires password, stores hash only, rotates and is single-use
+ok 1 - recovery requires password, stores hash only, rotates and is single-use
+  ---
+  duration_ms: 570.0686
+  type: 'test'
+  ...
+# Subtest: password changes rotate sessions and recovery without touching wallets or admin role
+ok 2 - password changes rotate sessions and recovery without touching wallets or admin role
+  ---
+  duration_ms: 415.7683
+  type: 'test'
+  ...
+# Subtest: session revocation preserves current session and cannot touch another user
+ok 3 - session revocation preserves current session and cannot touch another user
+  ---
+  duration_ms: 401.2773
+  type: 'test'
+  ...
+# (node:20368) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: admin report counts games once, full stake pool, and net profit excluding returned capital/topups
+ok 4 - admin report counts games once, full stake pool, and net profit excluding returned capital/topups
+  ---
+  duration_ms: 175.0591
+  type: 'test'
+  ...
+# Subtest: finished-period results include a game started earlier; held stakes are not player losses
+ok 5 - finished-period results include a game started earlier; held stakes are not player losses
+  ---
+  duration_ms: 146.8077
+  type: 'test'
+  ...
+# Subtest: presence clips to date range and duplicate tabs do not create duplicate active spans
+ok 6 - presence clips to date range and duplicate tabs do not create duplicate active spans
+  ---
+  duration_ms: 146.5049
+  type: 'test'
+  ...
+# Subtest: alerts explain large/rapid topups and reconciliation mismatch, without changing balances
+ok 7 - alerts explain large/rapid topups and reconciliation mismatch, without changing balances
+  ---
+  duration_ms: 155.31
+  type: 'test'
+  ...
+# Subtest: admin HTTP denies guests/players, paginates safely, audits reviews and tracks multi-tab presence
+ok 8 - admin HTTP denies guests/players, paginates safely, audits reviews and tracks multi-tab presence
+  ---
+  duration_ms: 458.2188
+  type: 'test'
+  ...
+# Subtest: SQLite migration preserves legacy accounts and backfills saved match history without granting admin
+ok 9 - SQLite migration preserves legacy accounts and backfills saved match history without granting admin
+  ---
+  duration_ms: 49.5828
+  type: 'test'
+  ...
+# (node:14288) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: passwords are hashed; authentication, session expiration and logout work
+ok 10 - passwords are hashed; authentication, session expiration and logout work
+  ---
+  duration_ms: 433.0256
+  type: 'test'
+  ...
+# Subtest: demo top-up is idempotent and validates amounts, keys and daily limits
+ok 11 - demo top-up is idempotent and validates amounts, keys and daily limits
+  ---
+  duration_ms: 164.3889
+  type: 'test'
+  ...
+# Subtest: joining holds both stakes atomically, winning pays the pot exactly once
+ok 12 - joining holds both stakes atomically, winning pays the pot exactly once
+  ---
+  duration_ms: 150.8369
+  type: 'test'
+  ...
+# Subtest: failed second hold rolls back the first hold and room transition
+ok 13 - failed second hold rolls back the first hold and room transition
+  ---
+  duration_ms: 142.0122
+  type: 'test'
+  ...
+# Subtest: draw requires opponent offer and returns both holds
+ok 14 - draw requires opponent offer and returns both holds
+  ---
+  duration_ms: 141.3949
+  type: 'test'
+  ...
+# Subtest: free tables create no wallet entries and outsiders cannot act
+ok 15 - free tables create no wallet entries and outsiders cannot act
+  ---
+  duration_ms: 201.4962
+  type: 'test'
+  ...
+# Subtest: invalid stake, bot games, duplicate active rooms and stale actions are rejected
+ok 16 - invalid stake, bot games, duplicate active rooms and stale actions are rejected
+  ---
+  duration_ms: 147.787
+  type: 'test'
+  ...
+# Subtest: checkmate is derived from legal server moves and pays the winner
+ok 17 - checkmate is derived from legal server moves and pays the winner
+  ---
+  duration_ms: 159.84
+  type: 'test'
+  ...
+# Subtest: chess rejects illegal moves and detects history-based repetition
+ok 18 - chess rejects illegal moves and detects history-based repetition
+  ---
+  duration_ms: 13.1361
+  type: 'test'
+  ...
+# Subtest: gomoku derives a five-stone victory; bounds and occupied cells are rejected
+ok 19 - gomoku derives a five-stone victory; bounds and occupied cells are rejected
+  ---
+  duration_ms: 1.8543
+  type: 'test'
+  ...
+# Subtest: xiangqi validates horse legs, cannon screens, river and self-check
+ok 20 - xiangqi validates horse legs, cannon screens, river and self-check
+  ---
+  duration_ms: 2.1497
+  type: 'test'
+  ...
+# Subtest: go captures, forbids suicide and superko, and scores two passes with komi
+ok 21 - go captures, forbids suicide and superko, and scores two passes with komi
+  ---
+  duration_ms: 3.026
+  type: 'test'
+  ...
+# Subtest: timeout settles once; both disconnected refund; persistence survives reopening
+ok 22 - timeout settles once; both disconnected refund; persistence survives reopening
+  ---
+  duration_ms: 267.6168
+  type: 'test'
+  ...
+# (node:18548) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: live WAL backup restores accounts, ledger and rules without overwriting source
+ok 23 - live WAL backup restores accounts, ledger and rules without overwriting source
+  ---
+  duration_ms: 206.3465
+  type: 'test'
+  ...
+# (node:20220) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: waiting does not count; moves charge actor and add increment exactly once
+ok 24 - waiting does not count; moves charge actor and add increment exactly once
+  ---
+  duration_ms: 164.6238
+  type: 'test'
+  ...
+# Subtest: late move cannot outrun timeout; settlement is exactly once
+ok 25 - late move cannot outrun timeout; settlement is exactly once
+  ---
+  duration_ms: 161.9734
+  type: 'test'
+  ...
+# Subtest: per-turn limit resets only when turn switches; free tables do not alter wallet
+ok 26 - per-turn limit resets only when turn switches; free tables do not alter wallet
+  ---
+  duration_ms: 148.5905
+  type: 'test'
+  ...
+# Subtest: invalid moves do not reset or increment clock; untimed is supported
+ok 27 - invalid moves do not reset or increment clock; untimed is supported
+  ---
+  duration_ms: 143.9293
+  type: 'test'
+  ...
+# Subtest: server restart excludes downtime but preserves time until last heartbeat
+ok 28 - server restart excludes downtime but preserves time until last heartbeat
+  ---
+  duration_ms: 143.4631
+  type: 'test'
+  ...
+# Subtest: legacy tables remain untimed and unknown controls are rejected
+ok 29 - legacy tables remain untimed and unknown controls are rejected
+  ---
+  duration_ms: 149.0518
+  type: 'test'
+  ...
+# (node:13924) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: online rooms enforce seats, versions, valid puzzles and free practice
+ok 30 - online rooms enforce seats, versions, valid puzzles and free practice
+  ---
+  duration_ms: 157.1389
+  type: 'test'
+  ...
+# Subtest: two human players finish a three-move puzzle with immutable state and stored results
+ok 31 - two human players finish a three-move puzzle with immutable state and stored results
+  ---
+  duration_ms: 159.1128
+  type: 'test'
+  ...
+# Subtest: black wins when red breaks continuous checks or exhausts the puzzle limit
+ok 32 - black wins when red breaks continuous checks or exhausts the puzzle limit
+  ---
+  duration_ms: 25.9776
+  type: 'test'
+  ...
+# Subtest: all online puzzles accept a winning attack with human defense turns
+ok 33 - all online puzzles accept a winning attack with human defense turns
+  ---
+  duration_ms: 46.4255
+  type: 'test'
+  ...
+# Subtest: custom positions reject malformed boards, missing kings, illegal placements and excess material
+ok 34 - custom positions reject malformed boards, missing kings, illegal placements and excess material
+  ---
+  duration_ms: 2.5937
+  type: 'test'
+  ...
+# Subtest: custom room state is server-derived, uses human defense and never holds coins
+ok 35 - custom room state is server-derived, uses human defense and never holds coins
+  ---
+  duration_ms: 148.7173
+  type: 'test'
+  ...
+# (node:4960) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+ok 36 - maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+  ---
+  duration_ms: 5437.2869
+  type: 'test'
+  ...
+# Subtest: active match can reconnect and settle once while its game is hidden; other games remain available
+ok 37 - active match can reconnect and settle once while its game is hidden; other games remain available
+  ---
+  duration_ms: 285.8461
+  type: 'test'
+  ...
+# Subtest: settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+ok 38 - settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+  ---
+  duration_ms: 348.131
+  type: 'test'
+  ...
+# Subtest: public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+ok 39 - public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+  ---
+  duration_ms: 701.8268
+  type: 'test'
+  ...
+# (node:21960) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HTTP + realtime: accounts, CSRF, holds, reconnect and 60s timeout with legacy socket coexistence
+ok 40 - HTTP + realtime: accounts, CSRF, holds, reconnect and 60s timeout with legacy socket coexistence
+  ---
+  duration_ms: 533.9473
+  type: 'test'
+  ...
+# (node:19160) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: eight new games over authenticated HTTP and two live sockets: join, move, sync, reconnect and private deck
+ok 41 - eight new games over authenticated HTTP and two live sockets: join, move, sync, reconnect and private deck
+  ---
+  duration_ms: 754.349
+  type: 'test'
+  ...
+# (node:20032) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: ludo: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 42 - ludo: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 157.0105
+  type: 'test'
+  ...
+# Subtest: oanquan: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 43 - oanquan: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 145.9633
+  type: 'test'
+  ...
+# Subtest: cochem: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 44 - cochem: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 151.3145
+  type: 'test'
+  ...
+# Subtest: coup: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 45 - coup: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 151.9267
+  type: 'test'
+  ...
+# Subtest: tycoon: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 46 - tycoon: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 173.2429
+  type: 'test'
+  ...
+# Subtest: shogi: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 47 - shogi: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 148.9746
+  type: 'test'
+  ...
+# Subtest: checkers: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 48 - checkers: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 144.6538
+  type: 'test'
+  ...
+# Subtest: othello: two humans share server state, reject outsiders/stale/forged commands and settle once
+ok 49 - othello: two humans share server state, reject outsiders/stale/forged commands and settle once
+  ---
+  duration_ms: 150.926
+  type: 'test'
+  ...
+# Subtest: server rules are generated from the exact offline source files
+ok 50 - server rules are generated from the exact offline source files
+  ---
+  duration_ms: 50.2514
+  type: 'test'
+  ...
+# Subtest: Othello forced pass and partial-board ending settle using server-derived score
+ok 51 - Othello forced pass and partial-board ending settle using server-derived score
+  ---
+  duration_ms: 149.8974
+  type: 'test'
+  ...
+# Subtest: Ludo maps the opposite color id 2 to player seat 1 when paying the pot
+ok 52 - Ludo maps the opposite color id 2 to player seat 1 when paying the pot
+  ---
+  duration_ms: 144.799
+  type: 'test'
+  ...
+# Subtest: Tycoon chance deck is private and tied round-limit results refund both stakes
+ok 53 - Tycoon chance deck is private and tied round-limit results refund both stakes
+  ---
+  duration_ms: 141.2585
+  type: 'test'
+  ...
+# Subtest: checkers enforces a multi-capture before changing turn and resolves victory
+ok 54 - checkers enforces a multi-capture before changing turn and resolves victory
+  ---
+  duration_ms: 0.6752
+  type: 'test'
+  ...
+# Subtest: Shogi refuses unearned hand drops and coup only reveals on a legal server move
+ok 55 - Shogi refuses unearned hand drops and coup only reveals on a legal server move
+  ---
+  duration_ms: 2.5779
+  type: 'test'
+  ...
+# (node:19556) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: momo: creates signed checkout/QR, verifies provider result and credits once
+ok 56 - momo: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 237.6398
+  type: 'test'
+  ...
+# Subtest: zalopay: creates signed checkout/QR, verifies provider result and credits once
+ok 57 - zalopay: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 184.3774
+  type: 'test'
+  ...
+# Subtest: shopeepay: creates signed checkout/QR, verifies provider result and credits once
+ok 58 - shopeepay: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 189.8187
+  type: 'test'
+  ...
+# Subtest: bank: creates signed checkout/QR, verifies provider result and credits once
+ok 59 - bank: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 168.5388
+  type: 'test'
+  ...
+# Subtest: paypal: creates signed checkout/QR, verifies provider result and credits once
+ok 60 - paypal: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 177.7454
+  type: 'test'
+  ...
+# Subtest: card: creates signed checkout/QR, verifies provider result and credits once
+ok 61 - card: creates signed checkout/QR, verifies provider result and credits once
+  ---
+  duration_ms: 179.905
+  type: 'test'
+  ...
+# Subtest: demo, sandbox and live balances stay isolated; pending order uses original rate and wallet after switch
+ok 62 - demo, sandbox and live balances stay isolated; pending order uses original rate and wallet after switch
+  ---
+  duration_ms: 143.3884
+  type: 'test'
+  ...
+# Subtest: mode switch rejects active rooms, stale settings and missing rate; cancelling unblocks it
+ok 63 - mode switch rejects active rooms, stale settings and missing rate; cancelling unblocks it
+  ---
+  duration_ms: 144.6748
+  type: 'test'
+  ...
+# Subtest: wrong amount and reused payment receipt require review without crediting another order
+ok 64 - wrong amount and reused payment receipt require review without crediting another order
+  ---
+  duration_ms: 458.5832
+  type: 'test'
+  ...
+# Subtest: signed webhook is only a hint: re-query provider; duplicate, forged and late notifications are safe
+ok 65 - signed webhook is only a hint: re-query provider; duplicate, forged and late notifications are safe
+  ---
+  duration_ms: 426.4438
+  type: 'test'
+  ...
+# Subtest: uncertain create keeps one order; browser cannot choose payout, unconfigured method cannot create orders
+ok 66 - uncertain create keeps one order; browser cannot choose payout, unconfigured method cannot create orders
+  ---
+  duration_ms: 318.437
+  type: 'test'
+  ...
+# Subtest: HTTP payment settings are admin-only, paid mode disables demo API and users only read own orders
+ok 67 - HTTP payment settings are admin-only, paid mode disables demo API and users only read own orders
+  ---
+  duration_ms: 558.2048
+  type: 'test'
+  ...
+# Subtest: zalopay: webhook authentication and provider re-query reject forgery and duplicate credits
+ok 68 - zalopay: webhook authentication and provider re-query reject forgery and duplicate credits
+  ---
+  duration_ms: 199.1563
+  type: 'test'
+  ...
+# Subtest: shopeepay: webhook authentication and provider re-query reject forgery and duplicate credits
+ok 69 - shopeepay: webhook authentication and provider re-query reject forgery and duplicate credits
+  ---
+  duration_ms: 208.6043
+  type: 'test'
+  ...
+# Subtest: bank: webhook authentication and provider re-query reject forgery and duplicate credits
+ok 70 - bank: webhook authentication and provider re-query reject forgery and duplicate credits
+  ---
+  duration_ms: 216.338
+  type: 'test'
+  ...
+# Subtest: paypal: webhook authentication and provider re-query reject forgery and duplicate credits
+ok 71 - paypal: webhook authentication and provider re-query reject forgery and duplicate credits
+  ---
+  duration_ms: 259.205
+  type: 'test'
+  ...
+# Subtest: payment mode, receipts and live wallet persist in SQLite across restart; reversal is flagged
+ok 72 - payment mode, receipts and live wallet persist in SQLite across restart; reversal is flagged
+  ---
+  duration_ms: 217.7242
+  type: 'test'
+  ...
+# Subtest: admin-entered credentials are encrypted, masked, retain blanks, can be cleared and reject tampering
+ok 73 - admin-entered credentials are encrypted, masked, retain blanks, can be cleared and reject tampering
+  ---
+  duration_ms: 140.3677
+  type: 'test'
+  ...
+# Subtest: one configured ZaloPay merchant can serve wallet, VietQR bank and card; 1 VND gives 1 coin
+ok 74 - one configured ZaloPay merchant can serve wallet, VietQR bank and card; 1 VND gives 1 coin
+  ---
+  duration_ms: 321.415
+  type: 'test'
+  ...
+# (node:10124) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: image processing decodes JPG/PNG/WebP, strips metadata and refuses spoofed, oversized or corrupt files
+ok 75 - image processing decodes JPG/PNG/WebP, strips metadata and refuses spoofed, oversized or corrupt files
+  ---
+  duration_ms: 164.1596
+  type: 'test'
+  ...
+# Subtest: admin uploads drafts, publishes ordered banners/events, updates safely and archives/restores without deleting images
+ok 76 - admin uploads drafts, publishes ordered banners/events, updates safely and archives/restores without deleting images
+  ---
+  duration_ms: 414.691
+  type: 'test'
+  ...
+# Subtest: uploaded image and settings survive SQLite restart
+ok 77 - uploaded image and settings survive SQLite restart
+  ---
+  duration_ms: 203.1361
+  type: 'test'
+  ...
+# (node:3020) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: public server exposes only built files, SPA routes and the shared API
+ok 78 - public server exposes only built files, SPA routes and the shared API
+  ---
+  duration_ms: 219.6639
+  type: 'test'
+  ...
+# Subtest: public origin checks keep same-host HTTPS and reject cross-site socket origins
+ok 79 - public origin checks keep same-host HTTPS and reject cross-site socket origins
+  ---
+  duration_ms: 1.2037
+  type: 'test'
+  ...
+# Subtest: HTTPS tunnel host supports secure login and authenticated realtime on the same port
+ok 80 - HTTPS tunnel host supports secure login and authenticated realtime on the same port
+  ---
+  duration_ms: 171.9162
+  type: 'test'
+  ...
+# Subtest: trusted loopback proxy distinguishes login limits for separate visitor IPs
+ok 81 - trusted loopback proxy distinguishes login limits for separate visitor IPs
+  ---
+  duration_ms: 1748.8304
+  type: 'test'
+  ...
+# (node:18400) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: published rulebook covers every game with explicit mode differences and limits
+ok 82 - published rulebook covers every game with explicit mode differences and limits
+  ---
+  duration_ms: 2.099
+  type: 'test'
+  ...
+# Subtest: new room pins its published rulebook without changing stake or state
+ok 83 - new room pins its published rulebook without changing stake or state
+  ---
+  duration_ms: 78.583
+  type: 'test'
+  ...
+# (node:2472) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: event scheduling, payment channels, amount ranges, integer rounding and server validation
+ok 84 - event scheduling, payment channels, amount ranges, integer rounding and server validation
+  ---
+  duration_ms: 145.4876
+  type: 'test'
+  ...
+# Subtest: momo: discount is charged correctly and paid revenue uses actual money, never face value
+ok 85 - momo: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 151.7445
+  type: 'test'
+  ...
+# Subtest: zalopay: discount is charged correctly and paid revenue uses actual money, never face value
+ok 86 - zalopay: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 148.9164
+  type: 'test'
+  ...
+# Subtest: shopeepay: discount is charged correctly and paid revenue uses actual money, never face value
+ok 87 - shopeepay: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 135.4027
+  type: 'test'
+  ...
+# Subtest: bank: discount is charged correctly and paid revenue uses actual money, never face value
+ok 88 - bank: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 143.1189
+  type: 'test'
+  ...
+# Subtest: paypal: discount is charged correctly and paid revenue uses actual money, never face value
+ok 89 - paypal: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 129.3532
+  type: 'test'
+  ...
+# Subtest: card: discount is charged correctly and paid revenue uses actual money, never face value
+ok 90 - card: discount is charged correctly and paid revenue uses actual money, never face value
+  ---
+  duration_ms: 137.5464
+  type: 'test'
+  ...
+# Subtest: bonus snapshot credits once after event/rate change and rejects stale quotes or forged client rewards
+ok 91 - bonus snapshot credits once after event/rate change and rejects stale quotes or forged client rewards
+  ---
+  duration_ms: 132.5959
+  type: 'test'
+  ...
+# Subtest: admin authorization, optimistic version and malformed event inputs are enforced
+ok 92 - admin authorization, optimistic version and malformed event inputs are enforced
+  ---
+  duration_ms: 118.0469
+  type: 'test'
+  ...
+# Subtest: SQLite preserves event settings and order promotion snapshots across restart
+ok 93 - SQLite preserves event settings and order promotion snapshots across restart
+  ---
+  duration_ms: 144.9557
+  type: 'test'
+  ...
+# Subtest: HTTP limits event editing to admin and provides matching quotes to authenticated players
+ok 94 - HTTP limits event editing to admin and provides matching quotes to authenticated players
+  ---
+  duration_ms: 247.3336
+  type: 'test'
+  ...
+# (node:17476) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: admin credit/debit is atomic, audited, idempotent and separate from topups, game profits and revenue
+ok 95 - admin credit/debit is atomic, audited, idempotent and separate from topups, game profits and revenue
+  ---
+  duration_ms: 219.1232
+  type: 'test'
+  ...
+# Subtest: validation blocks ordinary users, stale balances, wrong wallets, invalid amounts and deductions from locked/held funds
+ok 96 - validation blocks ordinary users, stale balances, wrong wallets, invalid amounts and deductions from locked/held funds
+  ---
+  duration_ms: 208.4498
+  type: 'test'
+  ...
+# Subtest: full-order compensation prevents late verified payment and retries from crediting twice; mismatched orders fail
+ok 97 - full-order compensation prevents late verified payment and retries from crediting twice; mismatched orders fail
+  ---
+  duration_ms: 242.0417
+  type: 'test'
+  ...
+# Subtest: adjustment and retry receipt persist across SQLite restart
+ok 98 - adjustment and retry receipt persist across SQLite restart
+  ---
+  duration_ms: 211.5721
+  type: 'test'
+  ...
+# Subtest: HTTP adjustment endpoint requires admin and same origin, exposes history only to admin and updates owner ledger
+ok 99 - HTTP adjustment endpoint requires admin and same origin, exposes history only to admin and updates owner ledger
+  ---
+  duration_ms: 303.5553
+  type: 'test'
+  ...
+# (node:12340) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: partial locks preserve total/ledger, enforce available funds in all 12 games and permit zero-stake play
+ok 100 - partial locks preserve total/ledger, enforce available funds in all 12 games and permit zero-stake play
+  ---
+  duration_ms: 2926.2409
+  type: 'test'
+  ...
+# Subtest: joining checks both players again after a waiting host is locked; rejected holds roll back together
+ok 101 - joining checks both players again after a waiting host is locked; rejected holds roll back together
+  ---
+  duration_ms: 298.5801
+  type: 'test'
+  ...
+# Subtest: already-held wagers settle and new credits remain usable while a fixed amount stays locked
+ok 102 - already-held wagers settle and new credits remain usable while a fixed amount stays locked
+  ---
+  duration_ms: 322.2203
+  type: 'test'
+  ...
+# Subtest: lock updates validate role, amount, reason, stale versions and wallet mode; histories never alter balances
+ok 103 - lock updates validate role, amount, reason, stale versions and wallet mode; histories never alter balances
+  ---
+  duration_ms: 478.8197
+  type: 'test'
+  ...
+# Subtest: wallet-lock HTTP is admin-only, CSRF protected, visible to owner and persisted in admin detail
+ok 104 - wallet-lock HTTP is admin-only, CSRF protected, visible to owner and persisted in admin detail
+  ---
+  duration_ms: 486.546
+  type: 'test'
+  ...
+# Subtest: partial lock and admin audit survive SQLite close/reopen without changing coin ledger
+ok 105 - partial lock and admin audit survive SQLite close/reopen without changing coin ledger
+  ---
+  duration_ms: 383.9544
+  type: 'test'
+  ...
+1..105
+# tests 105
+# suites 0
+# pass 105
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10694.5512

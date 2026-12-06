@@ -1,0 +1,25 @@
+- generic [ref=f1e2]:
+  - region "Notifications alt+T"
+  - generic [ref=f1e178]:
+    - banner [ref=f1e179]:
+      - button "Sảnh game" [ref=f1e180] [cursor=pointer]
+      - strong [ref=f1e183]: BOARDARENA
+      - button "Luật chơi" [ref=f1e184] [cursor=pointer]
+      - generic [ref=f1e187]: XU DEMO
+    - main [ref=f1e188]:
+      - paragraph [ref=f1e193]: MỘT TÀI KHOẢN · MƯỜI BA TRÒ CHƠI
+      - heading "Chào mừng trở lại" [level=1] [ref=f1e194]
+      - paragraph [ref=f1e195]: Đăng nhập để dùng ví xu và tham gia bàn đấu online.
+      - generic [ref=f1e196]:
+        - generic [ref=f1e197]:
+          - text: Tên đăng nhập
+          - textbox "Tên đăng nhập" [ref=f1e198]:
+            - /placeholder: "Ví dụ: nguoichoi_01"
+        - generic [ref=f1e199]:
+          - text: Mật khẩu
+          - textbox "Mật khẩu" [ref=f1e200]:
+            - /placeholder: Tối thiểu 8 ký tự
+        - button "Đăng nhập" [ref=f1e201] [cursor=pointer]
+      - button "Quên mật khẩu?" [ref=f1e202] [cursor=pointer]
+      - button "Chưa có tài khoản? Đăng ký" [ref=f1e203] [cursor=pointer]
+      - paragraph [ref=f1e204]: Đang ở chế độ demo. Xu miễn phí chỉ để thử nghiệm, không rút hoặc đổi thưởng.

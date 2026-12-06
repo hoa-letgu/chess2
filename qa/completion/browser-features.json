@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "name": "Rulebook has 13 games",
+      "pass": true
+    },
+    {
+      "name": "Published rules chess",
+      "pass": true
+    },
+    {
+      "name": "Published rules xiangqi",
+      "pass": true
+    },
+    {
+      "name": "Published rules go",
+      "pass": true
+    },
+    {
+      "name": "Published rules gomoku",
+      "pass": true
+    },
+    {
+      "name": "Published rules ludo",
+      "pass": true
+    },
+    {
+      "name": "Published rules oanquan",
+      "pass": true
+    },
+    {
+      "name": "Published rules cochem",
+      "pass": true
+    },
+    {
+      "name": "Published rules coup",
+      "pass": true
+    },
+    {
+      "name": "Published rules tycoon",
+      "pass": true
+    },
+    {
+      "name": "Published rules shogi",
+      "pass": true
+    },
+    {
+      "name": "Published rules checkers",
+      "pass": true
+    },
+    {
+      "name": "Published rules othello",
+      "pass": true
+    },
+    {
+      "name": "Published rules cothe",
+      "pass": true
+    },
+    {
+      "name": "Go limitations disclosed",
+      "pass": true
+    },
+    {
+      "name": "Rulebook fits phone",
+      "pass": true
+    },
+    {
+      "name": "Account profile entry",
+      "pass": true
+    },
+    {
+      "name": "Profile editing works",
+      "pass": true
+    },
+    {
+      "name": "13 seeded online games in history",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation chess",
+      "pass": true
+    },
+    {
+      "name": "Classic replay squares are read-only",
+      "pass": true
+    },
+    {
+      "name": "Replay fits phone",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation xiangqi",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation go",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation gomoku",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation ludo",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation oanquan",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation cochem",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation coup",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation tycoon",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation shogi",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation checkers",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation othello",
+      "pass": true
+    },
+    {
+      "name": "Replay navigation cothe",
+      "pass": true
+    },
+    {
+      "name": "Replays send no match actions",
+      "pass": true
+    },
+    {
+      "name": "No application runtime errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

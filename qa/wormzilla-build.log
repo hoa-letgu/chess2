@@ -1,0 +1,73 @@
+
+> ui_chess@0.0.0 build
+> tsc -b && vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 1946 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 1.40 kB │ gzip:   0.72 kB
+dist/assets/go-bot.worker-Bd0z23Ou.js           3.49 kB
+dist/assets/solver.worker-Tdai4HFx.js           5.48 kB
+dist/assets/xiangqi-bot.worker-B3O19w5f.js      7.40 kB
+dist/assets/chess-bot.worker-DVY1QWjP.js       42.01 kB
+dist/assets/OnlineNativeMatch-CRTSMJBj.css      2.50 kB │ gzip:   0.85 kB
+dist/assets/WormzillaGame-BVcmQzZd.css          9.81 kB │ gzip:   2.87 kB
+dist/assets/payments-cMz5U4dh.css              11.00 kB │ gzip:   2.83 kB
+dist/assets/CoTheGame-BqpMiRLk.css             13.00 kB │ gzip:   3.62 kB
+dist/assets/up-DKuH5cYz.css                    17.97 kB │ gzip:   5.02 kB
+dist/assets/AdminPage-CG-luoZP.css             19.55 kB │ gzip:   4.82 kB
+dist/assets/ludo-CFFiRRjZ.css                  20.07 kB │ gzip:   5.32 kB
+dist/assets/quan-BIdCms7M.css                  21.86 kB │ gzip:   5.46 kB
+dist/assets/shogi-2-uhAHI-.css                 23.36 kB │ gzip:   6.08 kB
+dist/assets/chem-CXeLNaLv.css                  24.03 kB │ gzip:   6.03 kB
+dist/assets/othello-NUYIwBzh.css               24.40 kB │ gzip:   6.45 kB
+dist/assets/checkers-BphhkEVa.css              27.66 kB │ gzip:   7.08 kB
+dist/assets/isometric-DkfwVhXw.css             55.98 kB │ gzip:  13.08 kB
+dist/assets/index-D2pIG9ua.css                109.50 kB │ gzip:  23.88 kB
+dist/assets/rotate-ccw-CZNP_l7o.js              0.20 kB │ gzip:   0.18 kB
+dist/assets/payments-fHI7V10O.js                0.23 kB │ gzip:   0.19 kB
+dist/assets/circle-question-mark-DwqgFUBK.js    0.24 kB │ gzip:   0.20 kB
+dist/assets/arrow-up-down-DcjDNYPp.js           0.25 kB │ gzip:   0.19 kB
+dist/assets/eye-NDDymApe.js                     0.25 kB │ gzip:   0.20 kB
+dist/assets/flag--ODTqX4F.js                    0.26 kB │ gzip:   0.21 kB
+dist/assets/lock-keyhole-CTbeJu-t.js            0.26 kB │ gzip:   0.22 kB
+dist/assets/zap-CpNc4yaT.js                     0.26 kB │ gzip:   0.21 kB
+dist/assets/leaf-DMIz7HX2.js                    0.27 kB │ gzip:   0.23 kB
+dist/assets/shield-1FyKLrTI.js                  0.27 kB │ gzip:   0.22 kB
+dist/assets/dice-5-DGRTp2uX.js                  0.35 kB │ gzip:   0.22 kB
+dist/assets/play-CeoU-BhC.js                    0.35 kB │ gzip:   0.25 kB
+dist/assets/undo-2-7yZthMBS.js                  0.45 kB │ gzip:   0.29 kB
+dist/assets/trophy-BHIB0VVM.js                  0.48 kB │ gzip:   0.28 kB
+dist/assets/sparkles-B9L31vqo.js                0.50 kB │ gzip:   0.28 kB
+dist/assets/useBeatReplay-DtVvS85a.js           0.59 kB │ gzip:   0.39 kB
+dist/assets/volume-x-7XuYOOYR.js                0.73 kB │ gzip:   0.33 kB
+dist/assets/OnlineNativeMatch-BBRx-RGe.js       8.95 kB │ gzip:   3.57 kB
+dist/assets/othello-j4-BBzKj.js                 9.38 kB │ gzip:   4.34 kB
+dist/assets/up-CXAKm25m.js                      9.63 kB │ gzip:   4.55 kB
+dist/assets/checkers-Dzh-qHOr.js               10.00 kB │ gzip:   4.63 kB
+dist/assets/chem-f7TIh52r.js                   10.03 kB │ gzip:   4.22 kB
+dist/assets/LudoGame-CU3fdcEz.js               11.53 kB │ gzip:   4.23 kB
+dist/assets/WalletPanel-LfNOAgrF.js            12.68 kB │ gzip:   4.73 kB
+dist/assets/ludo-BeJd9LXp.js                   12.87 kB │ gzip:   5.34 kB
+dist/assets/shogi-1NsZDIA8.js                  12.90 kB │ gzip:   5.75 kB
+dist/assets/CoUpGame-B1T52Ri3.js               13.66 kB │ gzip:   4.71 kB
+dist/assets/CheckersGame-BiDlzt4P.js           14.55 kB │ gzip:   5.04 kB
+dist/assets/quan-B1i2z387.js                   14.62 kB │ gzip:   6.12 kB
+dist/assets/CoChemGame-Cc7RjyeA.js             15.27 kB │ gzip:   5.60 kB
+dist/assets/WormzillaGame-B7sBE0KC.js          15.31 kB │ gzip:   5.99 kB
+dist/assets/OthelloGame-CV_EVARF.js            15.45 kB │ gzip:   5.36 kB
+dist/assets/OAnQuanGame-DKsy00F6.js            15.90 kB │ gzip:   5.68 kB
+dist/assets/ShogiGame-BMFXm0iH.js              16.46 kB │ gzip:   5.62 kB
+dist/assets/CoTheGame-kTyo801i.js              18.04 kB │ gzip:   6.96 kB
+dist/assets/TycoonGame-Cg8h9T2D.js             20.19 kB │ gzip:   7.06 kB
+dist/assets/isometric-BnJ_ov-3.js              27.06 kB │ gzip:  10.82 kB
+dist/assets/AdminPage-DSEPOPlN.js              61.77 kB │ gzip:  17.71 kB
+dist/assets/index-CCaN9Fl5.js                 546.88 kB │ gzip: 175.99 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 31.18s

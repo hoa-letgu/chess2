@@ -1,7 +1,8 @@
+import type { ChessSync } from '@/games/common/ui-types';
 // src/games/chess/hooks/useRoomSocket.ts
 import { useEffect, useState, useRef } from "react";
 import { Chess } from "chess.js";
-import { randomUUID1 } from "@/games/chess/utils/randomUUID1";
+import { randomUUID } from '../utils/randomUUID';
 
 export function useRoomSocket(socket: any) {
   const [mode, setMode] = useState<"bot" | "online">("bot");
@@ -72,8 +73,8 @@ export function useRoomSocket(socket: any) {
   useEffect(() => {
     if (!socket) return;
 
-    socket.on("room:created", ({ roomName }) => {
-		alert(1);
+    socket.on("room:created", ({ roomName }: {roomName:string}) => {
+
       setPopup({
         type: "info",
         message: `Tạo phòng thành công: ${roomName}`,
@@ -94,7 +95,7 @@ export function useRoomSocket(socket: any) {
       });
     });
 
-    socket.on("room:joined", (payload) => {
+    socket.on("room:joined", (payload:ChessSync) => {
       isJoiningRef.current = true;
 
       setOnlineColor(payload.color);
@@ -105,7 +106,7 @@ export function useRoomSocket(socket: any) {
       setTimeout(() => (isJoiningRef.current = false), 200);
     });
 
-    socket.on("game:update", (payload) => {
+    socket.on("game:update", (payload:ChessSync) => {
       if (payload.moveId === lastLocalMoveIdRef.current) return;
 
       setFen(payload.fen);

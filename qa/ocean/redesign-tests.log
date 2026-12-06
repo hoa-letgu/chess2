@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: fish atlas is transparent, has 12 square cells, and every evolution/target maps to a complete cell
+ok 1 - fish atlas is transparent, has 12 square cells, and every evolution/target maps to a complete cell
+  ---
+  duration_ms: 44.5674
+  type: 'test'
+  ...
+# Subtest: ten concentric semicircle zones have rising power and populations in correct bands
+ok 2 - ten concentric semicircle zones have rising power and populations in correct bands
+  ---
+  duration_ms: 4.5052
+  type: 'test'
+  ...
+# Subtest: eating weaker fish increases strength; stronger fish ends run once
+ok 3 - eating weaker fish increases strength; stronger fish ends run once
+  ---
+  duration_ms: 29.0459
+  type: 'test'
+  ...
+# Subtest: evolution grants brief shield; temporary shield expires
+ok 4 - evolution grants brief shield; temporary shield expires
+  ---
+  duration_ms: 1.4598
+  type: 'test'
+  ...
+# Subtest: boost drains and restores stamina; movement is normalized and clamped to sea
+ok 5 - boost drains and restores stamina; movement is normalized and clamped to sea
+  ---
+  duration_ms: 0.6391
+  type: 'test'
+  ...
+# Subtest: magnet only attracts edible fish; pickups and fish respawn after cooldown
+ok 6 - magnet only attracts edible fish; pickups and fish respawn after cooldown
+  ---
+  duration_ms: 1.4707
+  type: 'test'
+  ...
+# Subtest: defeating outer boss wins, without requiring an artificial zone lock
+ok 7 - defeating outer boss wins, without requiring an artificial zone lock
+  ---
+  duration_ms: 0.5871
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 846.2294

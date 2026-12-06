@@ -7,7 +7,7 @@ export function OnlineActions({
   gameFinished,
   history = [],          // ✅ default
   socket,
-  setPopup,
+  setPopup: _setPopup,
 }: {
   mode: "bot" | "online" | "botvsbot";
   roomId: string;

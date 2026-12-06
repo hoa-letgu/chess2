@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { ArenaGame } from './game-types';
+import type { LibraryGame } from './game-types';
 
-export type CatalogGame = { id: ArenaGame; name: string; mode?: 'puzzle' | 'online'; maintenance: boolean; message: string; version: number; updated: number | null };
+export type CatalogGame = { id: LibraryGame; name: string; mode?: 'puzzle' | 'online' | 'solo'; maintenance: boolean; message: string; version: number; updated: number | null };
 export function useGameCatalog() {
   const [games, setGames] = useState<CatalogGame[] | null>(null), [error, setError] = useState('');
   useEffect(() => {

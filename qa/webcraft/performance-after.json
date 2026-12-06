@@ -1,0 +1,242 @@
+{
+  "phase": "after",
+  "method": "Same host Chrome; mobile is emulated, no physical phone. Idle 6 seconds after 4-second warm-up, UI-created Creative plains seed 12345. Task CPU is renderer-main-thread time, not whole-system CPU/GPU utilization.",
+  "reports": [
+    {
+      "profile": "desktop",
+      "phase": "after",
+      "enterMs": 588,
+      "fixedCenterMeshMs": {
+        "n": 5,
+        "p50": 14.299999997019768,
+        "p95": 17.399999998509884,
+        "max": 29.200000002980232,
+        "mean": 16.7
+      },
+      "fixedCenterMeshCounts": [
+        [
+          "opaque",
+          7768,
+          11652
+        ],
+        [
+          "cutout",
+          1008,
+          1512
+        ],
+        [
+          "liquid",
+          800,
+          1200
+        ],
+        [
+          "blend",
+          0,
+          0
+        ]
+      ],
+      "state": "playing",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1.0000000149011612,
+      "buffer": [
+        1280,
+        720
+      ],
+      "rd": 6,
+      "backend": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "gpuTimerSupported": true,
+      "heap": {
+        "used": 191656978,
+        "total": 244760634
+      },
+      "chunkBytes": 69599232,
+      "meshBytes": 56635376,
+      "chunks": 177,
+      "rendererMemory": {
+        "geometries": 157,
+        "textures": 6
+      },
+      "gpuSceneMs": {
+        "n": 17,
+        "p50": 5.25125,
+        "p95": 10.053384,
+        "max": 10.728958,
+        "mean": 6.5192884705882355
+      },
+      "frames": {
+        "n": 347,
+        "p50": 16.69999999999891,
+        "p95": 17.099999999998545,
+        "max": 33.5,
+        "mean": 17.333141210374638
+      },
+      "fps": 57.692947161906034,
+      "drawCalls": {
+        "n": 347,
+        "p50": 154,
+        "p95": 154,
+        "max": 154,
+        "mean": 154
+      },
+      "triangles": {
+        "n": 347,
+        "p50": 358036,
+        "p95": 358036,
+        "max": 358036,
+        "mean": 358036
+      },
+      "generationMs": {
+        "n": 200,
+        "p50": 6.700000002980232,
+        "p95": 11,
+        "max": 16.600000001490116,
+        "mean": 6.790499999932945
+      },
+      "meshMs": {
+        "n": 146,
+        "p50": 6.700000002980232,
+        "p95": 17.399999998509884,
+        "max": 33.899999998509884,
+        "mean": 7.704794520690833
+      },
+      "streamMs": {
+        "n": 574,
+        "p50": 0.29999999701976776,
+        "p95": 18.299999997019768,
+        "max": 51.30000000447035,
+        "mean": 4.256968640998162
+      },
+      "centerBlockHash": 3521343438,
+      "position": [
+        31.5,
+        146,
+        54.5
+      ],
+      "quality": "custom",
+      "cpuTaskPercent": 52.177160737681646,
+      "errors": []
+    },
+    {
+      "profile": "mobile",
+      "phase": "after",
+      "enterMs": 383,
+      "fixedCenterMeshMs": {
+        "n": 5,
+        "p50": 16.100000001490116,
+        "p95": 16.600000001490116,
+        "max": 20.100000001490116,
+        "mean": 15.520000000298023
+      },
+      "fixedCenterMeshCounts": [
+        [
+          "opaque",
+          7768,
+          11652
+        ],
+        [
+          "cutout",
+          1008,
+          1512
+        ],
+        [
+          "liquid",
+          800,
+          1200
+        ],
+        [
+          "blend",
+          0,
+          0
+        ]
+      ],
+      "state": "playing",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3.0000001192092896,
+      "buffer": [
+        390,
+        844
+      ],
+      "rd": 3,
+      "backend": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "gpuTimerSupported": true,
+      "heap": {
+        "used": 123452428,
+        "total": 184692076
+      },
+      "chunkBytes": 27918336,
+      "meshBytes": 18979916,
+      "chunks": 71,
+      "rendererMemory": {
+        "geometries": 64,
+        "textures": 5
+      },
+      "gpuSceneMs": {
+        "n": 17,
+        "p50": 2.006927,
+        "p95": 5.844947,
+        "max": 6.387447,
+        "mean": 3.0047696470588234
+      },
+      "frames": {
+        "n": 360,
+        "p50": 16.69999999999891,
+        "p95": 16.900000000000546,
+        "max": 33.400000000001455,
+        "mean": 16.707222222222224
+      },
+      "fps": 59.85435440428291,
+      "drawCalls": {
+        "n": 360,
+        "p50": 74,
+        "p95": 74,
+        "max": 74,
+        "mean": 73.825
+      },
+      "triangles": {
+        "n": 360,
+        "p50": 136942,
+        "p95": 136942,
+        "max": 136942,
+        "mean": 136942
+      },
+      "generationMs": {
+        "n": 71,
+        "p50": 4.600000001490116,
+        "p95": 15,
+        "max": 20.299999997019768,
+        "mean": 5.546478873092524
+      },
+      "meshMs": {
+        "n": 44,
+        "p50": 10.299999997019768,
+        "p95": 18.600000001490116,
+        "max": 43.19999999552965,
+        "mean": 10.147727273235267
+      },
+      "streamMs": {
+        "n": 597,
+        "p50": 0.10000000149011612,
+        "p95": 9.600000001490116,
+        "max": 44.70000000298023,
+        "mean": 1.0876046901871412
+      },
+      "centerBlockHash": 3521343438,
+      "position": [
+        31.5,
+        146,
+        54.5
+      ],
+      "quality": "balanced",
+      "cpuTaskPercent": 48.49711784205853,
+      "errors": []
+    }
+  ]
+}

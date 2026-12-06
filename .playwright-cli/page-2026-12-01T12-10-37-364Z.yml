@@ -1,0 +1,87 @@
+- generic [ref=f3e2]:
+  - region "Notifications alt+T"
+  - generic [ref=f3e3]:
+    - link "Đi đến nội dung chính" [ref=f3e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - complementary "Điều hướng sảnh game" [ref=f3e5]:
+      - link "Board Arena — Trang chủ" [ref=f3e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=f3e10]:
+          - text: BOARD
+          - generic [ref=f3e11]: ARENA
+      - generic [ref=f3e12]: KHÔNG GIAN CỦA BẠN
+      - navigation [ref=f3e13]:
+        - button "Thư viện game" [ref=f3e14] [cursor=pointer]
+        - button "Sảnh online" [disabled] [ref=f3e23]
+        - button "Luyện cùng bot" [disabled] [ref=f3e35]
+        - button "Yêu thích 0" [ref=f3e40] [cursor=pointer]:
+          - generic [ref=f3e43]: Yêu thích
+          - generic [ref=f3e44]: "0"
+      - generic [ref=f3e45]:
+        - text: MỘT CHÚT THỬ THÁCH
+        - generic [aria-hidden] [ref=f3e46]: ♞
+        - heading "Mỗi ván cờ, một cách nghĩ mới." [level=2] [ref=f3e47]: Mỗi ván cờ,một cách nghĩ mới.
+        - paragraph [ref=f3e48]: Chọn một trò chơi và tìm nước đi của riêng bạn.
+        - link "Chọn bàn cờ" [ref=f3e49] [cursor=pointer]:
+          - /url: "#games"
+      - generic [ref=f3e53]:
+        - link "Quản trị" [ref=f3e54] [cursor=pointer]:
+          - /url: "#admin"
+        - generic [ref=f3e62]: BOARD ARENA CLUB
+    - generic [ref=f3e63]:
+      - banner [ref=f3e64]:
+        - generic [ref=f3e65]:
+          - generic [ref=f3e68]: Sảnh game
+          - generic [ref=f3e69]: /
+          - generic [ref=f3e70]: Chơi theo cách của bạn
+        - link "Tìm trò chơi" [ref=f3e71] [cursor=pointer]:
+          - /url: "#games"
+        - button "Tài khoản & ví xu" [ref=f3e75] [cursor=pointer]
+      - main [ref=f3e83]:
+        - region "Thế giới cờ. Trong tầm tay." [ref=f3e84]:
+          - generic [ref=f3e85]:
+            - generic [ref=f3e86]: BOARD ARENA · WEBGAME
+            - heading "Thế giới cờ. Trong tầm tay." [level=1] [ref=f3e88]: Thế giới cờ.Trong tầm tay.
+            - paragraph [ref=f3e89]: Từ bàn cờ quen thuộc đến những thử thách mới. Luyện cùng bot hoặc rủ bạn vào một ván đấu online.
+            - generic [ref=f3e90]:
+              - link "Chọn trò chơi" [ref=f3e91] [cursor=pointer]:
+                - /url: "#games"
+              - button "Vào sảnh online" [disabled] [ref=f3e94]
+            - generic [ref=f3e98]: Chơi với bot miễn phí, không cần tài khoản
+          - generic [ref=f3e101]: THE NEXT MOVE IS YOURS
+        - generic "Trải nghiệm chơi" [ref=f3e105]:
+          - generic [ref=f3e106]: Đang tải thư viện…
+          - generic [ref=f3e112]: Luyện tập với bot
+          - generic [ref=f3e116]: Kết nối qua phòng đấu
+          - generic [ref=f3e122]: Mở trình duyệt. Vào bàn cờ.
+        - region "Thư viện trò chơi 0" [ref=f3e125]:
+          - generic [ref=f3e126]:
+            - generic [ref=f3e127]:
+              - generic [ref=f3e128]: TÌM BÀN CỜ CỦA BẠN
+              - heading "Thư viện trò chơi 0" [level=2] [ref=f3e129]:
+                - text: Thư viện trò chơi
+                - generic [ref=f3e130]: "0"
+            - generic [ref=f3e131]:
+              - generic [ref=f3e135]: Tìm trò chơi
+              - searchbox "Tìm trò chơi" [ref=f3e136]
+          - generic [ref=f3e137]:
+            - group "Thể loại trò chơi" [ref=f3e138]:
+              - button "Tất cả" [pressed] [ref=f3e139] [cursor=pointer]
+              - button "Chiến thuật" [ref=f3e140] [cursor=pointer]
+              - button "Dân gian Việt" [ref=f3e141] [cursor=pointer]
+              - button "Giải trí" [ref=f3e142] [cursor=pointer]
+            - status [ref=f3e143]: Đang tải…
+          - status [ref=f3e144]:
+            - paragraph [ref=f3e150]: Đang chuẩn bị các bàn cờ…
+        - region "Một mình luyện cờ. Cùng bạn so tài." [ref=f3e151]:
+          - generic [ref=f3e162]:
+            - heading "Một mình luyện cờ. Cùng bạn so tài." [level=2] [ref=f3e163]
+            - paragraph [ref=f3e164]: Chọn chế độ ngay khi vào game. Phòng online có bàn miễn phí 0 xu.
+          - link "Tìm trò chơi" [ref=f3e165] [cursor=pointer]:
+            - /url: "#games"
+        - generic [ref=f3e169]:
+          - link "BOARD ARENA" [ref=f3e170] [cursor=pointer]:
+            - /url: "#top"
+          - generic [ref=f3e173]: Cờ trí tuệ & trò chơi dân gian
+          - link "Quản trị" [ref=f3e174] [cursor=pointer]:
+            - /url: "#admin"

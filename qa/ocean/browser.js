@@ -1,0 +1,14 @@
+async page=>{
+  const checks=[],errors=[];const check=(name,value)=>{checks.push({name,pass:!!value});if(!value)throw Error(name);};page.on('pageerror',e=>errors.push(e.message));
+  await page.setViewportSize({width:1440,height:1000});await page.goto('http://127.0.0.1:5192/');await page.getByRole('button',{name:'Chơi Cá lớn nuốt cá bé',exact:true}).click();
+  await page.locator('.oe-menu').waitFor();check('New game launches from library',true);await page.screenshot({path:'qa/ocean/menu-desktop.png'});
+  await page.getByRole('button',{name:'Bản đồ 10 vùng',exact:true}).click();const map=page.getByRole('dialog',{name:'Bản đồ 10 vành cung'});check('Map lists ten semicircular zones',await map.locator('ol li').count()===10&&await map.locator('svg[aria-label] path').count()===10);await page.screenshot({path:'qa/ocean/map-desktop.png'});
+  await page.keyboard.press('Escape');check('Escape closes map without starting game',await page.locator('[data-phase="menu"]').count()===1);
+  await page.setViewportSize({width:390,height:844});await page.screenshot({path:'qa/ocean/menu-mobile.png'});check('Phone menu fits',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.getByRole('button',{name:'LẶN XUỐNG BIỂN',exact:true}).click();await page.locator('[data-phase="playing"]').waitFor();await page.keyboard.down('ArrowUp');await page.waitForFunction(()=>Number(document.querySelector('[data-power]')?.getAttribute('data-power'))>10,{timeout:4000});await page.keyboard.up('ArrowUp');check('Eating small fish grows player power',true);
+  const power=Number(await page.locator('[data-power]').getAttribute('data-power'));await page.screenshot({path:'qa/ocean/arena-mobile.png'});check('Phone steering and boost visible',await page.getByRole('button',{name:'Cần lái cá; dùng phím mũi tên trên bàn phím'}).isVisible()&&await page.getByRole('button',{name:'Giữ để tăng tốc'}).isVisible());
+  await page.getByRole('button',{name:'Tạm dừng',exact:true}).click();await page.locator('[data-phase="paused"]').waitFor();check('Pause freezes play behind pause menu',await page.getByRole('button',{name:'BƠI TIẾP',exact:true}).isVisible());await page.getByRole('button',{name:'BƠI TIẾP',exact:true}).click();await page.locator('[data-phase="playing"]').waitFor();
+  await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'qa/ocean/arena-desktop.png'});
+  await page.getByRole('button',{name:'Sảnh game',exact:true}).click();await page.getByRole('button',{name:'Chơi Cá lớn nuốt cá bé',exact:true}).click();check('Personal best saved on device',(await page.locator('.oe-menu-meta').innerText()).includes(String(power)));
+  check('No application runtime errors',errors.length===0);await page.evaluate(data=>window.__oceanQA=data,{checks,errors});return {checks,errors};
+}

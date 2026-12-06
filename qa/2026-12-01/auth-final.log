@@ -1,0 +1,6 @@
+[
+  { name: 'register-ui', status: 'pass' },
+  { name: 'login-reject-wrong-password', status: 'pass' },
+  { name: 'login-ui', status: 'pass' },
+  { name: 'logout-ui', status: 'pass' }
+]

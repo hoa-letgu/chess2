@@ -1,5 +1,4 @@
-import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
-import React, { useEffect } from "react";
+import { Dialog,DialogContent,DialogDescription,DialogTitle } from '@/components/ui/dialog';
 
 type RoomInfo = {
   roomId: string;
@@ -12,14 +11,14 @@ type RoomInfo = {
 export function RoomSettingsGo({
   showSettings,
   setShowSettings,
-  mode,
+  mode: _mode,
   setMode,
   roomList,
   loadRooms,
   socket,
   newRoomName,
   setNewRoomName,
-  isPlaying,
+  isPlaying: _isPlaying,
 }: any) {
   if (!showSettings) return null;
 

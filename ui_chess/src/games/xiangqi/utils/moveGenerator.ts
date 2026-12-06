@@ -1,5 +1,6 @@
+import type { XiangqiPieceKey } from './pieces';
+type TypedBoard=(XiangqiPieceKey|null|'')[][];
 //moveGenerator.ts
-import type { XiangqiPieceKey } from "./pieces";
 import { cloneBoard } from "./utilsBoard";
 import { isGeneralFacing } from "./isGeneralFacing";
 
@@ -10,11 +11,11 @@ function insideBoard(r: number, c: number) {
   return r >= 0 && r < 10 && c >= 0 && c < 9;
 }
 
-function isRed(p?: XiangqiPieceKey | null) {
-  return p && p >= "A" && p <= "Z";
+function isRed(p?: XiangqiPieceKey | null | "") {
+  return !!p && p >= "A" && p <= "Z";
 }
 
-function sameSide(a?: XiangqiPieceKey | null, b?: XiangqiPieceKey | null) {
+function sameSide(a?: XiangqiPieceKey | null, b?: XiangqiPieceKey | null | "") {
   if (!a || !b) return false;
   return isRed(a) === isRed(b);
 }
@@ -22,7 +23,7 @@ function sameSide(a?: XiangqiPieceKey | null, b?: XiangqiPieceKey | null) {
 // ==========================
 // 2. Tướng (General / 王 / 将)
 // ==========================
-function genGeneral(board, r, c, piece: XiangqiPieceKey) {
+function genGeneral(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   const red = isRed(piece);
 
@@ -49,7 +50,7 @@ function genGeneral(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 3. Sĩ (Advisor / 士)
 // ==========================
-function genAdvisor(board, r, c, piece: XiangqiPieceKey) {
+function genAdvisor(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   const red = isRed(piece);
 
@@ -78,7 +79,7 @@ function genAdvisor(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 4. Tượng (Elephant / 象)
 // ==========================
-function genElephant(board, r, c, piece: XiangqiPieceKey) {
+function genElephant(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   const red = isRed(piece);
 
@@ -112,7 +113,7 @@ function genElephant(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 5. Mã (Horse / 马)
 // ==========================
-function genHorse(board, r, c, piece: XiangqiPieceKey) {
+function genHorse(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   // Mã có chân cản
   const horseMoves = [
@@ -143,7 +144,7 @@ function genHorse(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 6. Xe (Chariot / 车)
 // ==========================
-function genChariot(board, r, c, piece: XiangqiPieceKey) {
+function genChariot(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
 
   const dirs = [
@@ -174,7 +175,7 @@ function genChariot(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 7. Pháo (Cannon / 炮)
 // ==========================
-function genCannon(board, r, c, piece: XiangqiPieceKey) {
+function genCannon(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   const dirs = [
     [1,0], [-1,0], [0,1], [0,-1]
@@ -213,7 +214,7 @@ function genCannon(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 8. Tốt (Soldier / 兵)
 // ==========================
-function genSoldier(board, r, c, piece: XiangqiPieceKey) {
+function genSoldier(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   const moves = [];
   const red = isRed(piece);
 
@@ -244,7 +245,7 @@ function genSoldier(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 9. Tổng hợp moves từng quân
 // ==========================
-function generateMoves(board, r, c, piece: XiangqiPieceKey) {
+function generateMoves(board:TypedBoard, r:number, c:number, piece: XiangqiPieceKey) {
   switch (piece.toLowerCase()) {
     case "g": return genGeneral(board, r, c, piece);
     case "a": return genAdvisor(board, r, c, piece);
@@ -260,14 +261,14 @@ function generateMoves(board, r, c, piece: XiangqiPieceKey) {
 // ==========================
 // 10. Không cho tướng đối mặt
 // ==========================
-function violatesGeneralFacing(board) {
+function violatesGeneralFacing(board:TypedBoard) {
   return isGeneralFacing(board);
 }
 
 // ==========================
 // 11. Không cho tự chiếu
 // ==========================
-function causesSelfCheck(board, piece: XiangqiPieceKey, turnRed: boolean) {
+function causesSelfCheck(board:TypedBoard, _piece: XiangqiPieceKey, _turnRed: boolean) {
   // Nếu đã đối mặt → sai
   if (violatesGeneralFacing(board)) return true;
 
@@ -278,7 +279,7 @@ function causesSelfCheck(board, piece: XiangqiPieceKey, turnRed: boolean) {
 // 12. API chính
 // ==========================
 export function generateLegalMoves(
-  board: (XiangqiPieceKey | null)[][],
+  board: (XiangqiPieceKey | null | "")[][],
   square: string
 ) {
   if (!square) return [];
@@ -322,7 +323,7 @@ export function generateLegalMoves(
 // 13. Lấy tất cả ô bị tấn công bởi 1 bên
 // ==========================
 export function getAllAttacks(
-  board: (XiangqiPieceKey | null)[][],
+  board: (XiangqiPieceKey | null | "")[][],
   side: "red" | "black"
 ) {
   const attacks: { r: number; c: number }[] = [];

@@ -1,6 +1,5 @@
-import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
+import { Dialog,DialogContent,DialogDescription,DialogTitle } from '@/components/ui/dialog';
 // src/games/gomoku/components/RoomSettingsGomoku.tsx
-import React from "react";
 
 type RoomInfo = {
   roomId: string;

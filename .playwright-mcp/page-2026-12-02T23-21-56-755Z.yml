@@ -1,0 +1,11 @@
+- generic [ref=f13e24]:
+  - heading "选择世界" [level=2] [ref=f13e25]
+  - generic [ref=f13e27] [cursor=pointer]:
+    - generic [ref=f13e28]: Q
+    - generic [ref=f13e29]: QA WebCraft original 2026-12-0312/3/2026, 6:21:24 AM生存模式，普通 种子 -277056508
+  - generic [ref=f13e30]:
+    - button "进入选中的世界" [ref=f13e31] [cursor=pointer]
+    - button "创建新的世界" [ref=f13e32] [cursor=pointer]
+  - generic [ref=f13e33]:
+    - button "删除" [ref=f13e34] [cursor=pointer]
+    - button "取消" [ref=f13e35] [cursor=pointer]

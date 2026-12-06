@@ -1,0 +1,51 @@
+{
+  "phase": "before",
+  "runtime": "v22.18.0",
+  "device": "Windows Node, temporary on-disk SQLite WAL, localhost; no phone or Internet measurement",
+  "generationAndPersistMs": {
+    "n": 5,
+    "p50": 88.1712,
+    "p95": 91.43129999999996,
+    "max": 160.63649999999996
+  },
+  "sameRevisionPacketMs": {
+    "n": 100,
+    "p50": 0.5126999999999953,
+    "p95": 0.7520999999999276,
+    "max": 3.4821999999999207
+  },
+  "packetCpuMs": {
+    "user": 47,
+    "system": 15
+  },
+  "sqliteStateWriteMs": {
+    "n": 1000,
+    "p50": 0.07829999999989923,
+    "p95": 0.1835999999998421,
+    "max": 1.2358999999999014
+  },
+  "sqliteChunkReadInflateMs": {
+    "n": 100,
+    "p50": 0.5592000000001462,
+    "p95": 1.1766999999999825,
+    "max": 5.014599999999973
+  },
+  "localhostChunkRoundTripMs": {
+    "n": 20,
+    "p50": 1.8498999999999342,
+    "p95": 4.796899999999823,
+    "max": 7.442499999999882
+  },
+  "snapshotBinaryBytes20Requests": 87940,
+  "memory": {
+    "rss": 125698048,
+    "heapTotal": 35221504,
+    "heapUsed": 18186104,
+    "external": 12684811,
+    "arrayBuffers": 7456897
+  },
+  "dbBytes": 376832,
+  "walBytes": 4120032,
+  "chunkRawBytes": 294912,
+  "chunkWireBytes": 4397
+}

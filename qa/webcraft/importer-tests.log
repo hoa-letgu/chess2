@@ -1,0 +1,53 @@
+TAP version 13
+# Unknown block moon_crystal replacing with air
+# Subtest: WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+ok 1 - WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+  ---
+  duration_ms: 118.975
+  type: 'test'
+  ...
+# Subtest: Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+ok 2 - Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+  ---
+  duration_ms: 186.0191
+  type: 'test'
+  ...
+# Subtest: MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+ok 3 - MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+  ---
+  duration_ms: 1.0285
+  type: 'test'
+  ...
+# Subtest: export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+ok 4 - export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+  ---
+  duration_ms: 98.6844
+  type: 'test'
+  ...
+# Subtest: strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+ok 5 - strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+  ---
+  duration_ms: 123.6951
+  type: 'test'
+  ...
+# Subtest: mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+ok 6 - mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+  ---
+  duration_ms: 1.4421
+  type: 'test'
+  ...
+# Subtest: worker limits and round-trip payload never change a world while analyzing
+ok 7 - worker limits and round-trip payload never change a world while analyzing
+  ---
+  duration_ms: 1289.0589
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2455.5769

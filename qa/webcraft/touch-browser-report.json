@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "report": {
+    "movement": {
+      "start": [
+        31.5,
+        146,
+        54.5
+      ],
+      "moved": [
+        31.5,
+        146,
+        52.5111260465413
+      ]
+    },
+    "look": true,
+    "flyImmediate": {
+      "flying": true,
+      "keys": [
+        "Space"
+      ],
+      "ground": true,
+      "box": "<button data-key=\"ControlLeft\" aria-pressed=\"false\">Chạy</button>"
+    },
+    "flight": {
+      "y0": 147.46710510866623,
+      "y1": 150.6276993367225,
+      "y2": 149.23015659871805
+    },
+    "inventory": true,
+    "hotbar": true,
+    "buildAndDig": true,
+    "monitor": true,
+    "layout": {
+      "viewport": 390,
+      "width": 390,
+      "buffer": [
+        390,
+        844
+      ],
+      "keys": [],
+      "pointerLock": false,
+      "quality": "balanced"
+    },
+    "landscape": {
+      "width": 844,
+      "viewport": 844
+    }
+  },
+  "errors": []
+}

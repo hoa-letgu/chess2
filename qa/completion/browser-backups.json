@@ -1,0 +1,1 @@
+{"checks":[{"name":"File database backups enabled","pass":true},{"name":"Admin creates verified backup","pass":true},{"name":"Admin verifies saved backup","pass":true},{"name":"Admin phone has no page overflow","pass":true},{"name":"No application runtime exceptions","pass":true}],"errors":[]}

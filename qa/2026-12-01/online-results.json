@@ -1,0 +1,141 @@
+{
+  "results": [
+    {
+      "name": "wallet-demo-topup-ui",
+      "status": "pass",
+      "detail": 3000
+    },
+    {
+      "name": "online-chess",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-xiangqi",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-go",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-gomoku",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-ludo",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-oanquan",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-cochem",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-coup",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-tycoon",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-shogi",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-checkers",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-othello",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "online-cothe",
+      "status": "fail",
+      "error": "locator.click: Timeout 7000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /Đấu online/ })\u001b[22m\n"
+    },
+    {
+      "name": "logout",
+      "status": "pass",
+      "detail": 401
+    }
+  ],
+  "errors": [],
+  "method": "UI create/join/resign, canonical legal first move via authenticated HTTP, two isolated browser sessions"
+}

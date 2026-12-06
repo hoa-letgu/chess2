@@ -1,0 +1,180 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Báo cáo kiểm thử Board Arena</title><style>body{font:15px/1.65 system-ui;color:#dce8ef;background:#101b26;margin:0}main{max-width:1200px;margin:auto;padding:30px 22px}h1{font-size:32px;line-height:1.2}h2{margin-top:34px;color:#e8c98b}a{color:#96dbf0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.card,section{background:#1a2a38;border:1px solid #34505f;border-radius:14px;padding:18px}.card b{font-size:28px;display:block}.pass{color:#91e0ad}.fail,.blocked{color:#ffb3a8}table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:10px;text-align:left;border-bottom:1px solid #34505f;vertical-align:top}pre{white-space:pre-wrap;word-break:break-word;font-size:12px}.scroll{overflow:auto}.muted{color:#9bb2bf}li{margin-bottom:8px}.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.shots img{width:100%;border-radius:10px}</style><main><p class="muted">BOARD ARENA · 01/12/2026 · Asia/Bangkok</p><h1>Báo cáo kiểm thử website</h1><p>250 kiểm tra tự động đạt. 49 ca trình duyệt đạt sau khi sửa bộ chọn của kịch bản. Chưa thể kết luận toàn bộ website hết lỗi: build mã nguồn hiện chưa đạt và trình biên dịch bị Windows chặn.</p><div class="cards"><div class="card"><b class="pass">93 / 93</b>API & SQLite</div><div class="card"><b class="pass">157 / 157</b>Luật & hiệu ứng game</div><div class="card"><b class="pass">49</b>Ca trình duyệt đạt</div><div class="card"><b class="fail">255</b>Lỗi TypeScript</div><div class="card"><b class="fail">185</b>Lỗi ESLint</div></div><h2>Kết luận cần xử lý</h2><section><ol><li><strong>Build đầy đủ thất bại:</strong> 255 lỗi TypeScript. <a href="build.log">Log đầy đủ</a>.</li><li><strong>Vite bị chặn bởi bảo mật Windows:</strong> esbuild.exe báo chứa virus hoặc phần mềm không mong muốn. Không thay đổi bảo vệ máy. <a href="vite-build.log">Log</a>.</li><li><strong>Chất lượng mã:</strong> 185 lỗi và 10 cảnh báo. <a href="eslint.json">Chi tiết ESLint</a>.</li><li><strong>MCP:</strong> node_repl có sẵn; Playwright MCP chưa được cung cấp trong phiên này. Kiểm thử chạy bằng Playwright cục bộ + Edge cách ly. Filesystem MCP đang trỏ D:\nodejs, chưa trỏ thư mục dự án.</li></ol></section><h2>Phạm vi đã kiểm thử</h2><section><ul><li>Tài khoản, cookie/phiên, CSRF, quyền admin và từ chối người chơi thường.</li><li>Ví demo, chống cộng trùng, giữ cược, hoàn cược, trả thưởng một lần, khóa xu, điều chỉnh ví, khuyến mãi nạp.</li><li>Cổng thanh toán giả lập, chữ ký webhook, trạng thái đơn, phân tách số dư demo/sandbox/live.</li><li>13 game offline: tải bàn, hình quân, ảnh máy tính/điện thoại; không tràn ngang trong các ảnh đo.</li><li>13 game online: hai phiên cách ly, tạo/vào phòng, gửi nước hợp lệ, so trạng thái hai phía, kết thúc ván.</li><li>10 màn admin; bật/tắt bảo trì; upload banner; cộng xu, khóa 200 xu và mở khóa qua UI.</li><li>HTTP/WebSocket, kết nối lại, mất kết nối 60 giây bằng thời gian giả lập, lưu/mở lại SQLite.</li></ul></section><h2>Giới hạn và môi trường</h2><section><p><strong>Giao diện trình duyệt là bản dist đã đóng gói ngày 20/11/2026, API chạy từ mã nguồn hiện tại với SQLite trong bộ nhớ.</strong> Không sử dụng hoặc sửa cơ sở dữ liệu thật.</p><ul><li>Browser tests exercised the existing packaged UI because fresh compilation is blocked.</li><li>Offline: opening and rendering all 13 games, images and viewport checks; not every game played to completion in UI. Rule tests include game simulations and edge cases.</li><li>Online: UI create/join/resign; first legal command sent via authenticated HTTP, followed by two-client canonical-state comparison and rendered-board check.</li><li>Payment provider tests use mocked sandbox responses and signed webhook fixtures. No live merchant charge, bank settlement or real-money refund was performed.</li><li>UI tested: demo topup, register/login/logout, denied admin access, 10 admin tabs, maintenance toggle, banner draft upload, credit/partial-lock/unlock. Other admin mutations are covered through automated API tests or read-only UI navigation.</li><li>No load/concurrency-at-scale test, external public hosting test, exhaustive accessibility audit, or full penetration test.</li><li>MCP configuration was not rewritten or reloaded.</li></ul></section><h2>Kết quả từng ca trình duyệt</h2><div class="scroll"><table><thead><tr><th>Ca kiểm thử</th><th>Kết quả</th><th>Chi tiết</th></tr></thead><tbody><tr><td>catalog-13</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>true</pre></details></td></tr><tr><td>offline-chess</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 393
+  }
+}</pre></details></td></tr><tr><td>offline-xiangqi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 393
+  }
+}</pre></details></td></tr><tr><td>offline-go</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-gomoku</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 393
+  }
+}</pre></details></td></tr><tr><td>offline-ludo</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-oanquan</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-cochem</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-coup</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-tycoon</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-shogi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-checkers</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-othello</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>offline-cothe</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;boardCount&quot;: 1,
+  &quot;broken&quot;: [],
+  &quot;size&quot;: {
+    &quot;view&quot;: 393,
+    &quot;scroll&quot;: 378
+  }
+}</pre></details></td></tr><tr><td>admin-denied-player</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>&quot;Normal player denied&quot;</pre></details></td></tr><tr><td>admin-dashboard</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>&quot;BOARD ARENA\nQUẢN TRỊ HỆ THỐNG\n\nKHÔNG GIAN QUẢN TRỊ\n\nTổng quan\nBanner &amp; sự kiện\nBảo trì trò chơi\nHiệu quả trò chơi\nNgười chơi\nLịch sử nạp\nƯu đãi nạp xu\nCấu hình thanh toán\nBảng xếp hạng\nRà soát giao dịch\n XU DEMO\n\nCổng ở môi trường Sandbox.\n\nTrở về sảnh game\nTRUNG TÂM ĐIỀU HÀNH\nqa_admin\n\nTHỐNG KÊ &amp; PHÂN TÍCH\n\nTổng quan\n\nNắm bắt hoạt động. Theo dõi dòng xu. Hiểu người chơi.\n\nLàm mới\nTừ ngày\nĐến ngày\nSố ván tối thiểu để xếp hạng\n1 ván\n5 ván\n10 ván\n20 ván\n50 ván\nÁp dụng\nNgày báo cáo theo UTC · Cập nhật 17:31:18\nĐang xem xu demo. Xu demo / kiểm thử tách khỏi xu thật. Thu nạp chỉ tính đơn Live đã xác minh, theo số tiền sau ưu đãi; chưa trừ phí cổng hoặc hoàn tiền. Tiền cược và quỹ thắng không phải doanh thu nền tảng.\nThu nạp Live · thực thu VNĐ\n0 ₫\nĐơn đã xác nhận · chưa trừ phí cổng\nXu nạp của ví đang xem\n1.000\n1 giao dịch thành công\nVán bắt đầu trong kỳ\n0\n0 bàn đang chơi hiện tại\nTổng tài khoản\n3\n2 tài khoản đang online\nXu nạp theo ngày\n\nXu nạp được ghi nhận thành công của ví đang xem\n\n1.000\n12-01\n\nCẦN CHÚ Ý\n\n0\nTín hiệu cần rà soát\n\nĐối chiếu sổ xu, nạp dồn và kết quả có xu lặp lại.\n\nMở danh sách rà soát\nTrò chơi được yêu thích\n\nXếp theo số ván online bắt đầu trong kỳ\n\nXem 13 trò\nTrò chơi\tVán bắt đầu\tNgười chơi\tHoàn thành\tTổng xu đặt\tPhí bàn\n01Cờ vua\t0\t0\t0\t0 xu\t0 ₫\n02Cờ tướng\t0\t0\t0\t0 xu\t0 ₫\n03Cờ vây\t0\t0\t0\t0 xu\t0 ₫\n04Cờ caro\t0\t0\t0\t0 xu\t0 ₫\n05Cờ thế\t0\t0\t0\t0 xu\t0 ₫\n06Cờ cá ngựa\t0\t0\t0\t0 xu\t0 ₫\n07Ô ăn quan\t0\t0\t0\t0 xu\t0 ₫\n08Cờ chém\t0\t0\t0\t0 xu\t0 ₫\n09Cờ úp\t0\t0\t0\t0 xu\t0 ₫\n10Cờ tỷ phú\t0\t0\t0\t0 xu\t0 ₫\n11Shogi\t0\t0\t0\t0 xu\t0 ₫\n12Cờ Đam\t0\t0\t0\t0 xu\t0 ₫\n13Othello\t0\t0\t0\t0 xu\t0 ₫\nBOARD ARENA · ADMIN\nSQLite · 13 game online · XU DEMO&quot;</pre></details></td></tr><tr><td>admin-mobile</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;view&quot;: 393,
+  &quot;scroll&quot;: 378
+}</pre></details></td></tr><tr><td>admin-tab-Tổng quan</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Banner &amp; sự kiện</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Bảo trì trò chơi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Hiệu quả trò chơi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Người chơi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Lịch sử nạp</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Ưu đãi nạp xu</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Cấu hình thanh toán</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Bảng xếp hạng</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>admin-tab-Rà soát giao dịch</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;alerts&quot;: []
+}</pre></details></td></tr><tr><td>maintenance-on-off</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>&quot;on/off saved&quot;</pre></details></td></tr><tr><td>banner-upload</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>&quot;Draft image uploaded&quot;</pre></details></td></tr><tr><td>wallet-admin-adjust-and-lock</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>&quot;Credit, partial lock, unlock through UI&quot;</pre></details></td></tr><tr><td>wallet-demo-topup-ui</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>4000</pre></details></td></tr><tr><td>online-chess</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-xiangqi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-go</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-gomoku</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-ludo</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-oanquan</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-cochem</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-coup</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-tycoon</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-shogi</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-checkers</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-othello</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>online-cothe</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>{
+  &quot;version&quot;: 2,
+  &quot;matched&quot;: true,
+  &quot;broken&quot;: [],
+  &quot;finished&quot;: &quot;finished&quot;
+}</pre></details></td></tr><tr><td>logout</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre>401</pre></details></td></tr><tr><td>register-ui</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre></pre></details></td></tr><tr><td>login-reject-wrong-password</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre></pre></details></td></tr><tr><td>login-ui</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre></pre></details></td></tr><tr><td>logout-ui</td><td class="pass">pass</td><td><details><summary>Xem</summary><pre></pre></details></td></tr></tbody></table></div><h2>Ảnh kiểm tra</h2><div class="shots"><a href="offline-chess.png"><img src="offline-chess.png" alt="Cờ vua">Cờ vua</a><a href="mobile-othello.png"><img src="mobile-othello.png" alt="Othello điện thoại">Othello điện thoại</a><a href="online-cothe.png"><img src="online-cothe.png" alt="Cờ thế online">Cờ thế online</a><a href="admin-desktop.png"><img src="admin-desktop.png" alt="Quản trị">Quản trị</a><a href="admin-wallet.png"><img src="admin-wallet.png" alt="Ví người chơi">Ví người chơi</a></div><h2>Log & dữ liệu</h2><p><a href="api-tests.log">API tests</a> · <a href="game-tests.log">Game tests</a> · <a href="summary.json">Tổng hợp JSON</a> · <a href="browser-results.json">Offline UI</a> · <a href="admin-results.json">Admin UI</a> · <a href="online-results.json">Online UI</a> · <a href="online-cothe-results.json">Cờ thế bổ sung</a></p><p class="muted">Các lần chạy đầu có lỗi bộ chọn tên nút / trạng thái phiên đã được điều chỉnh và chạy lại. Kết quả tổng hợp dùng lần xác minh cuối của mỗi ca. Không che lỗi build hoặc cảnh báo bảo mật.</p></main></html>

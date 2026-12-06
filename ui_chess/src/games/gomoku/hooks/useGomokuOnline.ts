@@ -1,3 +1,4 @@
+import { ROWS,COLS } from '../utils/constants';
 // src/games/gomoku/hooks/useGomokuOnline.ts
 import { useEffect } from "react";
 import type { Cell } from "../utils/checkWin";
@@ -30,6 +31,7 @@ export function useGomokuOnline({
   setPopup: (p: any) => void;
   setSeat: (s: Cell | null) => void;
   setRoomReady: (r: boolean) => void;
+  resetGame?:()=>void;
 }) {
   useEffect(() => {
     if (!enabled || !socket || !roomId) return;
@@ -67,7 +69,7 @@ export function useGomokuOnline({
 	  // ⭐ RESET TOÀN BỘ ONLINE STATE
 	  setSeat(null);
 	  setRoomReady(false);
-	  setBoard(createEmptyBoard()); // xem bên dưới
+	  setBoard(Array.from({length:ROWS},()=>Array.from({length:COLS},()=>null))); // xem bên dưới
 	  setTurn("X");
 	  setWinner(null);
 	};

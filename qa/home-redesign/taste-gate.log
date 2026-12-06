@@ -1,0 +1,113 @@
+gate: checking http://127.0.0.1:5187/ (gaming); this takes a few minutes on a CPU Chrome
+gate: 36 FAIL open
+  FAIL hero-fill        main#main-content > div.lobby-benefits "13 trò chơi trong một sảnh Luyện tập với"  [1440, 390]
+       the next section shows on the first screen: it starts at 542px on a 900px screen (the hero ends at 542px)
+       fix: let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load
+  FAIL flush            main#main-content > section.arena-hero > div.hero-art > img "img: chess-club.jpg"  [1440]
+       its last line sits 1px above the lower edge of section.arena-hero, where the ground changes to div.lobby-benefits
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL flush            section#games > div.arena-game-grid > article.arena-game-card:nth-of-type(13) "THIÊN CƠ KỲ  [1440, 390]
+       its last line sits 0px above the rule on top of section.lobby-play-banner
+       fix: give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)
+  FAIL row-gap          section#games > div.arena-game-grid > article.arena-game-card:nth-of-type(13) "THIÊN CƠ KỲ  [1440]
+       fills 24% of its grid row and leaves 76% of it empty on the right
+       fix: fill the row at this width: span the columns, or stack the split
+  FAIL card-layout      section#games > div.arena-game-grid "CHESS Cờ vua Mỗi nước đi, một bước tiến."  [1440]
+       13 of 13 cards drawn one way (one panel, ground, placement and fragment): copies of one card
+       fix: a card layout at most twice on a page: build the other sections another way
+  FAIL button-styles    (one screen)  [1440, 390]
+       3 button styles on one screen: soft, fill #25372e, outline #354e40 ("Thư viện game"); soft, fill #9fc7b8, outline #9fc7b8 ("Chọn trò chơi"); soft, outline #62776a ("Vào sảnh online"); the odd one out: "Vào sảnh online"
+       fix: one primary and one secondary button: one shape, one height per size, one label size
+  FAIL button-styles    (the page)  [1440, 390]
+       3 button styles on the page: soft, fill #25372e, outline #354e40 x2 ("Thư viện game"); soft, fill #9fc7b8, outline #9fc7b8 x1 ("Chọn trò chơi"); soft, outline #62776a x1 ("Vào sảnh online")
+       fix: one primary and one secondary button: one shape, one height per size, one label size
+  FAIL cta              main#main-content > section.lobby-play-banner "Một mình luyện cờ. Cùng bạn so tài."  [1440, 390]
+       the last section before the footer ends with no button
+       fix: add the action: a button in the hero, one on every priced item, one in the closing section
+  FAIL copy-headline    h1#hero-title "Thế giới cờ. Trong tầm tay."  [1440]
+       "Thế giới cờ. Trong tầm tay." does not name what is sold (webgame co, webgame, from flags)
+       fix: put the category noun in the h1 (and who it is for, or where), in 2 to 8 words
+  FAIL heading-scale    article.arena-game-card:nth-of-type(1) > button.game-card-play > div.game-card-copy > h3 "  [1440, 390]
+       an h3 at 22px, as large as the smallest h2 (21px) or larger (and 2 more like it: "Cờ tướng", "Cờ vây")
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL heading-scale    h2#library-title "Thư viện trò chơi 13"  [1440, 390]
+       h2 headings in 2 sizes, 21px ("Một mình luyện cờ. Cùng ") to 28px (x1.33)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL text-contrast    div.arena > aside.arena-rail > div.rail-bottom > span "BOARD ARENA CLUB"  [1440]
+       a caption, label or muted line in #718278 on #111714 reads 4.47:1 (needs 4.5:1)
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  FAIL text-contrast    div#top > header.arena-header > div.header-breadcrumb > span.header-slash "/"  [1440]
+       a caption, label or muted line in #708176 on #161c1a reads 4.19:1 (needs 4.5:1)
+       fix: body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels
+  FAIL section-gaps     main#main-content > section.arena-hero / main#main-content > div.lobby-benefits  [1440]
+       25px between these sections, -62% against the median 66px
+       fix: use one gap between sections (all within 25% of each other)
+  FAIL links            div.arena > aside.arena-rail > div.rail-bottom > a "Quản trị"  [1440]
+       "Quản trị" goes to #admin, which is not on this page
+       fix: point every link at a real section, page or file
+  FAIL links            main#main-content > footer.arena-footer > a:nth-of-type(2) "Quản trị"  [1440]
+       "Quản trị" goes to #admin, which is not on this page
+       fix: point every link at a real section, page or file
+  FAIL focus-visible    section#games > div.library-heading:nth-of-type(1) > label.library-search > input  [1440]
+       Tab stop 13, input "": it shows no change when focused
+       fix: keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus
+  FAIL run-on           h2#library-title "Thư viện trò chơi13"  [1440]
+       "Thư viện trò chơi | 13": the heading runs its first sentence into the grey second one with no stop
+       fix: end the heading's first sentence with a full stop before its grey second one ("Rooms and prices. Breakfast included.")
+  FAIL moment-none      (the page)  [1440]
+       a gaming page (--type) deals no moment: every kind carries one, two on a long page (moments.md)
+       fix: deal one (moments.mjs pick --page gaming) and mount it in its own section
+  FAIL hero-screen      main#main-content > section.arena-hero "BOARD ARENA · WEBGAMEThế giới cờ.Trong t"  [1440]
+       the hero ends at 542px on a 900px screen, 358px above the fold: it ends at the fold, 1px either way (SR-1)
+       fix: make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter
+  FAIL hero-screen      main#main-content > div.lobby-benefits "13 trò chơi trong một sảnh Luyện tập với"  [1440]
+       358px of the next section shows on the first screen (from 542px on a 900px screen): nothing below the hero shows at load (SR-1)
+       fix: end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)
+  FAIL section-height   main#main-content > div.lobby-benefits "13 trò chơi trong một sảnh Luyện tập với"  [1440]
+       the section is 66px tall (0.1 screens), 834px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height   section#games "TÌM BÀN CỜ CỦA BẠNThư viện trò chơi13Tìm"  [1440]
+       the section starts at 608px, 292px above the screen grid (1 x 900px): sections start on whole screens (and 2 more like it: "BOARD ARENACờ trí tuệ & ", "BOARD ARENA · WEBGAMEThế") (SR-2)
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL section-air      main#main-content > div.lobby-benefits "13 trò chơi trong một sảnh Luyện tập với"  [1440]
+       the content fills 21.1% of the section's height (14 of 66px): 55% or more (40% WARN) (SR-3)
+       fix: fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block
+  FAIL one-section      h2#library-title "Thư viện trò chơi13"  [1440]
+       the screen at scroll 110px (the top of section 1) shows 402px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 1: a screen shows one section (another may peek 8
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section      h2#play-banner-title "Một mình luyện cờ. Cùng bạn so tài."  [1440]
+       the screen at scroll 1647px (the top of section 4) shows 120px of section 4 and the heading of section 4 whole and the content of 3 sections, over 24px each beside section 3: a screen shows one section (another may peek 
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section      main#main-content > div.lobby-benefits "13 trò chơi trong một sảnh Luyện tập với"  [1440]
+       a <div> sits directly in <main>: every part of <main> is a <section> (SR-4)
+       fix: put every block of <main> in a <section>, and give a band its own section instead of a ground inside one
+  FAIL container-edges  main#main-content > section.lobby-play-banner "Một mình luyện cờ. Cùng bạn so tài.Chọn "  [1440]
+       the content of section 4 runs 373px from the left and 67px from the right (read from its outermost blocks: no .wrap): the page's container starts at 256px; 373 and 67px are not one margin; the margin is 64-120px at 1440p
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges  div#top > header.arena-header "Sảnh game/Chơi theo cách của bạnTài khoả"  [1440]
+       the nav's content runs 287px from the left and 36px from the right (read from its outermost blocks: no .wrap): the page's container starts at 256px; 287 and 36px are not one margin; the margin is 64-120px at 1440px (one 
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges  main#main-content > section.arena-hero "BOARD ARENA · WEBGAMEThế giới cờ.Trong t"  [1440]
+       the content of section 1 runs 257px from the left and 37px from the right (read from its outermost blocks: no .wrap): 257 and 37px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px e
+       fix: use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone
+  FAIL container-edges  div#root "Đi đến nội dung chínhBOARDARENAKHÔNG GIA"  [1440]
+       a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  main#main-content > section.lobby-play-banner > div.play-banner-mark  [1440]
+       a box runs 287-349px, outside the container lines of section 4 at 373-1373px: full width is for background layers and grounds only (SR-6)
+       fix: keep it inside the container lines (.wrap): full width is for background layers and grounds only
+  FAIL container-edges  h2#library-title > span.library-count "13"  [1440]
+       1 text block starts on a left line at x 496, 240px from the container's left: text starts on the container's left, or on one split line (x 744, 842, 940) (SR-6)
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL container-edges  h1#hero-title "Thế giới cờ.Trong tầm tay."  [1440]
+       2 text blocks start on a left line at x 294, 38px from the container's left: text starts on the container's left, or on one split line (x 744, 842, 940) (also "Từ bàn cờ quen thuộc đến những t") (and 1 more like it: "Thế
+       fix: start the text on the container's left, or on the one split line every split shares
+  FAIL off-grid         div.arena > aside.arena-rail > nav.rail-navigation > button.rail-link.active "Thư viện gam  [390]
+       left edge at 11px, 7px off the page margin at 18px (21 elements, like span.arena-mark)
+       fix: move it onto the page margin, or the column edge its section uses
+  FAIL container        page  [1440, 390]
+       no .wrap
+       fix: put the content in one .wrap
+  21 WARN (not blocking), first: assets (the page); flush main#main-content > div.lobby-benefits >; flush main#main-content > section.lobby-play-b; copy-headings article.arena-game-card:nth-of-type(1) >; copy-buttons div#root > div.arena > a.lobby-skip "Đi 
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 36 (round 1 of 3)

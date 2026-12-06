@@ -1,5 +1,5 @@
 // src/games/go/utils/goCandidates.ts
-import type { Board, Stone } from "./rules";
+import type { Board } from "./rules";
 
 const DIRS = [
   [1,0],[-1,0],[0,1],[0,-1]

@@ -1,0 +1,30 @@
+{
+  "id": "b1a1a58c-207b-425c-8432-d4eaddf76609",
+  "privateDenied": "Không tìm thấy map hoặc bạn không có quyền truy cập.",
+  "rating": {
+    "count": 1,
+    "average": 5,
+    "mine": 5
+  },
+  "latest": 2,
+  "share": "http://127.0.0.1:5187/blockhaven/community/?repository=local&map=b1a1a58c-207b-425c-8432-d4eaddf76609&version=1",
+  "remoteTitle": "QA Remote Tower",
+  "play": {
+    "worldId": "wda3452217a254490b6d4d954a59bfa26",
+    "mode": "cloud",
+    "kind": "structure",
+    "asset": [
+      2,
+      1,
+      1
+    ]
+  },
+  "placed": "Đã đặt công trình. Trạng thái lưu: Đã lưu trên máy chủ",
+  "builtWorld": {
+    "id": "03b89185-bb1c-44ce-9be1-1dbe1b74dd99",
+    "kind": "world",
+    "visibility": "private",
+    "author": "World Builder"
+  },
+  "errors": []
+}

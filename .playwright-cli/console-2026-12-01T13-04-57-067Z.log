@@ -1,0 +1,790 @@
+[    3867ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[    4134ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[    4135ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=plu2x4qv:1
+[    4136ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=plu372um:1
+[    4136ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[    4278ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/:1
+[    5194ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[    6504ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=plw0b9y7:1
+[    7514ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   10536ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=plz3xnhd:1
+[   11560ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   13942ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pm1qu3cx:1
+[   14966ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   19977ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pm6eifa8:1
+[   20999ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   26035ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmb2h419:1
+[   27092ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   32113ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmfri0ap:1
+[   33134ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   38157ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmkfipzt:1
+[   38169ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   39030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   43189ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmobgd5x:1
+[   43199ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   44014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   44018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   48206ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pms6qnw6:1
+[   48219ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   49017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   53230ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmw28tgn:1
+[   53243ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   54023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   54026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   58259ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pmzxx77m:1
+[   58272ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   59020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   63291ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pn3tpes9:1
+[   63301ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   64020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   64025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[   64028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   68310ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pn7p5lpz:1
+[   68323ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   69031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   73343ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnbkvv7x:1
+[   73369ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   74022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   74023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   78377ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnfgw4y0:1
+[   78392ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   79020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   83411ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnjclu9i:1
+[   83438ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   84020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   84024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   88456ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnn8rhxd:1
+[   88485ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   89021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   93508ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnr51mbw:1
+[   93537ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   94021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[   94024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[   98548ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnv13ucv:1
+[   98594ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[   99021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  103618ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pnyxvtuv:1
+[  103678ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  104021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  104024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  108691ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=po2ur2ik:1
+[  108765ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  109018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  113773ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=po6s1i69:1
+[  113924ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  114025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  114028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  118945ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=poaro8zs:1
+[  119022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  119070ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  124015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  124018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  124018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  124076ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=poeqclyp:1
+[  124171ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  129020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  129187ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=poiob1bs:1
+[  129335ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  134023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  134028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  134352ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pomnldm8:1
+[  134677ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  139029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  139697ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=poqs4v1g:1
+[  140261ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  144031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  144037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  145281ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pov363rh:1
+[  145842ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  149026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  150866ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pozecw56:1
+[  152100ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  154021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  154028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  157122ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pp484zmu:1
+[  157686ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  159030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  162695ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pp8izuoq:1
+[  163844ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  164019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  164027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  168870ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ppdaghuy:1
+[  169025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  170587ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  174023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  174027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  175597ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ppiheqxu:1
+[  177097ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  179020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  182119ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ppnigg5h:1
+[  184022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  184026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  184033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  184986ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  189020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  189997ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pptle816:1
+[  194030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  194037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  194357ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  199028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  199367ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pq0tmg09:1
+[  204023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  204027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  204100ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  209031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  209125ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pq8cmnm8:1
+[  214014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  214023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  214125ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  219019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  219145ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pqg2zrqd:1
+[  224033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  224047ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  224105ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  229025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  229119ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pqns0gwu:1
+[  230299ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  234017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  234027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  235310ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pqsk4uza:1
+[  236633ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  239024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  241654ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pqxgavm7:1
+[  241664ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  244034ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  244042ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  244048ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  246681ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pr1bso41:1
+[  246695ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  249021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  251714ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pr57o5yg:1
+[  251724ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  254014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  254021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  256748ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pr93g9dv:1
+[  256760ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  259022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  261780ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prczbhxp:1
+[  261797ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  264020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  264023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  266814ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prgv4k5d:1
+[  266829ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  269028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  271851ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prkr3pzr:1
+[  271860ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  274021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  274025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  276876ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prommqtg:1
+[  276905ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  279031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  281921ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prsiqmvv:1
+[  281964ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  284028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  284031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  286974ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=prwf8c02:1
+[  287010ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  289028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  292021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ps0bbugi:1
+[  292067ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  294019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  294019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  297086ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ps4849lp:1
+[  297245ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  299018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  302265ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ps87vonv:1
+[  302375ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  304021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  304031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  304032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  307393ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=psc6a1xv:1
+[  307950ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  309015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  312968ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=psgh6yas:1
+[  313653ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  314029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  314032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  318669ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pskvluvy:1
+[  319030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  319609ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  324024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  324029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  324633ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=psph6pz2:1
+[  326544ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  329030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  331561ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=psutk3tn:1
+[  333409ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  334016ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  334024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  338432ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pt04io84:1
+[  339021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  343172ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  344017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  344021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  348185ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pt7nf2zb:1
+[  349030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  349461ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  354021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  354024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  354472ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ptci2bth:1
+[  356803ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  359019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  361815ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pti6117u:1
+[  361825ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  364027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  364037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  364037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  366845ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ptm1tmyw:1
+[  366851ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  369025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  371860ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ptpx3isy:1
+[  371872ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  374020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  374027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  376891ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pttstfsf:1
+[  376899ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  379027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  381915ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=ptxocmm1:1
+[  381931ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  384020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  384023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  386943ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pu1k2lei:1
+[  386959ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  389017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  391983ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pu5g0dyn:1
+[  391998ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  394014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  394024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  397012ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pu9btm0w:1
+[  397027ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  399023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  402048ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pud7lf8r:1
+[  402076ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  404020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  404026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  407091ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=puh3omaf:1
+[  407119ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  409026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  412130ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pukzovkg:1
+[  412176ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  414015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  414021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  417202ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=puowk6o1:1
+[  417342ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  419033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  422356ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pusvpp5f:1
+[  422556ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  424026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  424033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  424035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  427571ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=puwwnjs6:1
+[  428022ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  429033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  433042ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pv14j29m:1
+[  434030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  434036ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  434259ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  439033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  439283ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pv5xwyo7:1
+[  439809ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  444022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  444032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  444832ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pva82gpr:1
+[  448778ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  449030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  453799ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pvh56ulu:1
+[  454018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  454023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  455064ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  459029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  460086ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pvlzuuzy:1
+[  461889ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  464019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  464020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  466912ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pvr9fs19:1
+[  469019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  471025ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  474027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  474030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  476040ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pvyazqcr:1
+[  477702ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  479019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  482718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pw3gj00q:1
+[  482729ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  484019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  484025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  484028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  487751ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pw7c96bw:1
+[  487762ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  489019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  492783ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwb80opd:1
+[  492796ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  494012ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  494015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  497811ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwf3nsii:1
+[  497822ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  499024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  502833ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwiz72kt:1
+[  502843ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  504021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  504024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  507869ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwmv1hqo:1
+[  507883ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  509020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  512898ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwqqrio3:1
+[  512913ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  514022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  514034ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  517925ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwumfuhi:1
+[  517940ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  519020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  522954ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pwyi5285:1
+[  522969ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  524013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  524023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  527987ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=px2dz41n:1
+[  528038ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  529017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  533062ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=px6av762:1
+[  533137ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  534027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  534034ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  538147ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxa86k1p:1
+[  538288ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  539026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  543311ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxe7l3nj:1
+[  543530ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  544029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  544039ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  544040ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  548551ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxi96nx6:1
+[  548705ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  549031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  553727ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxm8v7uf:1
+[  554021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  554031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  554516ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  559028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  559529ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxqq592y:1
+[  560984ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  564030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  564037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  565996ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pxvpr601:1
+[  569020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  569501ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  574026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  574030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  574520ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=py2ak4hw:1
+[  575860ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  579029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  580871ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=py770ih9:1
+[  582996ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  584026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  584029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  588020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pycpjtfd:1
+[  589020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  592547ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  594030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  594037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  597562ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pyk2k5ib:1
+[  599027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  599355ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  604035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  604044ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  604054ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  604375ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pypbunxf:1
+[  604388ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  609030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  609405ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pyt7jdv5:1
+[  609417ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  614023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  614028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  614439ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pyx3e703:1
+[  614447ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  619026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  619461ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pz0z0sp5:1
+[  619467ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  624017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  624026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  624483ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pz4ubt7t:1
+[  624499ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  629027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  629511ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pz8q13ao:1
+[  629526ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  634023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  634028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  634550ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzcm1gke:1
+[  634568ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  639021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  639582ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzghtwl0:1
+[  639612ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  644022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  644030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  644632ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzke2hv5:1
+[  644664ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  649014ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  649689ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzoai2z9:1
+[  649745ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  654021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  654027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  654769ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzs7neoc:1
+[  654828ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  659031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  659841ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=pzw4lklc:1
+[  659939ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  664032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  664033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  664039ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  664963ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q002sj4j:1
+[  665116ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  669019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  670126ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q04294d2:1
+[  670730ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  674031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  674033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  675741ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q08e7s07:1
+[  676005ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  679018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  681019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q0cguu0v:1
+[  682494ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  684011ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  684020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  687512ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q0hh6glz:1
+[  689025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  690866ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  694026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  694034ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  695881ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q0nxmdq6:1
+[  698356ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  699030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  703371ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q0tpms7j:1
+[  704028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  704035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  705834ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  709032ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  710850ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q0zhflru:1
+[  711896ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  714028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  714037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  716906ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q145olqd:1
+[  718240ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  719022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  723256ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q191ye9i:1
+[  724021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  724027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  724037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  724718ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  729028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  729730ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q1e1v7ol:1
+[  734024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  734028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  734149ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  739017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  739159ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q1lbu3cc:1
+[  741636ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  744016ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  744025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  746661ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q1r4763o:1
+[  748766ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  749031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  753781ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q1wm0d16:1
+[  754015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  754027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  754841ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  759028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  759852ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q21aqgwv:1
+[  763627ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  764020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  764026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  768639ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q282n17u:1
+[  769025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  771163ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  774031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  774040ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  776180ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q2dw7x54:1
+[  777641ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  779018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  782652ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q2ivx0uh:1
+[  784028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  784036ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  784039ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  785117ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  789026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  790135ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q2ontp68:1
+[  793830ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  794021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  794025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  798843ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q2vdrwyh:1
+[  799018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  802509ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  804009ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  804015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  807534ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q32326rx:1
+[  809029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  812387ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  814016ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  814024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  817405ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q39pbl8s:1
+[  819027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  819465ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  824019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  824024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  824483ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q3f5xavp:1
+[  827436ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  829021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  832458ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q3lbf2mh:1
+[  834013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  834019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  836850ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  839025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  841869ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q3skvzaa:1
+[  844023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  844036ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  844037ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  846160ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  849026ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  851178ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q3zrhgwc:1
+[  854016ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  854024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  855234ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  859022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  860254ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q46rkvns:1
+[  863995ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  864033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  864041ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  869011ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q4diub27:1
+[  869019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  870511ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  874022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  874025ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  875520ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q4ijnsja:1
+[  879031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  879469ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  884020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  884030ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  884484ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q4pgn8g2:1
+[  888880ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  889021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  893900ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q4wq6bjv:1
+[  894022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  894029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  896844ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  899031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  901861ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q52vaa1a:1
+[  903696ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  904027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  904031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  904042ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  908718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q585sgwn:1
+[  909027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  911821ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  914027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  914028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  916843ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q5efi4ct:1
+[  918651ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  919023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  923664ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q5joyblb:1
+[  924022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  924028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  925940ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  929017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  930966ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q5pbqdnm:1
+[  933383ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  934020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  934029ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  938398ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q5v28zyn:1
+[  939024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  939461ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  944028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  944035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  944476ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q5zr3vmt:1
+[  947723ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  949016ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  952736ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q664gjcd:1
+[  954027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  954034ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  954149ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  959019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  959169ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6b3b5vv:1
+[  962648ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  964019ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  964027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[  964028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  967666ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6hn6w69:1
+[  967675ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  969020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  972689ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6lisb6e:1
+[  972702ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  974028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  974035ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  977725ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6pem7xy:1
+[  977738ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  979017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  982752ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6ta977z:1
+[  982759ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  984027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  984033ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  987779ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q6x5ulrc:1
+[  987786ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  989020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  992806ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q711nc43:1
+[  992819ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  994013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[  994013ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[  997843ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q74xiltb:1
+[  997856ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[  999024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1002874ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q78t9k4p:1
+[ 1002902ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1004009ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1004012ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1007919ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7cpfy5x:1
+[ 1007933ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1009020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1012945ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7gkzvm1:1
+[ 1012971ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1014018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1014022ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1017991ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7kh86qu:1
+[ 1018036ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1019020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1023055ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7odvpp9:1
+[ 1023191ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1024027ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1024028ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1024031ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1028216ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7sd5qid:1
+[ 1028523ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1029024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1033534ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q7wh113d:1
+[ 1033864ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1034024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1034024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1038878ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q80leq8l:1
+[ 1039017ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1039329ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1044020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1044021ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1044349ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q84tesf3:1
+[ 1046778ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1049018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1051799ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q8akahoo:1
+[ 1054020ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1054024ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1055835ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1059015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1060857ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q8hjv9zm:1
+[ 1063485ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1064015ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/promotions:1
+[ 1064018ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1068508ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=q8nggklu:1
+[ 1069023ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1073090ms] [LOG] 🔌 Socket connected: BCOlxc8tHmg41kuyAAAA @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1084051ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1096838ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1096947ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1096954ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1096969ms] [LOG] 🔌 Socket connected: 8lDD91jRbMJNKD94AAAB @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1097019ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:14223
+[ 1097787ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1097791ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1156944ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1191224ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1191337ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1191385ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1191719ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1191911ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1191967ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1192070ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/:1
+[ 1192098ms] [LOG] 🔌 Socket connected: IPAeVjw6iLygpnrmAAAD @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1247894ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1248033ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1248521ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1248689ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1248738ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1248897ms] [LOG] 🔌 Socket connected: McLiHElcJj01sqLWAAAE @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1250353ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1250360ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1335997ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1336111ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336117ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336118ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336148ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336478ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1336662ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336790ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/:1
+[ 1336814ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1336816ms] [LOG] 🔌 Socket connected: DHJZbU1p-BhQ3D7nAAAI @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1338290ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1338310ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1435813ms] [LOG] ❌ Socket disconnected @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:14
+[ 1436481ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/arena-socket/?EIO=4&transport=polling&t=qgjdtqzu:1
+[ 1436491ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/arena-socket/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1436526ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=qgjf32wo:1
+[ 1436536ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1436616ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1437198ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/arena-socket/?EIO=4&transport=polling&t=qgjxs4nv:1
+[ 1437205ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/arena-socket/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1438243ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/arena-socket/?EIO=4&transport=polling&t=qgkqum1y:1
+[ 1438262ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1438299ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/arena-socket/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1438677ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1438726ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/rooms:1
+[ 1439137ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/arena-socket/?EIO=4&transport=polling&t=qglflno1:1
+[ 1439147ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/arena-socket/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1439291ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/socket.io/?EIO=4&transport=polling&t=qgljxhg8:1
+[ 1439303ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:5187/socket.io/?EIO=4&transport=websocket' failed: Connection closed before receiving a handshake response @ http://127.0.0.1:5187/node_modules/.vite/deps/socket__io-client.js?v=5ad12c17:1524
+[ 1441602ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5187/api/arena/games:1
+[ 1442695ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1442722ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/rooms:1
+[ 1444359ms] [LOG] 🔌 Socket connected: CdrGCz36US-DGn1IAAAB @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1456621ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1516621ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1535292ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1535399ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1535462ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1535463ms] [LOG] 🔌 Socket connected: MjW-Q2hQt44_rwqcAAAC @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1535809ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1536030ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1536048ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1536170ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/:1
+[ 1536175ms] [LOG] 🔌 Socket connected: CIlu4ZsrYW2q7HoXAAAD @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1536347ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1536349ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1542510ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o @ http://127.0.0.1:5187/:1
+[ 1542908ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) @ http://127.0.0.1:5187/:1
+[ 1543496ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o @ http://127.0.0.1:5187/:1
+[ 1544173ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o @ http://127.0.0.1:5187/:1
+[ 1544864ms] [VERBOSE] [DOM] Password forms should have (optionally hidden) username fields for accessibility: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o @ http://127.0.0.1:5187/:1
+[ 1545649ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1836856ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1837057ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1837119ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1837140ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1837199ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1837201ms] [LOG] 🔌 Socket connected: qARRqdvN23hcouh5AAAT @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1837576ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1837874ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1837953ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1838086ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5187/:1
+[ 1838125ms] [LOG] 🔌 Socket connected: hspMWuMWuRhc1OT_AAAU @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1840105ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1840118ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1895594ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1895729ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1895754ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1896218ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1896415ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1896429ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1896627ms] [LOG] 🔌 Socket connected: 3UViWhzY9L_3uMsrAAAX @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1898403ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1898410ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1966884ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1967008ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1967017ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1967428ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5187/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[ 1967625ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1967628ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1967788ms] [LOG] 🔌 Socket connected: hXNSBENxu-oIkmAaAAAd @ http://127.0.0.1:5187/src/context/SocketProvider.tsx:13
+[ 1969299ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1
+[ 1969308ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5187/api/arena/me:1

@@ -1,0 +1,71 @@
+TAP version 13
+# Unknown block moon_crystal replacing with air
+# Subtest: WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+ok 1 - WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+  ---
+  duration_ms: 106.4752
+  type: 'test'
+  ...
+# Subtest: Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+ok 2 - Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+  ---
+  duration_ms: 165.5851
+  type: 'test'
+  ...
+# Subtest: MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+ok 3 - MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+  ---
+  duration_ms: 1.1614
+  type: 'test'
+  ...
+# Subtest: export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+ok 4 - export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+  ---
+  duration_ms: 111.2428
+  type: 'test'
+  ...
+# Subtest: strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+ok 5 - strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+  ---
+  duration_ms: 120.5253
+  type: 'test'
+  ...
+# Subtest: mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+ok 6 - mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+  ---
+  duration_ms: 2.7363
+  type: 'test'
+  ...
+# Subtest: worker limits and round-trip payload never change a world while analyzing
+ok 7 - worker limits and round-trip payload never change a world while analyzing
+  ---
+  duration_ms: 1127.1652
+  type: 'test'
+  ...
+# Subtest: rotation and negative chunk boundaries preserve direction, skip unknown/air, and respect height
+ok 8 - rotation and negative chunk boundaries preserve direction, skip unknown/air, and respect height
+  ---
+  duration_ms: 9.4085
+  type: 'test'
+  ...
+# Subtest: placement saves before writing, refuses occupied cells, restores full metadata/containers, guards later edits
+ok 9 - placement saves before writing, refuses occupied cells, restores full metadata/containers, guards later edits
+  ---
+  duration_ms: 11.9814
+  type: 'test'
+  ...
+# Subtest: cancellation after edits rolls back and never persists a partial checkpoint
+ok 10 - cancellation after edits rolls back and never persists a partial checkpoint
+  ---
+  duration_ms: 9.5104
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2206.667

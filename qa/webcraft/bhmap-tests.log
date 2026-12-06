@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: bhmap gzip/none, chunk edges, namespaces, unknown states and attribution round-trip
+ok 1 - bhmap gzip/none, chunk edges, namespaces, unknown states and attribution round-trip
+  ---
+  duration_ms: 20.1389
+  type: 'test'
+  ...
+# Subtest: public world shares native IDs/metadata/seed/dimension while removing private data; source remains identical
+ok 2 - public world shares native IDs/metadata/seed/dimension while removing private data; source remains identical
+  ---
+  duration_ms: 116.2493
+  type: 'test'
+  ...
+# Subtest: schema/version/privacy/checksum, palette bounds, holes/overlap and gzip bombs are rejected
+ok 3 - schema/version/privacy/checksum, palette bounds, holes/overlap and gzip bombs are rejected
+  ---
+  duration_ms: 18.3848
+  type: 'test'
+  ...
+# Subtest: Minecraft converters retain geometry/states and explicit public attribution in both supported formats
+ok 4 - Minecraft converters retain geometry/states and explicit public attribution in both supported formats
+  ---
+  duration_ms: 257.7599
+  type: 'test'
+  ...
+# Subtest: worker parse/export/convert use bhmap without storing source account fields
+ok 5 - worker parse/export/convert use bhmap without storing source account fields
+  ---
+  duration_ms: 2467.4735
+  type: 'test'
+  ...
+# Subtest: public example fixes canonical hash and local converter validates, round-trips, and refuses overwrites
+ok 6 - public example fixes canonical hash and local converter validates, round-trips, and refuses overwrites
+  ---
+  duration_ms: 3444.6847
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7131.8386

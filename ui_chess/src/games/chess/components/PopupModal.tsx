@@ -1,3 +1,4 @@
+import type { PopupProps } from '@/games/common/ui-types';
 // src/games/chess/components/PopupModal.tsx
 import {
   Dialog,
@@ -7,7 +8,7 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 
-export function PopupModal({ popup, setPopup }) {
+export function PopupModal({ popup, setPopup: _setPopup }: PopupProps) {
   const isOpen = popup.type !== null;
 
   return (

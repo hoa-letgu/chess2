@@ -1,13 +1,13 @@
-import { MatchHeader, MatchPlayers } from '@/features/arena/MatchSurface';
+import { MatchHeader,MatchPlayers } from '@/features/arena/MatchSurface';
 // src/games/gomoku/GomokuGame.tsx
-import React, { useState, useEffect } from "react";
+import { useSocket } from "@/context/SocketProvider";
+import { useEffect,useState } from "react";
 import { GomokuBoard } from "./components/GomokuBoard";
 import { PopupModal } from "./components/PopupModal";
-import { ROWS, COLS } from "./utils/constants";
-import { checkWin, type Pos } from "./utils/checkWin";
 import { useGomokuBot } from "./hooks/useGomokuBot";
 import { useGomokuOnline } from "./hooks/useGomokuOnline";
-import { useSocket } from "@/context/SocketProvider";
+import { checkWin,type Pos } from "./utils/checkWin";
+import { COLS,ROWS } from "./utils/constants";
 
 type Cell = "X" | "O" | null;
 
@@ -36,11 +36,7 @@ export default function GomokuGame({onExit}:{onExit:()=>void}) {
 
   /* ===== MODE ===== */
   const [mode, setMode] = useState<"bot" | "online" | null>("bot");
-
-
-  /* ===== ROOM UI ===== */
-  const [newRoomName, setNewRoomName] = useState("");
-  const [roomList, setRoomList] = useState<any[]>([]);
+  const [, setRoomList] = useState<any[]>([]);
 
   /* ===== POPUP ===== */
   const [popup, setPopup] = useState<any>({ type: null });
@@ -55,7 +51,7 @@ export default function GomokuGame({onExit}:{onExit:()=>void}) {
       if (!roomReady) return;           // ⭐ CHƯA ĐỦ 2 NGƯỜI
       if (seat !== turn) return;        // ⭐ KHÔNG PHẢI LƯỢT MÌNH
 
-      socket.emit("gomoku:move", { roomId, r, c });
+      socket?.emit("gomoku:move", { roomId, r, c });
       return;
     }
 
@@ -167,7 +163,7 @@ export default function GomokuGame({onExit}:{onExit:()=>void}) {
 	  {mode === "online" && (
 		  <button
 			onClick={() => {
-			  socket.emit("gomoku:room:leave", { roomId });
+			  socket?.emit("gomoku:room:leave", { roomId });
 			  resetAll();
 			}}
 			className="mt-2 px-4 py-2 bg-red-600 rounded"

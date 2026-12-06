@@ -1,0 +1,25 @@
+[   12689ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=dd2b18f7:20103
+[   13251ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   13265ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   13315ms] [LOG] 🔌 Socket connected: 9YYKNDAuwnFarBP6AAAA @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[   73116ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  133107ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  158757ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=dd2b18f7:20103
+[  159238ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  159242ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  159296ms] [LOG] 🔌 Socket connected: 28ECQv96o9OdK-SFAAAB @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  164638ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=dd2b18f7:20103
+[  164908ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  164922ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  164966ms] [LOG] 🔌 Socket connected: _u8ZRxzUThyX-zUUAAAC @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  224980ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  284856ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  344859ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  404840ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  440024ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=dd2b18f7:20103
+[  440323ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  440328ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  440374ms] [LOG] 🔌 Socket connected: 3CouewEc2jzLKiLEAAAD @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  500249ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  560259ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  620257ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1

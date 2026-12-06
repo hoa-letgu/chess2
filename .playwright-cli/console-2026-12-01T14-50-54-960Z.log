@@ -1,0 +1,11 @@
+[    8638ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5186/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[    9312ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5186/api/arena/me:1
+[    9334ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5186/api/arena/me:1
+[    9573ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5186/:1
+[    9682ms] [LOG] 🔌 Socket connected: 0i3i1D4jsoNrcYxTAAAA @ http://127.0.0.1:5186/src/context/SocketProvider.tsx:13
+[   14303ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5186/node_modules/.vite/deps/react-dom_client.js?v=5ad12c17:20103
+[   14693ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5186/api/arena/me:1
+[   14721ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5186/api/arena/me:1
+[   14746ms] [LOG] 🔌 Socket connected: WUXb-FhrHa_zi1suAAAB @ http://127.0.0.1:5186/src/context/SocketProvider.tsx:13
+[   22601ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://127.0.0.1:5186/:1
+[   74660ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5186/api/arena/me:1

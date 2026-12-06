@@ -27,7 +27,7 @@ test('public server exposes only built files, SPA routes and the shared API',asy
  for(const path of ['/','/admin','/rooms/example']){const r=await fetch(base+path);assert.equal(r.status,200);assert.equal(await r.text(),'<h1>Public Arena</h1>');assert.equal(r.headers.get('cache-control'),'no-store');assert.equal(r.headers.get('x-content-type-options'),'nosniff');}
  assert.equal(await (await fetch(base+'/assets/app.js')).text(),'console.log("built")');
  for(const path of ['/.env','/server.js','/src/App.tsx','/api/not-found','/assets/missing.js'])assert.equal((await fetch(base+path)).status,404,path);
- assert.equal((await (await fetch(base+'/api/arena/games')).json()).games.length,13);
+ assert.equal((await (await fetch(base+'/api/arena/games')).json()).games.length,18);
  assert.equal((await fetch(base+'/api/arena/me')).status,401);
 });
 test('public origin checks keep same-host HTTPS and reject cross-site socket origins',()=>{

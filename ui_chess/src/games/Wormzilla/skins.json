@@ -1,0 +1,17 @@
+[
+  {"id":0,"key":"neon-lime","name":"Neon Lá","rarity":"classic","colors":["#a8ff5c","#26cf98"],"pattern":"solid","ornament":"none","sprite":"","description":"Sắc xanh nguyên bản, nhẹ nhàng mà nổi bật."},
+  {"id":1,"key":"violet","name":"Tím Mộng","rarity":"classic","colors":["#a18aff","#6752cf"],"pattern":"solid","ornament":"none","sprite":"","description":"Tím neon nguyên bản của đấu trường."},
+  {"id":2,"key":"candy","name":"Hồng Kẹo","rarity":"classic","colors":["#ff72bb","#b94392"],"pattern":"solid","ornament":"none","sprite":"","description":"Một chút ngọt ngào giữa cuộc đua."},
+  {"id":3,"key":"ocean","name":"Biển Xanh","rarity":"classic","colors":["#54dcff","#228dcd"],"pattern":"solid","ornament":"none","sprite":"","description":"Xanh trong như làn nước phát sáng."},
+  {"id":4,"key":"amber","name":"Hổ Phách","rarity":"classic","colors":["#ffc76a","#dd8738"],"pattern":"solid","ornament":"none","sprite":"","description":"Ánh cam ấm áp của bộ màu gốc."},
+  {"id":5,"key":"jade-sprite","name":"Lục Ngọc","rarity":"rare","colors":["#16e949","#05dace"],"pattern":"sprite","ornament":"none","sprite":"green","description":"Rắn mắt tròn đáng yêu từ bộ Snake Sprites CC0."},
+  {"id":6,"key":"honey-sprite","name":"Vàng Mật","rarity":"rare","colors":["#ffed44","#e0ac10"],"pattern":"sprite","ornament":"none","sprite":"yellow","description":"Bộ sprite vàng tươi của Bas de Reuver."},
+  {"id":7,"key":"cyber","name":"Cyber Samurai","rarity":"epic","colors":["#23edff","#fc60e6","#354b87"],"pattern":"armor","ornament":"none","sprite":"","description":"Giáp kim loại tối và đường mạch điện neon."},
+  {"id":8,"key":"galaxy","name":"Ngân Hà","rarity":"epic","colors":["#a977ff","#5533b7","#61e8ff"],"pattern":"stars","ornament":"halo","sprite":"","description":"Những ngôi sao nhỏ trên nền vũ trụ tím."},
+  {"id":9,"key":"glacier","name":"Hàn Băng","rarity":"epic","colors":["#c7ffff","#6abbff","#edfaff"],"pattern":"diamond","ornament":"none","sprite":"","description":"Tinh thể lạnh với ánh bạc trong veo."},
+  {"id":10,"key":"phoenix","name":"Phượng Lửa","rarity":"legendary","colors":["#ff623d","#ffd25c","#b62763"],"pattern":"flame","ornament":"horns","sprite":"","description":"Vảy lửa đỏ cam và cặp sừng rực sáng."},
+  {"id":11,"key":"gold-dragon","name":"Rồng Hoàng Kim","rarity":"legendary","colors":["#ffd45b","#fff0ae","#a9631d"],"pattern":"rings","ornament":"horns","sprite":"","description":"Vảy vàng óng, sừng rồng và điểm nhấn ngọc."},
+  {"id":12,"key":"dark-emperor","name":"Đế Vương Bóng Đêm","rarity":"legendary","colors":["#3a355c","#d6ab48","#171d32"],"pattern":"diamond","ornament":"crown","sprite":"","description":"Áo choàng đen vàng cùng vương miện hoàng gia."},
+  {"id":13,"key":"prism","name":"Cầu Vồng Tinh Vân","rarity":"mythic","colors":["#ff80c4","#a18aff","#54dcff","#a8ff5c","#ffc76a"],"pattern":"rings","ornament":"halo","sprite":"","description":"Dải cầu vồng nhiều sắc và quầng sáng pha lê."},
+  {"id":14,"key":"celestial","name":"Thiên Long Tinh Tú","rarity":"mythic","colors":["#eafaff","#ad90ff","#53dcff"],"pattern":"stars","ornament":"horns","sprite":"","description":"Sừng bạc, tinh tú và ánh xanh của bầu trời."}
+]

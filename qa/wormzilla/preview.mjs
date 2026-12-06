@@ -1,0 +1,11 @@
+import express from '../../api/node_modules/express/index.js';
+import {createServer} from 'node:http';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {installArena} from '../../api/arena/server.js';
+const dir=mkdtempSync(join(tmpdir(),'wormzilla-qa-')),app=express(),http=createServer(app),arena=installArena(app,http,{dbPath:join(dir,'test.sqlite')});
+for(const name of ['worm_qa1','worm_qa2'])arena.store.register(name,'Qa_Worm_12345');
+http.listen(3003,'127.0.0.1',()=>console.log('Worm QA ready: 3003'));
+const stop=async()=>{await arena.close();http.close();if(dir.startsWith(join(tmpdir(),'wormzilla-qa-')))rmSync(dir,{recursive:true,force:true});process.exit(0);};
+process.on('SIGINT',stop);process.on('SIGTERM',stop);

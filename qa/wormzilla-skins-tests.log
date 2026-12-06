@@ -1,0 +1,54 @@
+TAP version 13
+# (node:19324) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: worm skins: shared catalog preserves legacy IDs, validates choices and never changes physics or food colors
+ok 1 - worm skins: shared catalog preserves legacy IDs, validates choices and never changes physics or food colors
+  ---
+  duration_ms: 56.4797
+  type: 'test'
+  ...
+# Subtest: worm: server rejects malformed input and ignores forged score/coordinates
+ok 2 - worm: server rejects malformed input and ignores forged score/coordinates
+  ---
+  duration_ms: 1.1972
+  type: 'test'
+  ...
+# Subtest: worm: energy grows body, boost spends score and preserves peak record
+ok 3 - worm: energy grows body, boost spends score and preserves peak record
+  ---
+  duration_ms: 4.4509
+  type: 'test'
+  ...
+# Subtest: worm: boundary death produces food and settles once
+ok 4 - worm: boundary death produces food and settles once
+  ---
+  duration_ms: 1.4993
+  type: 'test'
+  ...
+# Subtest: worm: body collision credits the survivor and head-on kills both fairly
+ok 5 - worm: body collision credits the survivor and head-on kills both fairly
+  ---
+  duration_ms: 3.0285
+  type: 'test'
+  ...
+# Subtest: worm: spawn protection and room cap are enforced
+ok 6 - worm: spawn protection and room cap are enforced
+  ---
+  duration_ms: 3.8597
+  type: 'test'
+  ...
+# Subtest: worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+ok 7 - worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+  ---
+  duration_ms: 4464.3544
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14633.6427

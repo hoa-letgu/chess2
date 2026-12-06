@@ -1,0 +1,86 @@
+[
+  {
+    "from": "caro-stone-motion.png",
+    "to": "qa/screenshots/legacy/caro-stone-motion.png"
+  },
+  {
+    "from": "checkers-jump-shadow.png",
+    "to": "qa/screenshots/legacy/checkers-jump-shadow.png"
+  },
+  {
+    "from": "checkers-online-jump.png",
+    "to": "qa/screenshots/legacy/checkers-online-jump.png"
+  },
+  {
+    "from": "chem-dash-qa.png",
+    "to": "qa/screenshots/legacy/chem-dash-qa.png"
+  },
+  {
+    "from": "chem-online-double-slash.png",
+    "to": "qa/screenshots/legacy/chem-online-double-slash.png"
+  },
+  {
+    "from": "chess-imperial-dragon.png",
+    "to": "qa/screenshots/legacy/chess-imperial-dragon.png"
+  },
+  {
+    "from": "chess-larger-pieces.png",
+    "to": "qa/screenshots/legacy/chess-larger-pieces.png"
+  },
+  {
+    "from": "chess-monochrome-armor.png",
+    "to": "qa/screenshots/legacy/chess-monochrome-armor.png"
+  },
+  {
+    "from": "chess-royal-gold.png",
+    "to": "qa/screenshots/legacy/chess-royal-gold.png"
+  },
+  {
+    "from": "chess-soft-pieces.png",
+    "to": "qa/screenshots/legacy/chess-soft-pieces.png"
+  },
+  {
+    "from": "othello-magic-flip.png",
+    "to": "qa/screenshots/legacy/othello-magic-flip.png"
+  },
+  {
+    "from": "quan-capture-online.png",
+    "to": "qa/screenshots/legacy/quan-capture-online.png"
+  },
+  {
+    "from": "quan-sowing-frame.png",
+    "to": "qa/screenshots/legacy/quan-sowing-frame.png"
+  },
+  {
+    "from": "tycoon-isometric-desktop.png",
+    "to": "qa/screenshots/legacy/tycoon-isometric-desktop.png"
+  },
+  {
+    "from": "tycoon-isometric-mobile.png",
+    "to": "qa/screenshots/legacy/tycoon-isometric-mobile.png"
+  },
+  {
+    "from": "tycoon-isometric-online-dice.png",
+    "to": "qa/screenshots/legacy/tycoon-isometric-online-dice.png"
+  },
+  {
+    "from": "tycoon-online-mobile.png",
+    "to": "qa/screenshots/legacy/tycoon-online-mobile.png"
+  },
+  {
+    "from": "tycoon-pastel-desktop.png",
+    "to": "qa/screenshots/legacy/tycoon-pastel-desktop.png"
+  },
+  {
+    "from": "tycoon-pastel-layout.png",
+    "to": "qa/screenshots/legacy/tycoon-pastel-layout.png"
+  },
+  {
+    "from": "tycoon-wonder-city-desktop.png",
+    "to": "qa/screenshots/legacy/tycoon-wonder-city-desktop.png"
+  },
+  {
+    "from": "tycoon-wonder-city-mobile.png",
+    "to": "qa/screenshots/legacy/tycoon-wonder-city-mobile.png"
+  }
+]

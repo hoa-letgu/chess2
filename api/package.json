@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "test": "node --test arena/*.test.js",
+    "test": "node --test arena/*.test.js blockhaven/*.test.js",
     "prestart": "node arena/sync-rules.mjs",
     "predev": "node arena/sync-rules.mjs",
     "pretest": "node arena/sync-rules.mjs",
@@ -16,7 +16,12 @@
     "start:payments": "node --env-file=.env server.js",
     "prestart:payments": "node arena/sync-rules.mjs",
     "start:public": "node --env-file-if-exists=.env public-server.mjs",
-    "prestart:public": "node arena/sync-rules.mjs"
+    "prestart:public": "node arena/sync-rules.mjs",
+    "db:backup": "node --env-file-if-exists=.env arena/backup-cli.mjs create",
+    "db:restore": "node --env-file-if-exists=.env arena/backup-cli.mjs restore",
+    "prestart:blockhaven": "node arena/sync-rules.mjs",
+    "start:blockhaven": "node --env-file-if-exists=.env server.js",
+    "test:blockhaven": "node --test blockhaven/*.test.js"
   },
   "engines": {
     "node": ">=22.13.0"
@@ -26,9 +31,13 @@
   },
   "dependencies": {
     "@payos/node": "^2.0.5",
+    "ajv": "8.20.0",
     "chess.js": "^1.4.0",
     "cors": "^2.8.5",
     "express": "^5.2.1",
+    "minecraft-data": "3.119.0",
+    "prismarine-nbt": "2.8.0",
+    "prismarine-schematic": "1.3.0",
     "qrcode": "^1.5.4",
     "sharp": "^0.35.5",
     "socket.io": "^4.8.1"

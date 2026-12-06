@@ -18,7 +18,7 @@ export function useXiangqiBot({
   gameOver,   
   depth = 3,
 }: {
-  mode: "human" | "bot";
+  mode: "human" | "bot" | "online";
   board: Board;
   turn: Side;
   botSide: Side;

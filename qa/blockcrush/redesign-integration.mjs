@@ -1,0 +1,18 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const file='ui_chess/src/games/BlockCrush/BlockCrushGame.tsx';let s=readFileSync(file,'utf8');
+s=s.replace('place,PUZZLES,rotate','place,PUZZLES,FEATURED_PUZZLE,rotate');
+s=s.replace("import BlockModal from './BlockModal';","import BlockModal from './BlockModal';\nimport MosaicStage from './MosaicStage';\nimport WoodPiece from './WoodPiece';\nimport './woodwork.css';");
+s=s.replace('className="bc-app" data-screen={screen}','className={`bc-app ${screen!==\'home\'&&game.mode===\'mosaic\'?\'bc-woodwork\':\'\'}`} data-screen={screen}');
+s=s.replace("onClick={()=>start('classic')}><Play", "onClick={()=>start('mosaic',FEATURED_PUZZLE)}><Play");
+s=s.replace("onClick={()=>start('mosaic')}><span", "onClick={()=>start('classic')}><span");
+s=s.replace('<strong>GHÉP KHUÔN</strong><small>6 khuôn gỗ · Xoay và ghép vừa khít</small>','<strong>XẾP KHỐI 8×8</strong><small>Chế độ cổ điển · Xóa hàng và ghi điểm</small>');
+s=s.replace("`${game.level+1}. ${PUZZLES[game.level].name}`","'Thử tài ghép hình'");
+s=s.replace('<span className="bc-mode-badge">{game.size} × {game.size}</span>','<span className="bc-mode-badge">{game.mode===\'mosaic\'?\'GHÉP GỖ\':\'8 × 8\'}</span>');
+const start=s.indexOf('      <div className="bc-board-frame">'),end=s.indexOf('\n      <p className="bc-message"',start);
+const board=s.slice(start,end);
+s=s.slice(0,start)+`      {game.mode==='mosaic'?<MosaicStage game={game} boardRef={boardRef} selected={selected} preview={preview} valid={valid} blocked={screen!=='playing'||state!=='playing'} dragging={!!drag?.moved} onHover={(x,y)=>{if(!dragRef.current?.moved)setHover({x,y});}} onPlace={(x,y)=>{if(selected!==null)commit(selected,x,y);}} onDown={down} onMove={move} onUp={up} onCancel={cancel} onSelect={setSelected}/>:<>\n${board}\n      </>}\n`+s.slice(end);
+const trayStart=s.indexOf('      <div className={`bc-tray '),trayEnd=s.indexOf('\n      <div className="bc-tools"',trayStart);
+s=s.slice(0,trayStart)+"      {game.mode==='classic'&&"+s.slice(trayStart,trayEnd).trim()+"}"+s.slice(trayEnd);
+s=s.replace('<BlockPiece piece={game.tray[drag.slot]!} unit={(boardRef.current?.clientWidth??320)/game.size}/>','{game.mode===\'mosaic\'?<WoodPiece piece={game.tray[drag.slot]!} unit={(boardRef.current?.clientWidth??320)/game.size}/>:<BlockPiece piece={game.tray[drag.slot]!} unit={(boardRef.current?.clientWidth??320)/game.size}/>}');
+s=s.replace("state==='won'?(game.level+1)%PUZZLES.length:game.level","state==='won'?(game.level+1)%PUZZLES.length:game.level");
+writeFileSync(file,s);

@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "report": {
+    "loginGuard": true,
+    "world": {
+      "id": "w666ce32e92c043aa8aafe7f01d36e31f",
+      "name": "Quần đảo hải tặc — Pirate Seas",
+      "mode": "creative",
+      "position": [
+        8.5,
+        134,
+        0.5
+      ],
+      "ship": 23,
+      "water": 13,
+      "license": "MIT"
+    },
+    "starter": [
+      "oak_planks",
+      "cobblestone",
+      "glass",
+      "bricks",
+      "oak_log",
+      "white_wool",
+      "torch",
+      "oak_boat"
+    ],
+    "quickPicker": true,
+    "built": [
+      8,
+      132,
+      -3
+    ],
+    "beforeSave": {
+      "actual": 5,
+      "modified": true,
+      "busy": true,
+      "saving": 1
+    },
+    "reopen": true,
+    "mobile": {
+      "palette": 97,
+      "width": 390
+    }
+  },
+  "errors": []
+}

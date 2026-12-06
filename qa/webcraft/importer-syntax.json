@@ -1,0 +1,11 @@
+{
+  "browserScripts": 56,
+  "worker": true,
+  "serverModules": 8,
+  "optionalMissing": [
+    "assets/vanilla/tex.js",
+    "assets/vanilla/snd.js",
+    "assets/vanilla/biomes.js",
+    "assets/vanilla/worldgen.js"
+  ]
+}

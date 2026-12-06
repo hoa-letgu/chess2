@@ -51,7 +51,15 @@ test('settings reject ordinary users, invalid game/values, stale updates and per
     s.close(); s = new ArenaStore(path);
     assert.equal(gameCatalog(s).find(row => row.id === 'chess').maintenance, true);
     assert.equal(gameCatalog(s).find(row => row.id === 'chess').message, 'Nâng cấp bàn cờ');
-    assert.equal(gameCatalog(s).filter(row => !row.maintenance).length, 12);
+    assert.equal(gameCatalog(s).filter(row => !row.maintenance).length, 17);
+    assert.equal(gameCatalog(s).some(row => row.id === 'blockhaven'), true);
+    updateGameMaintenance(s, admin.id, 'blockhaven', data);
+    assert.equal(gameCatalog(s).find(row=>row.id==='blockhaven').maintenance,true);
+    assert.throws(()=>s.create(a.id,{game:'blockhaven',name:'No board-game stakes',stake:0}),/./);
+    assert.equal(gameCatalog(s).find(row=>row.id==='blockcrush').mode,'solo');
+    updateGameMaintenance(s,admin.id,'blockcrush',data);
+    assert.equal(gameCatalog(s).find(row=>row.id==='blockcrush').maintenance,true);
+    assert.throws(()=>s.create(a.id,{game:'blockcrush',name:'No wallet stakes',stake:100}),/./);
   } finally { s.close(); for (const file of [path, `${path}-wal`, `${path}-shm`]) if (existsSync(file)) unlinkSync(file); }
 });
 test('public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates', async t => {
@@ -63,7 +71,7 @@ test('public catalog and room filtering reflect admin-only, CSRF-protected maint
     const response = await fetch(base + path, { headers: { Cookie: `arena_session=${token}`, 'Content-Type': 'application/json', 'X-Arena-Request': '1', ...(origin ? { Origin: origin } : {}) }, ...(body === undefined ? {} : { method: 'POST', body: JSON.stringify(body) }) });
     return { status: response.status, data: await response.json() };
   };
-  assert.equal((await request('/games')).data.games.length, 13);
+  assert.equal((await request('/games')).data.games.length, 18);
   const body = { maintenance: true, message: 'Cập nhật hệ thống', version: 0 }, path = '/admin/games/chess/maintenance';
   assert.equal((await request(path, null, body)).status, 401); assert.equal((await request(path, b, body)).status, 403);
   assert.equal((await request(path, admin, body, 'https://evil.example')).status, 403);

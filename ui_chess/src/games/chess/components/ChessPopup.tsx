@@ -1,8 +1,9 @@
+import type { PopupProps } from '@/games/common/ui-types';
 // src/games/chess/components/ChessPopup.tsx
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 
-export function ChessPopup({ popup, setPopup }) {
+export function ChessPopup({ popup, setPopup: _setPopup }: PopupProps) {
   return (
     <Dialog open={popup.type !== null} onOpenChange={() => {}}>
       <DialogContent

@@ -1,0 +1,90 @@
+{
+  "results": [
+    {
+      "name": "admin-tab-Tổng quan",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Banner & sự kiện",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Bảo trì trò chơi",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Hiệu quả trò chơi",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Người chơi",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Lịch sử nạp",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Ưu đãi nạp xu",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Cấu hình thanh toán",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Bảng xếp hạng",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "admin-tab-Rà soát giao dịch",
+      "status": "pass",
+      "detail": {
+        "alerts": []
+      }
+    },
+    {
+      "name": "maintenance-on-off",
+      "status": "pass",
+      "detail": "on/off saved"
+    },
+    {
+      "name": "banner-upload",
+      "status": "pass",
+      "detail": "Draft image uploaded"
+    },
+    {
+      "name": "wallet-admin-adjust-and-lock",
+      "status": "pass",
+      "detail": "Credit, partial lock, unlock through UI"
+    }
+  ],
+  "errors": []
+}

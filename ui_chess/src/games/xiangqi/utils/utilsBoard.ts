@@ -1,6 +1,7 @@
+import type { XiangqiPieceKey } from './pieces';
+type TypedBoard=(XiangqiPieceKey|null|'')[][];
 // utilsBoard.ts
 
-import type { XiangqiPieceKey } from "./pieces";
 
 /** Tạo bản sao (deep clone) của ma trận cờ tướng */
 export function cloneBoard(
@@ -20,7 +21,7 @@ export function createEmptyBoard(): (XiangqiPieceKey | null)[][] {
 }
 
 /** Debug: in board ra console (tùy chọn) */
-export function printBoard(board) {
+export function printBoard(board:TypedBoard) {
   console.log(
     board.map(row =>
       row.map(cell => cell || ".").join(" ")

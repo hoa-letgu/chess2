@@ -187,7 +187,7 @@ function alphaBeta(
 }
 
 /* ================= BOT MOVE ================= */
-export function thinkBotMove(state: GoState, depth = MAX_DEPTH): Move | null {
+export function thinkBotMove(state: GoState, depth:number = MAX_DEPTH): Move | null {
   TT.clear();
   const me = state.turn;
 

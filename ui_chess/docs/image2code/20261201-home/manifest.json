@@ -1,0 +1,54 @@
+{
+  "project": "Board Arena",
+  "mode": "redesign",
+  "created_at": "2026-12-01T19:00:00+07:00",
+  "platform": "web",
+  "status": "implemented",
+  "design_model": "design-model.yaml",
+  "viewport_targets": [
+    "desktop-1440x1000",
+    "laptop-1024x1000",
+    "tablet-820x844",
+    "tablet-768x844",
+    "phone-390x844",
+    "phone-320x844"
+  ],
+  "source_context": {
+    "repo": "../../..",
+    "input_images": [],
+    "current_screenshots": [
+      "input/before-desktop.png"
+    ],
+    "implementation_screenshots": [
+      "implementation-screenshots/home-1440.png",
+      "implementation-screenshots/home-1024.png",
+      "implementation-screenshots/home-820.png",
+      "implementation-screenshots/home-768.png",
+      "implementation-screenshots/home-390.png",
+      "implementation-screenshots/home-320.png"
+    ]
+  },
+  "final_images": [
+    {
+      "path": "images/10-home-concept.png",
+      "screen": "Homepage",
+      "viewport": "desktop concept",
+      "purpose": "Visual direction",
+      "source_prompt": "04-image-prompts.md#home-concept"
+    }
+  ],
+  "review_rounds": [
+    {
+      "round": 1,
+      "result": "hero sizing and phone layering fixes"
+    },
+    {
+      "round": 2,
+      "result": "neutral art, target sizes and browser verification"
+    }
+  ],
+  "implementation": {
+    "target_repo": "../../..",
+    "handoff_prompt": "handoff-prompt.md"
+  }
+}

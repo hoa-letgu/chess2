@@ -1,0 +1,13 @@
+import {createRequire} from 'node:module';
+import {createServer} from 'node:http';
+import {fileURLToPath} from 'node:url';
+import {installArena} from '../../api/arena/server.js';
+const require=createRequire(new URL('../../api/package.json',import.meta.url));
+const express=require('express'),app=express(),http=createServer(app);
+const arena=installArena(app,http,{dbPath:':memory:'});
+for(const name of ['qa_admin','qa_player_a','qa_player_b'])arena.store.register(name,'Qa_Local_12345');
+arena.store.db.prepare('UPDATE users SET is_admin=1 WHERE username=?').run('qa_admin');
+app.use(express.static(fileURLToPath(new URL('../../ui_chess/dist',import.meta.url))));
+app.get('/{*path}',(req,res)=>res.sendFile(fileURLToPath(new URL('../../ui_chess/dist/index.html',import.meta.url))));
+http.listen(3317,'127.0.0.1',()=>console.log('QA only: http://127.0.0.1:3317; memory DB; prebuilt UI 2026-11-20'));
+for(const signal of ['SIGTERM','SIGINT'])process.on(signal,()=>{arena.close();http.close();process.exit(0);});

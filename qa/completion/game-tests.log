@@ -1,0 +1,952 @@
+TAP version 13
+# Subtest: highlight exactly five connected stones including the deciding move
+ok 1 - highlight exactly five connected stones including the deciding move
+  ---
+  duration_ms: 1.8353
+  type: 'test'
+  ...
+# Subtest: atari counts distinct liberties for the whole connected group
+ok 2 - atari counts distinct liberties for the whole connected group
+  ---
+  duration_ms: 0.4518
+  type: 'test'
+  ...
+# Subtest: territory leaves mixed borders neutral and scoring includes 6.5 komi
+ok 3 - territory leaves mixed borders neutral and scoring includes 6.5 komi
+  ---
+  duration_ms: 0.2373
+  type: 'test'
+  ...
+# Subtest: single placement with captures animates, repeat/reset/initial state does not
+ok 4 - single placement with captures animates, repeat/reset/initial state does not
+  ---
+  duration_ms: 0.2511
+  type: 'test'
+  ...
+# Subtest: all seven timings and cannon capture match requested ranges
+ok 5 - all seven timings and cannon capture match requested ranges
+  ---
+  duration_ms: 1.465
+  type: 'test'
+  ...
+# Subtest: confirmed moves and captures animate, duplicate/undo/snapshot do not
+ok 6 - confirmed moves and captures animate, duplicate/undo/snapshot do not
+  ---
+  duration_ms: 0.5837
+  type: 'test'
+  ...
+# Subtest: covered piece reveals with stable id while movement uses original role
+ok 7 - covered piece reveals with stable id while movement uses original role
+  ---
+  duration_ms: 0.2642
+  type: 'test'
+  ...
+# Subtest: slide, jump with combo count, and crown beats
+ok 8 - slide, jump with combo count, and crown beats
+  ---
+  duration_ms: 4.1008
+  type: 'test'
+  ...
+# Subtest: combo chains once per confirmed capture and skips missed snapshots
+ok 9 - combo chains once per confirmed capture and skips missed snapshots
+  ---
+  duration_ms: 0.7992
+  type: 'test'
+  ...
+# Subtest: initial board has 12 men each, all on dark squares, red first with seven legal moves
+ok 10 - initial board has 12 men each, all on dark squares, red first with seven legal moves
+  ---
+  duration_ms: 2.921
+  type: 'test'
+  ...
+# Subtest: ordinary moves are one diagonal forward and do not mutate original
+ok 11 - ordinary moves are one diagonal forward and do not mutate original
+  ---
+  duration_ms: 3.402
+  type: 'test'
+  ...
+# Subtest: men cannot move or capture backwards; kings can, but cannot fly
+ok 12 - men cannot move or capture backwards; kings can, but cannot fly
+  ---
+  duration_ms: 0.5949
+  type: 'test'
+  ...
+# Subtest: any available capture suppresses all ordinary moves globally
+ok 13 - any available capture suppresses all ordinary moves globally
+  ---
+  duration_ms: 0.5704
+  type: 'test'
+  ...
+# Subtest: a multi-jump locks the same piece and completes only after the last capture
+ok 14 - a multi-jump locks the same piece and completes only after the last capture
+  ---
+  duration_ms: 0.5915
+  type: 'test'
+  ...
+# Subtest: all complete capture routes are generated; longest route is not compulsory
+ok 15 - all complete capture routes are generated; longest route is not compulsory
+  ---
+  duration_ms: 0.3478
+  type: 'test'
+  ...
+# Subtest: a man may capture a king, but not friendly pieces or into occupied landing squares
+ok 16 - a man may capture a king, but not friendly pieces or into occupied landing squares
+  ---
+  duration_ms: 7.6196
+  type: 'test'
+  ...
+# Subtest: ordinary arrival at the far rank crowns and ends turn
+ok 17 - ordinary arrival at the far rank crowns and ends turn
+  ---
+  duration_ms: 0.4239
+  type: 'test'
+  ...
+# Subtest: capture onto king row stops immediately, even if the new king could jump back
+ok 18 - capture onto king row stops immediately, even if the new king could jump back
+  ---
+  duration_ms: 1.6484
+  type: 'test'
+  ...
+# Subtest: an existing king can turn and continue capturing backwards
+ok 19 - an existing king can turn and continue capturing backwards
+  ---
+  duration_ms: 1.7659
+  type: 'test'
+  ...
+# Subtest: capture of last enemy wins and no further action is accepted
+ok 20 - capture of last enemy wins and no further action is accepted
+  ---
+  duration_ms: 0.7178
+  type: 'test'
+  ...
+# Subtest: blocking every enemy move is a win even with enemy pieces remaining
+ok 21 - blocking every enemy move is a win even with enemy pieces remaining
+  ---
+  duration_ms: 0.2329
+  type: 'test'
+  ...
+# Subtest: threefold repetition includes turn and kings and is checked on full turns
+ok 22 - threefold repetition includes turn and kings and is checked on full turns
+  ---
+  duration_ms: 5.2765
+  type: 'test'
+  ...
+# Subtest: 80 quiet half-moves draw; any capture or ordinary-man advance resets progress counter
+ok 23 - 80 quiet half-moves draw; any capture or ordinary-man advance resets progress counter
+  ---
+  duration_ms: 0.3201
+  type: 'test'
+  ...
+# Subtest: practice cap draws after 400 completed half-moves
+ok 24 - practice cap draws after 400 completed half-moves
+  ---
+  duration_ms: 1.1105
+  type: 'test'
+  ...
+# Subtest: full-turn generator never returns truncated jump sequences or duplicates a victim
+ok 25 - full-turn generator never returns truncated jump sequences or duplicates a victim
+  ---
+  duration_ms: 0.7802
+  type: 'test'
+  ...
+# Subtest: both bot levels return legal complete turns without modifying source
+ok 26 - both bot levels return legal complete turns without modifying source
+  ---
+  duration_ms: 25.7449
+  type: 'test'
+  ...
+# Subtest: eight complete simulated games preserve stock, dark-square occupancy and forced-turn ownership
+ok 27 - eight complete simulated games preserve stock, dark-square occupancy and forced-turn ownership
+  ---
+  duration_ms: 92.4108
+  type: 'test'
+  ...
+# Subtest: ganh produces dash then ganh with converted pieces still shown as enemy
+ok 28 - ganh produces dash then ganh with converted pieces still shown as enemy
+  ---
+  duration_ms: 3.1069
+  type: 'test'
+  ...
+# Subtest: plain move is just a dash
+ok 29 - plain move is just a dash
+  ---
+  duration_ms: 0.5807
+  type: 'test'
+  ...
+# Subtest: vay, trap and victory preserve conversion rules and requested timings
+ok 30 - vay, trap and victory preserve conversion rules and requested timings
+  ---
+  duration_ms: 1.1273
+  type: 'test'
+  ...
+# Subtest: initial board contains eight pieces per side and nine free points
+ok 31 - initial board contains eight pieces per side and nine free points
+  ---
+  duration_ms: 1.9643
+  type: 'test'
+  ...
+# Subtest: graph is symmetric; diagonal edges exist only at even parity nodes
+ok 32 - graph is symmetric; diagonal edges exist only at even parity nodes
+  ---
+  duration_ms: 2.7609
+  type: 'test'
+  ...
+# Subtest: only own pieces may move one connected step into an empty point
+ok 33 - only own pieces may move one connected step into an empty point
+  ---
+  duration_ms: 1.6012
+  type: 'test'
+  ...
+# Subtest: ganh converts opposed pairs around the moved piece, not a bracketed single piece
+ok 34 - ganh converts opposed pairs around the moved piece, not a bracketed single piece
+  ---
+  duration_ms: 0.5751
+  type: 'test'
+  ...
+# Subtest: one move may ganh horizontal and diagonal pairs simultaneously
+ok 35 - one move may ganh horizontal and diagonal pairs simultaneously
+  ---
+  duration_ms: 0.3936
+  type: 'test'
+  ...
+# Subtest: odd parity points cannot capture across undrawn diagonal edges
+ok 36 - odd parity points cannot capture across undrawn diagonal edges
+  ---
+  duration_ms: 0.1638
+  type: 'test'
+  ...
+# Subtest: vay flips an entire enemy group when its final connected liberty is closed
+ok 37 - vay flips an entire enemy group when its final connected liberty is closed
+  ---
+  duration_ms: 0.4768
+  type: 'test'
+  ...
+# Subtest: diagonal liberties keep an otherwise blocked corner group alive
+ok 38 - diagonal liberties keep an otherwise blocked corner group alive
+  ---
+  duration_ms: 0.2553
+  type: 'test'
+  ...
+# Subtest: mo forces a ganh response into the last vacated point; can be disabled
+ok 39 - mo forces a ganh response into the last vacated point; can be disabled
+  ---
+  duration_ms: 1.2467
+  type: 'test'
+  ...
+# Subtest: converting all opposing pieces wins and forbids later moves
+ok 40 - converting all opposing pieces wins and forbids later moves
+  ---
+  duration_ms: 0.7841
+  type: 'test'
+  ...
+# Subtest: threefold position repetition draws, including side to move
+ok 41 - threefold position repetition draws, including side to move
+  ---
+  duration_ms: 3.5187
+  type: 'test'
+  ...
+# Subtest: bots select legal moves and prefer an immediate win
+ok 42 - bots select legal moves and prefer an immediate win
+  ---
+  duration_ms: 3.9635
+  type: 'test'
+  ...
+# Subtest: complete simulated games preserve sixteen pieces and terminate
+ok 43 - complete simulated games preserve sixteen pieces and terminate
+  ---
+  duration_ms: 99.5168
+  type: 'test'
+  ...
+# Subtest: song-xa: valid starting position and proven checkmate against every legal defense
+ok 44 - song-xa: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 10.8825
+  type: 'test'
+  ...
+# Subtest: song-xa-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 45 - song-xa-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 6.8425
+  type: 'test'
+  ...
+# Subtest: thien-loi: valid starting position and proven checkmate against every legal defense
+ok 46 - thien-loi: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 3.4907
+  type: 'test'
+  ...
+# Subtest: thien-loi-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 47 - thien-loi-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 7.9088
+  type: 'test'
+  ...
+# Subtest: ma-khoa: valid starting position and proven checkmate against every legal defense
+ok 48 - ma-khoa: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 2.8762
+  type: 'test'
+  ...
+# Subtest: ma-khoa-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 49 - ma-khoa-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 3.094
+  type: 'test'
+  ...
+# Subtest: binh-lam: valid starting position and proven checkmate against every legal defense
+ok 50 - binh-lam: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 1.6085
+  type: 'test'
+  ...
+# Subtest: binh-lam-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 51 - binh-lam-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 2.0594
+  type: 'test'
+  ...
+# Subtest: long-mon: valid starting position and proven checkmate against every legal defense
+ok 52 - long-mon: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 6.4596
+  type: 'test'
+  ...
+# Subtest: long-mon-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 53 - long-mon-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 14.2627
+  type: 'test'
+  ...
+# Subtest: tam-diep: valid starting position and proven checkmate against every legal defense
+ok 54 - tam-diep: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 8.3634
+  type: 'test'
+  ...
+# Subtest: tam-diep-doi-canh: valid starting position and proven checkmate against every legal defense
+ok 55 - tam-diep-doi-canh: valid starting position and proven checkmate against every legal defense
+  ---
+  duration_ms: 7.9019
+  type: 'test'
+  ...
+# Subtest: horse legs, cannon screens, river restrictions, palace and exposed kings follow xiangqi rules
+ok 56 - horse legs, cannon screens, river restrictions, palace and exposed kings follow xiangqi rules
+  ---
+  duration_ms: 2.3041
+  type: 'test'
+  ...
+# Subtest: legal move generation never permits capturing a king or exposing your own king
+ok 57 - legal move generation never permits capturing a king or exposing your own king
+  ---
+  duration_ms: 12.6646
+  type: 'test'
+  ...
+# Subtest: analysis accepts distinct winning moves and exposes a real defense to a failed attempt
+ok 58 - analysis accepts distinct winning moves and exposes a real defense to a failed attempt
+  ---
+  duration_ms: 1.45
+  type: 'test'
+  ...
+# Subtest: analysis plays a legal defense on multi-move puzzles and preserves the original board
+ok 59 - analysis plays a legal defense on multi-move puzzles and preserves the original board
+  ---
+  duration_ms: 7.1419
+  type: 'test'
+  ...
+# Subtest: standard 9×10 layout: 32 pieces, 30 covered, no hidden assigned identities
+ok 60 - standard 9×10 layout: 32 pieces, 30 covered, no hidden assigned identities
+  ---
+  duration_ms: 2.8077
+  type: 'test'
+  ...
+# Subtest: first move uses starting role, then the revealed identity controls movement
+ok 61 - first move uses starting role, then the revealed identity controls movement
+  ---
+  duration_ms: 3.5004
+  type: 'test'
+  ...
+# Subtest: covered rook revealed as soldier loses rook movement immediately
+ok 62 - covered rook revealed as soldier loses rook movement immediately
+  ---
+  duration_ms: 1.2753
+  type: 'test'
+  ...
+# Subtest: captured covered pieces stay covered and do not reveal or remove a bag identity
+ok 63 - captured covered pieces stay covered and do not reveal or remove a bag identity
+  ---
+  duration_ms: 0.7312
+  type: 'test'
+  ...
+# Subtest: opened advisor can leave palace; covered advisor cannot on its first move
+ok 64 - opened advisor can leave palace; covered advisor cannot on its first move
+  ---
+  duration_ms: 0.2463
+  type: 'test'
+  ...
+# Subtest: opened elephant crosses river but its eye still blocks
+ok 65 - opened elephant crosses river but its eye still blocks
+  ---
+  duration_ms: 0.5302
+  type: 'test'
+  ...
+# Subtest: horse leg, cannon screen, soldier river and backward movement
+ok 66 - horse leg, cannon screen, soldier river and backward movement
+  ---
+  duration_ms: 0.1928
+  type: 'test'
+  ...
+# Subtest: king safety rejects facing generals and moves that fail to escape check
+ok 67 - king safety rejects facing generals and moves that fail to escape check
+  ---
+  duration_ms: 1.4025
+  type: 'test'
+  ...
+# Subtest: checkmate ends game and prevents further moves
+ok 68 - checkmate ends game and prevents further moves
+  ---
+  duration_ms: 1.1651
+  type: 'test'
+  ...
+# Subtest: stalemate is a loss even when the immobile general is not in check
+ok 69 - stalemate is a loss even when the immobile general is not in check
+  ---
+  duration_ms: 1.1833
+  type: 'test'
+  ...
+# Subtest: bot uses only public information and never samples a hidden face
+ok 70 - bot uses only public information and never samples a hidden face
+  ---
+  duration_ms: 11.837
+  type: 'test'
+  ...
+# Subtest: repeated public position three times draws; quiet and move limits also draw
+ok 71 - repeated public position three times draws; quiet and move limits also draw
+  ---
+  duration_ms: 3.3001
+  type: 'test'
+  ...
+# Subtest: invalid reveal index cannot mutate original game
+ok 72 - invalid reveal index cannot mutate original game
+  ---
+  duration_ms: 0.8079
+  type: 'test'
+  ...
+# Subtest: simulated play preserves piece count, unique identities and undisclosed pool counts
+ok 73 - simulated play preserves piece count, unique identities and undisclosed pool counts
+  ---
+  duration_ms: 29.8525
+  type: 'test'
+  ...
+# Subtest: board has 52 unique track cells and four separate home lanes
+ok 74 - board has 52 unique track cells and four separate home lanes
+  ---
+  duration_ms: 3.0352
+  type: 'test'
+  ...
+# Subtest: a six is required to deploy and gives another roll after deployment
+ok 75 - a six is required to deploy and gives another roll after deployment
+  ---
+  duration_ms: 1.8107
+  type: 'test'
+  ...
+# Subtest: ordinary moves advance the correct token and switch turns
+ok 76 - ordinary moves advance the correct token and switch turns
+  ---
+  duration_ms: 0.4026
+  type: 'test'
+  ...
+# Subtest: three consecutive sixes skip the third move
+ok 77 - three consecutive sixes skip the third move
+  ---
+  duration_ms: 0.3902
+  type: 'test'
+  ...
+# Subtest: landing on an unsafe enemy square captures all opposing horses there
+ok 78 - landing on an unsafe enemy square captures all opposing horses there
+  ---
+  duration_ms: 0.3261
+  type: 'test'
+  ...
+# Subtest: safe squares permit coexistence and own horses can stack
+ok 79 - safe squares permit coexistence and own horses can stack
+  ---
+  duration_ms: 1.1932
+  type: 'test'
+  ...
+# Subtest: home entry, exact finish and final victory use the player lane
+ok 80 - home entry, exact finish and final victory use the player lane
+  ---
+  duration_ms: 0.4812
+  type: 'test'
+  ...
+# Subtest: local 2–4 player games have no bots and two players use opposite colors
+ok 81 - local 2–4 player games have no bots and two players use opposite colors
+  ---
+  duration_ms: 0.3827
+  type: 'test'
+  ...
+# Subtest: bot prioritizes a finish and never picks an illegal horse
+ok 82 - bot prioritizes a finish and never picks an illegal horse
+  ---
+  duration_ms: 5.1259
+  type: 'test'
+  ...
+# Subtest: complete deterministic bot simulation reaches a valid winner
+ok 83 - complete deterministic bot simulation reaches a valid winner
+  ---
+  duration_ms: 54.8544
+  type: 'test'
+  ...
+# Subtest: roll, exit, hops, kick and win produce the expected beats
+ok 84 - roll, exit, hops, kick and win produce the expected beats
+  ---
+  duration_ms: 4.2001
+  type: 'test'
+  ...
+# Subtest: initial board has 50 peasants, 2 quan and 70 points
+ok 85 - initial board has 50 peasants, 2 quan and 70 points
+  ---
+  duration_ms: 2.2366
+  type: 'test'
+  ...
+# Subtest: only occupied own civilian pits and two directions are accepted
+ok 86 - only occupied own civilian pits and two directions are accepted
+  ---
+  duration_ms: 1.0682
+  type: 'test'
+  ...
+# Subtest: sowing in either direction relays and captures without mutating input
+ok 87 - sowing in either direction relays and captures without mutating input
+  ---
+  duration_ms: 1.0928
+  type: 'test'
+  ...
+# Subtest: an occupied quan stops relay, it is not picked up
+ok 88 - an occupied quan stops relay, it is not picked up
+  ---
+  duration_ms: 0.4317
+  type: 'test'
+  ...
+# Subtest: captures chain across empty gaps including a mature quan
+ok 89 - captures chain across empty gaps including a mature quan
+  ---
+  duration_ms: 0.4829
+  type: 'test'
+  ...
+# Subtest: young quan protection is optional and requires five peasants
+ok 90 - young quan protection is optional and requires five peasants
+  ---
+  duration_ms: 0.2857
+  type: 'test'
+  ...
+# Subtest: empty next side is refilled at a cost of five points, preserving value
+ok 91 - empty next side is refilled at a cost of five points, preserving value
+  ---
+  duration_ms: 0.358
+  type: 'test'
+  ...
+# Subtest: last quan ends game and remaining own peasants are collected
+ok 92 - last quan ends game and remaining own peasants are collected
+  ---
+  duration_ms: 0.3272
+  type: 'test'
+  ...
+# Subtest: animation snapshots are independent and preserve final outcomes
+ok 93 - animation snapshots are independent and preserve final outcomes
+  ---
+  duration_ms: 1.4427
+  type: 'test'
+  ...
+# Subtest: bot chooses valid moves at both levels
+ok 94 - bot chooses valid moves at both levels
+  ---
+  duration_ms: 3.0001
+  type: 'test'
+  ...
+# Subtest: complete bot game terminates and conserves points after every move
+ok 95 - complete bot game terminates and conserves points after every move
+  ---
+  duration_ms: 2.8062
+  type: 'test'
+  ...
+# Subtest: five pebbles sow sequentially at 150ms, scores credit only in after frame
+ok 96 - five pebbles sow sequentially at 150ms, scores credit only in after frame
+  ---
+  duration_ms: 3.9429
+  type: 'test'
+  ...
+# Subtest: quan capture uses 900ms, exact points and keeps quan visible until arrival
+ok 97 - quan capture uses 900ms, exact points and keeps quan visible until arrival
+  ---
+  duration_ms: 0.644
+  type: 'test'
+  ...
+# Subtest: duplicate, reset, missed moves and inconsistent snapshots do not replay
+ok 98 - duplicate, reset, missed moves and inconsistent snapshots do not replay
+  ---
+  duration_ms: 0.5518
+  type: 'test'
+  ...
+# Subtest: standard opening: two discs each, black first, four legal moves
+ok 99 - standard opening: two discs each, black first, four legal moves
+  ---
+  duration_ms: 3.0962
+  type: 'test'
+  ...
+# Subtest: placing C4 flips D4 and gives white the documented C3/E3/C5 replies
+ok 100 - placing C4 flips D4 and gives white the documented C3/E3/C5 replies
+  ---
+  duration_ms: 1.9794
+  type: 'test'
+  ...
+# Subtest: a move flips all eight bracketed directions, without double-counting
+ok 101 - a move flips all eight bracketed directions, without double-counting
+  ---
+  duration_ms: 0.7243
+  type: 'test'
+  ...
+# Subtest: entire enclosed line flips, but own discs, gaps and unclosed lines stop capture
+ok 102 - entire enclosed line flips, but own discs, gaps and unclosed lines stop capture
+  ---
+  duration_ms: 0.2916
+  type: 'test'
+  ...
+# Subtest: no cascading flips from discs that just changed color
+ok 103 - no cascading flips from discs that just changed color
+  ---
+  duration_ms: 0.6248
+  type: 'test'
+  ...
+# Subtest: edge scans do not wrap from H file to A file
+ok 104 - edge scans do not wrap from H file to A file
+  ---
+  duration_ms: 0.2103
+  type: 'test'
+  ...
+# Subtest: illegal occupied, empty non-capture and out-of-range moves reject without mutation
+ok 105 - illegal occupied, empty non-capture and out-of-range moves reject without mutation
+  ---
+  duration_ms: 0.6173
+  type: 'test'
+  ...
+# Subtest: forced pass keeps the same player moving, then ends when both have no move
+ok 106 - forced pass keeps the same player moving, then ends when both have no move
+  ---
+  duration_ms: 1.0169
+  type: 'test'
+  ...
+# Subtest: game can end with empty squares, using actual on-board score
+ok 107 - game can end with empty squares, using actual on-board score
+  ---
+  duration_ms: 1.9352
+  type: 'test'
+  ...
+# Subtest: a full-board tie is a draw
+ok 108 - a full-board tie is a draw
+  ---
+  duration_ms: 0.8169
+  type: 'test'
+  ...
+# Subtest: white majority wins normally and pass flag clears after an ordinary move
+ok 109 - white majority wins normally and pass flag clears after an ordinary move
+  ---
+  duration_ms: 0.6434
+  type: 'test'
+  ...
+# Subtest: rotation plus color swap preserves legal capture sets
+ok 110 - rotation plus color swap preserves legal capture sets
+  ---
+  duration_ms: 0.7635
+  type: 'test'
+  ...
+# Subtest: preview generation never changes board; either bot level returns a legal move
+ok 111 - preview generation never changes board; either bot level returns a legal move
+  ---
+  duration_ms: 26.7939
+  type: 'test'
+  ...
+# Subtest: late-game search matches exhaustive results, including passes
+ok 112 - late-game search matches exhaustive results, including passes
+  ---
+  duration_ms: 45.2805
+  type: 'test'
+  ...
+# Subtest: sixteen complete games preserve occupancy, exact flipped colors and automatic pass legality
+ok 113 - sixteen complete games preserve occupancy, exact flipped colors and automatic pass legality
+  ---
+  duration_ms: 32.81
+  type: 'test'
+  ...
+# Subtest: hold score during flip, settle after last disc, reject duplicate/reset
+ok 114 - hold score during flip, settle after last disc, reject duplicate/reset
+  ---
+  duration_ms: 3.2223
+  type: 'test'
+  ...
+# Subtest: distance wave is parallel across directions and 60ms apart
+ok 115 - distance wave is parallel across directions and 60ms apart
+  ---
+  duration_ms: 1.061
+  type: 'test'
+  ...
+# Subtest: final move settles score before 1500ms victory
+ok 116 - final move settles score before 1500ms victory
+  ---
+  duration_ms: 0.5001
+  type: 'test'
+  ...
+# Subtest: initial 9×9 setup: 40 pieces, correct bishop/rook orientation and 30 legal first moves
+ok 117 - initial 9×9 setup: 40 pieces, correct bishop/rook orientation and 30 legal first moves
+  ---
+  duration_ms: 5.7567
+  type: 'test'
+  ...
+# Subtest: gold, silver and promoted minor pieces have correct oriented steps
+ok 118 - gold, silver and promoted minor pieces have correct oriented steps
+  ---
+  duration_ms: 4.9874
+  type: 'test'
+  ...
+# Subtest: knight jumps forward over blockers, lance slides only forward, pawn captures straight
+ok 119 - knight jumps forward over blockers, lance slides only forward, pawn captures straight
+  ---
+  duration_ms: 0.5535
+  type: 'test'
+  ...
+# Subtest: rook and bishop paths block; promoted major pieces gain one-step movement
+ok 120 - rook and bishop paths block; promoted major pieces gain one-step movement
+  ---
+  duration_ms: 0.4487
+  type: 'test'
+  ...
+# Subtest: promotion offered on entering, within and leaving enemy camp
+ok 121 - promotion offered on entering, within and leaving enemy camp
+  ---
+  duration_ms: 2.09
+  type: 'test'
+  ...
+# Subtest: pawn/lance on final rank and knight on final two ranks must promote
+ok 122 - pawn/lance on final rank and knight on final two ranks must promote
+  ---
+  duration_ms: 0.9405
+  type: 'test'
+  ...
+# Subtest: capture switches ownership into hand and removes promotion; drop is always unpromoted
+ok 123 - capture switches ownership into hand and removes promotion; drop is always unpromoted
+  ---
+  duration_ms: 1.8194
+  type: 'test'
+  ...
+# Subtest: nifu disallows two unpromoted pawns in one file, but tokin does not count
+ok 124 - nifu disallows two unpromoted pawns in one file, but tokin does not count
+  ---
+  duration_ms: 1.6905
+  type: 'test'
+  ...
+# Subtest: drops prohibit occupied squares, missing hand pieces and dead-end ranks on both sides
+ok 125 - drops prohibit occupied squares, missing hand pieces and dead-end ranks on both sides
+  ---
+  duration_ms: 4.6267
+  type: 'test'
+  ...
+# Subtest: king safety rejects pinned moves and permits blocking check with a drop
+ok 126 - king safety rejects pinned moves and permits blocking check with a drop
+  ---
+  duration_ms: 2.6689
+  type: 'test'
+  ...
+# Subtest: uchifuzume: immediate pawn-drop mate is illegal, gold-drop mate is legal
+ok 127 - uchifuzume: immediate pawn-drop mate is illegal, gold-drop mate is legal
+  ---
+  duration_ms: 3.0744
+  type: 'test'
+  ...
+# Subtest: checking pawn drop is legal if king can escape or another piece captures it
+ok 128 - checking pawn drop is legal if king can escape or another piece captures it
+  ---
+  duration_ms: 2.7008
+  type: 'test'
+  ...
+# Subtest: pawn move delivering mate is legal; only dropping a pawn is prohibited
+ok 129 - pawn move delivering mate is legal; only dropping a pawn is prohibited
+  ---
+  duration_ms: 0.7793
+  type: 'test'
+  ...
+# Subtest: kings cannot capture each other or move adjacent to opposing king
+ok 130 - kings cannot capture each other or move adjacent to opposing king
+  ---
+  duration_ms: 0.2264
+  type: 'test'
+  ...
+# Subtest: fourfold repetition includes hands and turn; ordinary cycles draw
+ok 131 - fourfold repetition includes hands and turn; ordinary cycles draw
+  ---
+  duration_ms: 1.4273
+  type: 'test'
+  ...
+# Subtest: the side giving every check in a fourfold cycle loses
+ok 132 - the side giving every check in a fourfold cycle loses
+  ---
+  duration_ms: 1.6584
+  type: 'test'
+  ...
+# Subtest: entering-king declaration counts only camp/hand, 28 Sente / 27 Gote points
+ok 133 - entering-king declaration counts only camp/hand, 28 Sente / 27 Gote points
+  ---
+  duration_ms: 1.3003
+  type: 'test'
+  ...
+# Subtest: declaration is forbidden in check and practice move limit draws
+ok 134 - declaration is forbidden in check and practice move limit draws
+  ---
+  duration_ms: 0.3323
+  type: 'test'
+  ...
+# Subtest: bot returns legal moves without mutation and finds an available drop mate
+ok 135 - bot returns legal moves without mutation and finds an available drop mate
+  ---
+  duration_ms: 40.5138
+  type: 'test'
+  ...
+# Subtest: 80 plies preserve all 40 pieces by kind, nonnegative hands and king safety
+ok 136 - 80 plies preserve all 40 pieces by kind, nonnegative hands and king safety
+  ---
+  duration_ms: 51.501
+  type: 'test'
+  ...
+# Subtest: 32-space board, 8 pairs, validated 2–4 player configuration, shuffled full deck
+ok 137 - 32-space board, 8 pairs, validated 2–4 player configuration, shuffled full deck
+  ---
+  duration_ms: 3.8795
+  type: 'test'
+  ...
+# Subtest: roll, buy, end and skip are immutable and cannot double-purchase or skip decisions
+ok 138 - roll, buy, end and skip are immutable and cannot double-purchase or skip decisions
+  ---
+  duration_ms: 33.4491
+  type: 'test'
+  ...
+# Subtest: forward crossing START awards once, arrival exactly at START awards once
+ok 139 - forward crossing START awards once, arrival exactly at START awards once
+  ---
+  duration_ms: 0.5125
+  type: 'test'
+  ...
+# Subtest: base rent, complete pair and three building rent levels
+ok 140 - base rent, complete pair and three building rent levels
+  ---
+  duration_ms: 0.7203
+  type: 'test'
+  ...
+# Subtest: rail and utility portfolios have correct scaled rent
+ok 141 - rail and utility portfolios have correct scaled rent
+  ---
+  duration_ms: 0.603
+  type: 'test'
+  ...
+# Subtest: building requires full group, enough cash, even development and at most level 3
+ok 142 - building requires full group, enough cash, even development and at most level 3
+  ---
+  duration_ms: 1.0222
+  type: 'test'
+  ...
+# Subtest: house liquidation is balanced; sale requires cleared group; refunds are 50%
+ok 143 - house liquidation is balanced; sale requires cleared group; refunds are 50%
+  ---
+  duration_ms: 1.1731
+  type: 'test'
+  ...
+# Subtest: solvent debt pauses the turn, allows liquidation, pays creditor in full
+ok 144 - solvent debt pauses the turn, allows liquidation, pays creditor in full
+  ---
+  duration_ms: 0.6579
+  type: 'test'
+  ...
+# Subtest: bankruptcy liquidates assets, pays remaining proceeds and declares last survivor
+ok 145 - bankruptcy liquidates assets, pays remaining proceeds and declares last survivor
+  ---
+  duration_ms: 0.6517
+  type: 'test'
+  ...
+# Subtest: bankruptcy skips eliminated seats; round advances correctly
+ok 146 - bankruptcy skips eliminated seats; round advances correctly
+  ---
+  duration_ms: 0.6257
+  type: 'test'
+  ...
+# Subtest: jail arrival, visiting, wait-one-turn release and paid bail
+ok 147 - jail arrival, visiting, wait-one-turn release and paid bail
+  ---
+  duration_ms: 0.4319
+  type: 'test'
+  ...
+# Subtest: tax, park and own property all resolve without a purchase prompt
+ok 148 - tax, park and own property all resolve without a purchase prompt
+  ---
+  duration_ms: 0.2572
+  type: 'test'
+  ...
+# Subtest: chance cash, START, jail, backward, repairs and rail relocation
+ok 149 - chance cash, START, jail, backward, repairs and rail relocation
+  ---
+  duration_ms: 0.412
+  type: 'test'
+  ...
+# Subtest: deck cycles without losing cards; repair card can create debt
+ok 150 - deck cycles without losing cards; repair card can create debt
+  ---
+  duration_ms: 0.1674
+  type: 'test'
+  ...
+# Subtest: round limit ranks book wealth, excludes eliminated seats and supports ties
+ok 151 - round limit ranks book wealth, excludes eliminated seats and supports ties
+  ---
+  duration_ms: 0.2773
+  type: 'test'
+  ...
+# Subtest: invalid dice and actions are rejected without changing source state
+ok 152 - invalid dice and actions are rejected without changing source state
+  ---
+  duration_ms: 0.9224
+  type: 'test'
+  ...
+# Subtest: bot decisions keep cash reserve, complete groups, build, and resolve debt
+ok 153 - bot decisions keep cash reserve, complete groups, build, and resolve debt
+  ---
+  duration_ms: 0.4337
+  type: 'test'
+  ...
+# Subtest: 30 complete deterministic bot games terminate and preserve economy and ownership invariants
+ok 154 - 30 complete deterministic bot games terminate and preserve economy and ownership invariants
+  ---
+  duration_ms: 27.1464
+  type: 'test'
+  ...
+# Subtest: confirmed roll holds cash, hops each tile at 150ms, then settles tax
+ok 155 - confirmed roll holds cash, hops each tile at 150ms, then settles tax
+  ---
+  duration_ms: 57.6188
+  type: 'test'
+  ...
+# Subtest: duplicate, missed actions and reset snapshots do not replay
+ok 156 - duplicate, missed actions and reset snapshots do not replay
+  ---
+  duration_ms: 0.5828
+  type: 'test'
+  ...
+# Subtest: chance and jail precede settled state, purchase and build target their real tile
+ok 157 - chance and jail precede settled state, purchase and build target their real tile
+  ---
+  duration_ms: 0.8588
+  type: 'test'
+  ...
+1..157
+# tests 157
+# suites 0
+# pass 157
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1061.7604

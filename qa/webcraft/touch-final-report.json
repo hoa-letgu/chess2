@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "report": {
+    "movement": {
+      "start": [
+        31.5,
+        146,
+        54.5
+      ],
+      "moved": [
+        31.5,
+        146,
+        52.5102661299142
+      ]
+    },
+    "look": true,
+    "multitouch": true,
+    "flight": {
+      "y0": 147.34508250847963,
+      "y1": 149.2,
+      "y2": 147.18716713966194
+    },
+    "inventory": true,
+    "inventoryWidth": 366.9750061035156,
+    "hotbar": true,
+    "buildAndDig": true,
+    "monitor": true,
+    "layout": {
+      "viewport": 390,
+      "width": 390,
+      "buffer": [
+        390,
+        844
+      ],
+      "keys": [],
+      "pointerLock": false,
+      "quality": "balanced"
+    },
+    "landscape": {
+      "width": 844,
+      "viewport": 844
+    }
+  },
+  "errors": []
+}

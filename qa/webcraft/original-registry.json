@@ -1,0 +1,3085 @@
+{
+  "blocks": [
+    {
+      "id": 0,
+      "name": "air",
+      "zh": "空气"
+    },
+    {
+      "id": 1,
+      "name": "stone",
+      "zh": "石头"
+    },
+    {
+      "id": 2,
+      "name": "grass_block",
+      "zh": "草方块"
+    },
+    {
+      "id": 3,
+      "name": "dirt",
+      "zh": "泥土"
+    },
+    {
+      "id": 4,
+      "name": "snowy_grass",
+      "zh": "雪地草方块"
+    },
+    {
+      "id": 5,
+      "name": "cobblestone",
+      "zh": "圆石"
+    },
+    {
+      "id": 6,
+      "name": "mossy_cobblestone",
+      "zh": "苔石"
+    },
+    {
+      "id": 7,
+      "name": "bedrock",
+      "zh": "基岩"
+    },
+    {
+      "id": 8,
+      "name": "sand",
+      "zh": "沙子"
+    },
+    {
+      "id": 9,
+      "name": "red_sand",
+      "zh": "红沙"
+    },
+    {
+      "id": 10,
+      "name": "gravel",
+      "zh": "沙砾"
+    },
+    {
+      "id": 11,
+      "name": "clay",
+      "zh": "黏土块"
+    },
+    {
+      "id": 12,
+      "name": "sandstone",
+      "zh": "砂岩"
+    },
+    {
+      "id": 13,
+      "name": "water",
+      "zh": "水"
+    },
+    {
+      "id": 14,
+      "name": "lava",
+      "zh": "熔岩"
+    },
+    {
+      "id": 15,
+      "name": "ice",
+      "zh": "冰"
+    },
+    {
+      "id": 16,
+      "name": "packed_ice",
+      "zh": "浮冰"
+    },
+    {
+      "id": 17,
+      "name": "snow_block",
+      "zh": "雪块"
+    },
+    {
+      "id": 18,
+      "name": "obsidian",
+      "zh": "黑曜石"
+    },
+    {
+      "id": 19,
+      "name": "deepslate",
+      "zh": "深板岩"
+    },
+    {
+      "id": 20,
+      "name": "cobbled_deepslate",
+      "zh": "深板岩圆石"
+    },
+    {
+      "id": 21,
+      "name": "magma_block",
+      "zh": "岩浆块"
+    },
+    {
+      "id": 22,
+      "name": "glass",
+      "zh": "玻璃"
+    },
+    {
+      "id": 23,
+      "name": "oak_log",
+      "zh": "橡木原木"
+    },
+    {
+      "id": 24,
+      "name": "oak_planks",
+      "zh": "橡木木板"
+    },
+    {
+      "id": 25,
+      "name": "birch_log",
+      "zh": "白桦原木"
+    },
+    {
+      "id": 26,
+      "name": "birch_planks",
+      "zh": "白桦木板"
+    },
+    {
+      "id": 27,
+      "name": "spruce_log",
+      "zh": "云杉原木"
+    },
+    {
+      "id": 28,
+      "name": "spruce_planks",
+      "zh": "云杉木板"
+    },
+    {
+      "id": 29,
+      "name": "cherry_log",
+      "zh": "樱花原木"
+    },
+    {
+      "id": 30,
+      "name": "cherry_planks",
+      "zh": "樱花木板"
+    },
+    {
+      "id": 31,
+      "name": "pale_oak_log",
+      "zh": "苍白橡木原木"
+    },
+    {
+      "id": 32,
+      "name": "pale_oak_planks",
+      "zh": "苍白橡木木板"
+    },
+    {
+      "id": 33,
+      "name": "poplar_log",
+      "zh": "杨木原木"
+    },
+    {
+      "id": 34,
+      "name": "poplar_planks",
+      "zh": "杨木木板"
+    },
+    {
+      "id": 35,
+      "name": "oak_leaves",
+      "zh": "橡树树叶"
+    },
+    {
+      "id": 36,
+      "name": "birch_leaves",
+      "zh": "白桦树叶"
+    },
+    {
+      "id": 37,
+      "name": "spruce_leaves",
+      "zh": "云杉树叶"
+    },
+    {
+      "id": 38,
+      "name": "cherry_leaves",
+      "zh": "樱花树叶"
+    },
+    {
+      "id": 39,
+      "name": "pale_oak_leaves",
+      "zh": "苍白橡树树叶"
+    },
+    {
+      "id": 40,
+      "name": "poplar_leaves_red",
+      "zh": "杨树树叶（红）"
+    },
+    {
+      "id": 41,
+      "name": "poplar_leaves_yellow",
+      "zh": "杨树树叶（黄）"
+    },
+    {
+      "id": 42,
+      "name": "poplar_leaves_orange",
+      "zh": "杨树树叶（橙）"
+    },
+    {
+      "id": 43,
+      "name": "coal_ore",
+      "zh": "煤矿石"
+    },
+    {
+      "id": 44,
+      "name": "deepslate_coal_ore",
+      "zh": "深层煤矿石"
+    },
+    {
+      "id": 45,
+      "name": "iron_ore",
+      "zh": "铁矿石"
+    },
+    {
+      "id": 46,
+      "name": "deepslate_iron_ore",
+      "zh": "深层铁矿石"
+    },
+    {
+      "id": 47,
+      "name": "copper_ore",
+      "zh": "铜矿石"
+    },
+    {
+      "id": 48,
+      "name": "deepslate_copper_ore",
+      "zh": "深层铜矿石"
+    },
+    {
+      "id": 49,
+      "name": "gold_ore",
+      "zh": "金矿石"
+    },
+    {
+      "id": 50,
+      "name": "deepslate_gold_ore",
+      "zh": "深层金矿石"
+    },
+    {
+      "id": 51,
+      "name": "redstone_ore",
+      "zh": "红石矿石"
+    },
+    {
+      "id": 52,
+      "name": "deepslate_redstone_ore",
+      "zh": "深层红石矿石"
+    },
+    {
+      "id": 53,
+      "name": "lapis_ore",
+      "zh": "青金石矿石"
+    },
+    {
+      "id": 54,
+      "name": "deepslate_lapis_ore",
+      "zh": "深层青金石矿石"
+    },
+    {
+      "id": 55,
+      "name": "diamond_ore",
+      "zh": "钻石矿石"
+    },
+    {
+      "id": 56,
+      "name": "deepslate_diamond_ore",
+      "zh": "深层钻石矿石"
+    },
+    {
+      "id": 57,
+      "name": "emerald_ore",
+      "zh": "绿宝石矿石"
+    },
+    {
+      "id": 58,
+      "name": "deepslate_emerald_ore",
+      "zh": "深层绿宝石矿石"
+    },
+    {
+      "id": 59,
+      "name": "iron_block",
+      "zh": "铁块"
+    },
+    {
+      "id": 60,
+      "name": "gold_block",
+      "zh": "金块"
+    },
+    {
+      "id": 61,
+      "name": "diamond_block",
+      "zh": "钻石块"
+    },
+    {
+      "id": 62,
+      "name": "copper_block",
+      "zh": "铜块"
+    },
+    {
+      "id": 63,
+      "name": "emerald_block",
+      "zh": "绿宝石块"
+    },
+    {
+      "id": 64,
+      "name": "coal_block",
+      "zh": "煤炭块"
+    },
+    {
+      "id": 65,
+      "name": "redstone_block",
+      "zh": "红石块"
+    },
+    {
+      "id": 66,
+      "name": "lapis_block",
+      "zh": "青金石块"
+    },
+    {
+      "id": 67,
+      "name": "crafting_table",
+      "zh": "工作台"
+    },
+    {
+      "id": 68,
+      "name": "furnace",
+      "zh": "熔炉"
+    },
+    {
+      "id": 69,
+      "name": "lit_furnace",
+      "zh": "燃烧中的熔炉"
+    },
+    {
+      "id": 70,
+      "name": "chest",
+      "zh": "箱子"
+    },
+    {
+      "id": 71,
+      "name": "tnt",
+      "zh": "TNT"
+    },
+    {
+      "id": 72,
+      "name": "bookshelf",
+      "zh": "书架"
+    },
+    {
+      "id": 73,
+      "name": "bricks",
+      "zh": "红砖块"
+    },
+    {
+      "id": 74,
+      "name": "stone_bricks",
+      "zh": "石砖"
+    },
+    {
+      "id": 75,
+      "name": "mossy_stone_bricks",
+      "zh": "苔石砖"
+    },
+    {
+      "id": 76,
+      "name": "glowstone",
+      "zh": "荧石"
+    },
+    {
+      "id": 77,
+      "name": "moss_block",
+      "zh": "苔藓块"
+    },
+    {
+      "id": 78,
+      "name": "pumpkin",
+      "zh": "南瓜"
+    },
+    {
+      "id": 79,
+      "name": "melon",
+      "zh": "西瓜"
+    },
+    {
+      "id": 80,
+      "name": "hay_block",
+      "zh": "干草块"
+    },
+    {
+      "id": 81,
+      "name": "farmland",
+      "zh": "耕地"
+    },
+    {
+      "id": 82,
+      "name": "terracotta",
+      "zh": "陶瓦"
+    },
+    {
+      "id": 83,
+      "name": "white_wool",
+      "zh": "白色羊毛"
+    },
+    {
+      "id": 84,
+      "name": "orange_wool",
+      "zh": "橙色羊毛"
+    },
+    {
+      "id": 85,
+      "name": "magenta_wool",
+      "zh": "品红色羊毛"
+    },
+    {
+      "id": 86,
+      "name": "light_blue_wool",
+      "zh": "淡蓝色羊毛"
+    },
+    {
+      "id": 87,
+      "name": "yellow_wool",
+      "zh": "黄色羊毛"
+    },
+    {
+      "id": 88,
+      "name": "lime_wool",
+      "zh": "黄绿色羊毛"
+    },
+    {
+      "id": 89,
+      "name": "pink_wool",
+      "zh": "粉红色羊毛"
+    },
+    {
+      "id": 90,
+      "name": "gray_wool",
+      "zh": "灰色羊毛"
+    },
+    {
+      "id": 91,
+      "name": "light_gray_wool",
+      "zh": "淡灰色羊毛"
+    },
+    {
+      "id": 92,
+      "name": "cyan_wool",
+      "zh": "青色羊毛"
+    },
+    {
+      "id": 93,
+      "name": "purple_wool",
+      "zh": "紫色羊毛"
+    },
+    {
+      "id": 94,
+      "name": "blue_wool",
+      "zh": "蓝色羊毛"
+    },
+    {
+      "id": 95,
+      "name": "brown_wool",
+      "zh": "棕色羊毛"
+    },
+    {
+      "id": 96,
+      "name": "green_wool",
+      "zh": "绿色羊毛"
+    },
+    {
+      "id": 97,
+      "name": "red_wool",
+      "zh": "红色羊毛"
+    },
+    {
+      "id": 98,
+      "name": "black_wool",
+      "zh": "黑色羊毛"
+    },
+    {
+      "id": 99,
+      "name": "oak_slab",
+      "zh": "橡木台阶"
+    },
+    {
+      "id": 100,
+      "name": "oak_stairs",
+      "zh": "橡木楼梯"
+    },
+    {
+      "id": 101,
+      "name": "stone_slab",
+      "zh": "石头台阶"
+    },
+    {
+      "id": 102,
+      "name": "stone_stairs",
+      "zh": "石头楼梯"
+    },
+    {
+      "id": 103,
+      "name": "cobblestone_slab",
+      "zh": "圆石台阶"
+    },
+    {
+      "id": 104,
+      "name": "cobblestone_stairs",
+      "zh": "圆石楼梯"
+    },
+    {
+      "id": 105,
+      "name": "stone_brick_slab",
+      "zh": "石砖台阶"
+    },
+    {
+      "id": 106,
+      "name": "stone_brick_stairs",
+      "zh": "石砖楼梯"
+    },
+    {
+      "id": 107,
+      "name": "sulfur_slab",
+      "zh": "硫磺台阶"
+    },
+    {
+      "id": 108,
+      "name": "sulfur_stairs",
+      "zh": "硫磺楼梯"
+    },
+    {
+      "id": 109,
+      "name": "cinnabar_slab",
+      "zh": "朱砂台阶"
+    },
+    {
+      "id": 110,
+      "name": "cinnabar_stairs",
+      "zh": "朱砂楼梯"
+    },
+    {
+      "id": 111,
+      "name": "white_wool_slab",
+      "zh": "白色羊毛台阶"
+    },
+    {
+      "id": 112,
+      "name": "white_wool_stairs",
+      "zh": "白色羊毛楼梯"
+    },
+    {
+      "id": 113,
+      "name": "sandstone_slab",
+      "zh": "砂岩台阶"
+    },
+    {
+      "id": 114,
+      "name": "sandstone_stairs",
+      "zh": "砂岩楼梯"
+    },
+    {
+      "id": 115,
+      "name": "short_grass",
+      "zh": "矮草丛"
+    },
+    {
+      "id": 116,
+      "name": "fern",
+      "zh": "蕨"
+    },
+    {
+      "id": 117,
+      "name": "dandelion",
+      "zh": "蒲公英"
+    },
+    {
+      "id": 118,
+      "name": "poppy",
+      "zh": "虞美人"
+    },
+    {
+      "id": 119,
+      "name": "cornflower",
+      "zh": "矢车菊"
+    },
+    {
+      "id": 120,
+      "name": "allium",
+      "zh": "绒球葱"
+    },
+    {
+      "id": 121,
+      "name": "orange_tulip",
+      "zh": "橙色郁金香"
+    },
+    {
+      "id": 122,
+      "name": "oxeye_daisy",
+      "zh": "滨菊"
+    },
+    {
+      "id": 123,
+      "name": "dead_bush",
+      "zh": "枯萎的灌木"
+    },
+    {
+      "id": 124,
+      "name": "oak_sapling",
+      "zh": "橡树树苗"
+    },
+    {
+      "id": 125,
+      "name": "birch_sapling",
+      "zh": "白桦树苗"
+    },
+    {
+      "id": 126,
+      "name": "spruce_sapling",
+      "zh": "云杉树苗"
+    },
+    {
+      "id": 127,
+      "name": "cherry_sapling",
+      "zh": "樱花树苗"
+    },
+    {
+      "id": 128,
+      "name": "poplar_sapling",
+      "zh": "杨树树苗"
+    },
+    {
+      "id": 129,
+      "name": "red_mushroom",
+      "zh": "红色蘑菇"
+    },
+    {
+      "id": 130,
+      "name": "brown_mushroom",
+      "zh": "棕色蘑菇"
+    },
+    {
+      "id": 131,
+      "name": "sugar_cane",
+      "zh": "甘蔗"
+    },
+    {
+      "id": 132,
+      "name": "cactus",
+      "zh": "仙人掌"
+    },
+    {
+      "id": 133,
+      "name": "wheat",
+      "zh": "小麦"
+    },
+    {
+      "id": 134,
+      "name": "torch",
+      "zh": "火把"
+    },
+    {
+      "id": 135,
+      "name": "campfire",
+      "zh": "营火"
+    },
+    {
+      "id": 136,
+      "name": "red_bed",
+      "zh": "红色的床"
+    },
+    {
+      "id": 137,
+      "name": "straw_bed",
+      "zh": "稻草床"
+    },
+    {
+      "id": 138,
+      "name": "cushion",
+      "zh": "靠垫"
+    },
+    {
+      "id": 139,
+      "name": "sulfur",
+      "zh": "硫磺"
+    },
+    {
+      "id": 140,
+      "name": "cinnabar",
+      "zh": "朱砂"
+    },
+    {
+      "id": 141,
+      "name": "potent_sulfur",
+      "zh": "强效硫磺"
+    },
+    {
+      "id": 142,
+      "name": "polished_sulfur",
+      "zh": "磨制硫磺"
+    },
+    {
+      "id": 143,
+      "name": "sulfur_bricks",
+      "zh": "硫磺砖"
+    },
+    {
+      "id": 144,
+      "name": "polished_cinnabar",
+      "zh": "磨制朱砂"
+    },
+    {
+      "id": 145,
+      "name": "cinnabar_bricks",
+      "zh": "朱砂砖"
+    },
+    {
+      "id": 146,
+      "name": "sulfur_spike",
+      "zh": "硫磺尖刺"
+    },
+    {
+      "id": 147,
+      "name": "red_shrub",
+      "zh": "红灌木"
+    },
+    {
+      "id": 148,
+      "name": "shelf_mushroom",
+      "zh": "层架菌"
+    },
+    {
+      "id": 149,
+      "name": "creaking_heart",
+      "zh": "嘎枝之心"
+    },
+    {
+      "id": 150,
+      "name": "coarse_dirt",
+      "zh": "砂土"
+    },
+    {
+      "id": 151,
+      "name": "podzol",
+      "zh": "灰化土"
+    },
+    {
+      "id": 152,
+      "name": "mycelium",
+      "zh": "菌丝"
+    },
+    {
+      "id": 153,
+      "name": "mud",
+      "zh": "泥巴"
+    },
+    {
+      "id": 154,
+      "name": "powder_snow",
+      "zh": "细雪"
+    },
+    {
+      "id": 155,
+      "name": "red_sandstone",
+      "zh": "红砂岩"
+    },
+    {
+      "id": 156,
+      "name": "raw_copper_block",
+      "zh": "粗铜块"
+    },
+    {
+      "id": 157,
+      "name": "raw_iron_block",
+      "zh": "粗铁块"
+    },
+    {
+      "id": 158,
+      "name": "blue_ice",
+      "zh": "蓝冰"
+    },
+    {
+      "id": 159,
+      "name": "dripstone_block",
+      "zh": "滴水石块"
+    },
+    {
+      "id": 160,
+      "name": "sculk",
+      "zh": "幽匿块"
+    },
+    {
+      "id": 161,
+      "name": "smooth_basalt",
+      "zh": "平滑玄武岩"
+    },
+    {
+      "id": 162,
+      "name": "brewing_stand",
+      "zh": "酿造台"
+    },
+    {
+      "id": 163,
+      "name": "cauldron",
+      "zh": "炼药锅"
+    },
+    {
+      "id": 164,
+      "name": "enchanting_table",
+      "zh": "附魔台"
+    },
+    {
+      "id": 165,
+      "name": "anvil",
+      "zh": "铁砧"
+    },
+    {
+      "id": 166,
+      "name": "chipped_anvil",
+      "zh": "开裂的铁砧"
+    },
+    {
+      "id": 167,
+      "name": "damaged_anvil",
+      "zh": "损坏的铁砧"
+    },
+    {
+      "id": 168,
+      "name": "grindstone",
+      "zh": "砂轮"
+    },
+    {
+      "id": 169,
+      "name": "end_stone",
+      "zh": "末地石"
+    },
+    {
+      "id": 170,
+      "name": "end_stone_bricks",
+      "zh": "末地石砖"
+    },
+    {
+      "id": 171,
+      "name": "purpur_block",
+      "zh": "紫珀块"
+    },
+    {
+      "id": 172,
+      "name": "purpur_pillar",
+      "zh": "紫珀柱"
+    },
+    {
+      "id": 173,
+      "name": "cracked_stone_bricks",
+      "zh": "裂纹石砖"
+    },
+    {
+      "id": 174,
+      "name": "end_rod",
+      "zh": "末地烛"
+    },
+    {
+      "id": 175,
+      "name": "dragon_egg",
+      "zh": "龙蛋"
+    },
+    {
+      "id": 176,
+      "name": "end_portal_frame",
+      "zh": "末地传送门框架"
+    },
+    {
+      "id": 177,
+      "name": "end_portal",
+      "zh": "末地传送门"
+    },
+    {
+      "id": 178,
+      "name": "chorus_plant",
+      "zh": "紫颂植物"
+    },
+    {
+      "id": 179,
+      "name": "chorus_flower",
+      "zh": "紫颂花"
+    },
+    {
+      "id": 180,
+      "name": "grass_path",
+      "zh": "土径"
+    },
+    {
+      "id": 181,
+      "name": "composter",
+      "zh": "堆肥桶"
+    },
+    {
+      "id": 182,
+      "name": "lectern",
+      "zh": "讲台"
+    },
+    {
+      "id": 183,
+      "name": "smithing_table",
+      "zh": "锻造台"
+    },
+    {
+      "id": 184,
+      "name": "barrel",
+      "zh": "木桶"
+    },
+    {
+      "id": 185,
+      "name": "stonecutter",
+      "zh": "切石机"
+    },
+    {
+      "id": 186,
+      "name": "cartography_table",
+      "zh": "制图台"
+    },
+    {
+      "id": 187,
+      "name": "fletching_table",
+      "zh": "制箭台"
+    },
+    {
+      "id": 188,
+      "name": "loom",
+      "zh": "织布机"
+    },
+    {
+      "id": 189,
+      "name": "smoker",
+      "zh": "烟熏炉"
+    },
+    {
+      "id": 190,
+      "name": "lit_smoker",
+      "zh": "燃烧中的烟熏炉"
+    },
+    {
+      "id": 191,
+      "name": "blast_furnace",
+      "zh": "高炉"
+    },
+    {
+      "id": 192,
+      "name": "lit_blast_furnace",
+      "zh": "燃烧中的高炉"
+    },
+    {
+      "id": 193,
+      "name": "bell",
+      "zh": "钟"
+    },
+    {
+      "id": 194,
+      "name": "monster_spawner",
+      "zh": "刷怪笼"
+    },
+    {
+      "id": 195,
+      "name": "netherrack",
+      "zh": "下界岩"
+    },
+    {
+      "id": 196,
+      "name": "soul_sand",
+      "zh": "灵魂沙"
+    },
+    {
+      "id": 197,
+      "name": "soul_soil",
+      "zh": "灵魂土"
+    },
+    {
+      "id": 198,
+      "name": "basalt",
+      "zh": "玄武岩"
+    },
+    {
+      "id": 199,
+      "name": "polished_basalt",
+      "zh": "磨制玄武岩"
+    },
+    {
+      "id": 200,
+      "name": "blackstone",
+      "zh": "黑石"
+    },
+    {
+      "id": 201,
+      "name": "polished_blackstone",
+      "zh": "磨制黑石"
+    },
+    {
+      "id": 202,
+      "name": "polished_blackstone_bricks",
+      "zh": "磨制黑石砖"
+    },
+    {
+      "id": 203,
+      "name": "gilded_blackstone",
+      "zh": "镶金黑石"
+    },
+    {
+      "id": 204,
+      "name": "nether_bricks",
+      "zh": "下界砖块"
+    },
+    {
+      "id": 205,
+      "name": "red_nether_bricks",
+      "zh": "红色下界砖块"
+    },
+    {
+      "id": 206,
+      "name": "nether_brick_slab",
+      "zh": "下界砖台阶"
+    },
+    {
+      "id": 207,
+      "name": "nether_brick_stairs",
+      "zh": "下界砖楼梯"
+    },
+    {
+      "id": 208,
+      "name": "nether_brick_fence",
+      "zh": "下界砖栅栏"
+    },
+    {
+      "id": 209,
+      "name": "nether_quartz_ore",
+      "zh": "下界石英矿石"
+    },
+    {
+      "id": 210,
+      "name": "nether_gold_ore",
+      "zh": "下界金矿石"
+    },
+    {
+      "id": 211,
+      "name": "ancient_debris",
+      "zh": "远古残骸"
+    },
+    {
+      "id": 212,
+      "name": "crying_obsidian",
+      "zh": "哭泣的黑曜石"
+    },
+    {
+      "id": 213,
+      "name": "netherite_block",
+      "zh": "下界合金块"
+    },
+    {
+      "id": 214,
+      "name": "crimson_stem",
+      "zh": "绯红菌柄"
+    },
+    {
+      "id": 215,
+      "name": "warped_stem",
+      "zh": "诡异菌柄"
+    },
+    {
+      "id": 216,
+      "name": "stripped_crimson_stem",
+      "zh": "去皮绯红菌柄"
+    },
+    {
+      "id": 217,
+      "name": "stripped_warped_stem",
+      "zh": "去皮诡异菌柄"
+    },
+    {
+      "id": 218,
+      "name": "crimson_planks",
+      "zh": "绯红木板"
+    },
+    {
+      "id": 219,
+      "name": "warped_planks",
+      "zh": "诡异木板"
+    },
+    {
+      "id": 220,
+      "name": "crimson_nylium",
+      "zh": "绯红菌岩"
+    },
+    {
+      "id": 221,
+      "name": "warped_nylium",
+      "zh": "诡异菌岩"
+    },
+    {
+      "id": 222,
+      "name": "nether_wart_block",
+      "zh": "下界疣块"
+    },
+    {
+      "id": 223,
+      "name": "warped_wart_block",
+      "zh": "诡异疣块"
+    },
+    {
+      "id": 224,
+      "name": "shroomlight",
+      "zh": "菌光体"
+    },
+    {
+      "id": 225,
+      "name": "quartz_block",
+      "zh": "石英块"
+    },
+    {
+      "id": 226,
+      "name": "chiseled_quartz_block",
+      "zh": "錾制石英块"
+    },
+    {
+      "id": 227,
+      "name": "quartz_pillar",
+      "zh": "石英柱"
+    },
+    {
+      "id": 228,
+      "name": "quartz_bricks",
+      "zh": "石英砖"
+    },
+    {
+      "id": 229,
+      "name": "quartz_slab",
+      "zh": "石英台阶"
+    },
+    {
+      "id": 230,
+      "name": "quartz_stairs",
+      "zh": "石英楼梯"
+    },
+    {
+      "id": 231,
+      "name": "bone_block",
+      "zh": "骨块"
+    },
+    {
+      "id": 232,
+      "name": "crimson_fungus",
+      "zh": "绯红菌"
+    },
+    {
+      "id": 233,
+      "name": "warped_fungus",
+      "zh": "诡异菌"
+    },
+    {
+      "id": 234,
+      "name": "crimson_roots",
+      "zh": "绯红菌索"
+    },
+    {
+      "id": 235,
+      "name": "warped_roots",
+      "zh": "诡异菌索"
+    },
+    {
+      "id": 236,
+      "name": "nether_sprouts",
+      "zh": "下界苗"
+    },
+    {
+      "id": 237,
+      "name": "weeping_vines",
+      "zh": "垂泪藤"
+    },
+    {
+      "id": 238,
+      "name": "twisting_vines",
+      "zh": "缠怨藤"
+    },
+    {
+      "id": 239,
+      "name": "nether_wart",
+      "zh": "下界疣"
+    },
+    {
+      "id": 240,
+      "name": "fire",
+      "zh": "火"
+    },
+    {
+      "id": 241,
+      "name": "soul_fire",
+      "zh": "灵魂火"
+    },
+    {
+      "id": 242,
+      "name": "nether_portal",
+      "zh": "下界传送门"
+    },
+    {
+      "id": 243,
+      "name": "oak_fence",
+      "zh": "橡木栅栏"
+    },
+    {
+      "id": 244,
+      "name": "birch_fence",
+      "zh": "白桦木栅栏"
+    },
+    {
+      "id": 245,
+      "name": "spruce_fence",
+      "zh": "云杉木栅栏"
+    },
+    {
+      "id": 246,
+      "name": "cherry_fence",
+      "zh": "樱花木栅栏"
+    },
+    {
+      "id": 247,
+      "name": "pale_oak_fence",
+      "zh": "苍白橡木栅栏"
+    },
+    {
+      "id": 248,
+      "name": "poplar_fence",
+      "zh": "杨木栅栏"
+    },
+    {
+      "id": 249,
+      "name": "cobblestone_wall",
+      "zh": "圆石墙"
+    },
+    {
+      "id": 250,
+      "name": "mossy_cobblestone_wall",
+      "zh": "苔石墙"
+    },
+    {
+      "id": 251,
+      "name": "cobbled_deepslate_wall",
+      "zh": "深板岩圆石墙"
+    },
+    {
+      "id": 252,
+      "name": "andesite_wall",
+      "zh": "安山岩墙"
+    },
+    {
+      "id": 253,
+      "name": "diorite_wall",
+      "zh": "闪长岩墙"
+    },
+    {
+      "id": 254,
+      "name": "granite_wall",
+      "zh": "花岗岩墙"
+    },
+    {
+      "id": 255,
+      "name": "glass_pane",
+      "zh": "玻璃板"
+    },
+    {
+      "id": 256,
+      "name": "iron_bars",
+      "zh": "铁栏杆"
+    },
+    {
+      "id": 257,
+      "name": "white_stained_glass",
+      "zh": "白色染色玻璃"
+    },
+    {
+      "id": 258,
+      "name": "white_stained_glass_pane",
+      "zh": "白色染色玻璃板"
+    },
+    {
+      "id": 259,
+      "name": "orange_stained_glass",
+      "zh": "橙色染色玻璃"
+    },
+    {
+      "id": 260,
+      "name": "orange_stained_glass_pane",
+      "zh": "橙色染色玻璃板"
+    },
+    {
+      "id": 261,
+      "name": "magenta_stained_glass",
+      "zh": "品红色染色玻璃"
+    },
+    {
+      "id": 262,
+      "name": "magenta_stained_glass_pane",
+      "zh": "品红色染色玻璃板"
+    },
+    {
+      "id": 263,
+      "name": "light_blue_stained_glass",
+      "zh": "淡蓝色染色玻璃"
+    },
+    {
+      "id": 264,
+      "name": "light_blue_stained_glass_pane",
+      "zh": "淡蓝色染色玻璃板"
+    },
+    {
+      "id": 265,
+      "name": "yellow_stained_glass",
+      "zh": "黄色染色玻璃"
+    },
+    {
+      "id": 266,
+      "name": "yellow_stained_glass_pane",
+      "zh": "黄色染色玻璃板"
+    },
+    {
+      "id": 267,
+      "name": "lime_stained_glass",
+      "zh": "黄绿色染色玻璃"
+    },
+    {
+      "id": 268,
+      "name": "lime_stained_glass_pane",
+      "zh": "黄绿色染色玻璃板"
+    },
+    {
+      "id": 269,
+      "name": "pink_stained_glass",
+      "zh": "粉红色染色玻璃"
+    },
+    {
+      "id": 270,
+      "name": "pink_stained_glass_pane",
+      "zh": "粉红色染色玻璃板"
+    },
+    {
+      "id": 271,
+      "name": "gray_stained_glass",
+      "zh": "灰色染色玻璃"
+    },
+    {
+      "id": 272,
+      "name": "gray_stained_glass_pane",
+      "zh": "灰色染色玻璃板"
+    },
+    {
+      "id": 273,
+      "name": "light_gray_stained_glass",
+      "zh": "淡灰色染色玻璃"
+    },
+    {
+      "id": 274,
+      "name": "light_gray_stained_glass_pane",
+      "zh": "淡灰色染色玻璃板"
+    },
+    {
+      "id": 275,
+      "name": "cyan_stained_glass",
+      "zh": "青色染色玻璃"
+    },
+    {
+      "id": 276,
+      "name": "cyan_stained_glass_pane",
+      "zh": "青色染色玻璃板"
+    },
+    {
+      "id": 277,
+      "name": "purple_stained_glass",
+      "zh": "紫色染色玻璃"
+    },
+    {
+      "id": 278,
+      "name": "purple_stained_glass_pane",
+      "zh": "紫色染色玻璃板"
+    },
+    {
+      "id": 279,
+      "name": "blue_stained_glass",
+      "zh": "蓝色染色玻璃"
+    },
+    {
+      "id": 280,
+      "name": "blue_stained_glass_pane",
+      "zh": "蓝色染色玻璃板"
+    },
+    {
+      "id": 281,
+      "name": "brown_stained_glass",
+      "zh": "棕色染色玻璃"
+    },
+    {
+      "id": 282,
+      "name": "brown_stained_glass_pane",
+      "zh": "棕色染色玻璃板"
+    },
+    {
+      "id": 283,
+      "name": "green_stained_glass",
+      "zh": "绿色染色玻璃"
+    },
+    {
+      "id": 284,
+      "name": "green_stained_glass_pane",
+      "zh": "绿色染色玻璃板"
+    },
+    {
+      "id": 285,
+      "name": "red_stained_glass",
+      "zh": "红色染色玻璃"
+    },
+    {
+      "id": 286,
+      "name": "red_stained_glass_pane",
+      "zh": "红色染色玻璃板"
+    },
+    {
+      "id": 287,
+      "name": "black_stained_glass",
+      "zh": "黑色染色玻璃"
+    },
+    {
+      "id": 288,
+      "name": "black_stained_glass_pane",
+      "zh": "黑色染色玻璃板"
+    },
+    {
+      "id": 289,
+      "name": "white_concrete",
+      "zh": "白色混凝土"
+    },
+    {
+      "id": 290,
+      "name": "white_concrete_powder",
+      "zh": "白色混凝土粉末"
+    },
+    {
+      "id": 291,
+      "name": "white_terracotta",
+      "zh": "白色陶瓦"
+    },
+    {
+      "id": 292,
+      "name": "white_carpet",
+      "zh": "白色地毯"
+    },
+    {
+      "id": 293,
+      "name": "orange_concrete",
+      "zh": "橙色混凝土"
+    },
+    {
+      "id": 294,
+      "name": "orange_concrete_powder",
+      "zh": "橙色混凝土粉末"
+    },
+    {
+      "id": 295,
+      "name": "orange_terracotta",
+      "zh": "橙色陶瓦"
+    },
+    {
+      "id": 296,
+      "name": "orange_carpet",
+      "zh": "橙色地毯"
+    },
+    {
+      "id": 297,
+      "name": "magenta_concrete",
+      "zh": "品红色混凝土"
+    },
+    {
+      "id": 298,
+      "name": "magenta_concrete_powder",
+      "zh": "品红色混凝土粉末"
+    },
+    {
+      "id": 299,
+      "name": "magenta_terracotta",
+      "zh": "品红色陶瓦"
+    },
+    {
+      "id": 300,
+      "name": "magenta_carpet",
+      "zh": "品红色地毯"
+    },
+    {
+      "id": 301,
+      "name": "light_blue_concrete",
+      "zh": "淡蓝色混凝土"
+    },
+    {
+      "id": 302,
+      "name": "light_blue_concrete_powder",
+      "zh": "淡蓝色混凝土粉末"
+    },
+    {
+      "id": 303,
+      "name": "light_blue_terracotta",
+      "zh": "淡蓝色陶瓦"
+    },
+    {
+      "id": 304,
+      "name": "light_blue_carpet",
+      "zh": "淡蓝色地毯"
+    },
+    {
+      "id": 305,
+      "name": "yellow_concrete",
+      "zh": "黄色混凝土"
+    },
+    {
+      "id": 306,
+      "name": "yellow_concrete_powder",
+      "zh": "黄色混凝土粉末"
+    },
+    {
+      "id": 307,
+      "name": "yellow_terracotta",
+      "zh": "黄色陶瓦"
+    },
+    {
+      "id": 308,
+      "name": "yellow_carpet",
+      "zh": "黄色地毯"
+    },
+    {
+      "id": 309,
+      "name": "lime_concrete",
+      "zh": "黄绿色混凝土"
+    },
+    {
+      "id": 310,
+      "name": "lime_concrete_powder",
+      "zh": "黄绿色混凝土粉末"
+    },
+    {
+      "id": 311,
+      "name": "lime_terracotta",
+      "zh": "黄绿色陶瓦"
+    },
+    {
+      "id": 312,
+      "name": "lime_carpet",
+      "zh": "黄绿色地毯"
+    },
+    {
+      "id": 313,
+      "name": "pink_concrete",
+      "zh": "粉红色混凝土"
+    },
+    {
+      "id": 314,
+      "name": "pink_concrete_powder",
+      "zh": "粉红色混凝土粉末"
+    },
+    {
+      "id": 315,
+      "name": "pink_terracotta",
+      "zh": "粉红色陶瓦"
+    },
+    {
+      "id": 316,
+      "name": "pink_carpet",
+      "zh": "粉红色地毯"
+    },
+    {
+      "id": 317,
+      "name": "gray_concrete",
+      "zh": "灰色混凝土"
+    },
+    {
+      "id": 318,
+      "name": "gray_concrete_powder",
+      "zh": "灰色混凝土粉末"
+    },
+    {
+      "id": 319,
+      "name": "gray_terracotta",
+      "zh": "灰色陶瓦"
+    },
+    {
+      "id": 320,
+      "name": "gray_carpet",
+      "zh": "灰色地毯"
+    },
+    {
+      "id": 321,
+      "name": "light_gray_concrete",
+      "zh": "淡灰色混凝土"
+    },
+    {
+      "id": 322,
+      "name": "light_gray_concrete_powder",
+      "zh": "淡灰色混凝土粉末"
+    },
+    {
+      "id": 323,
+      "name": "light_gray_terracotta",
+      "zh": "淡灰色陶瓦"
+    },
+    {
+      "id": 324,
+      "name": "light_gray_carpet",
+      "zh": "淡灰色地毯"
+    },
+    {
+      "id": 325,
+      "name": "cyan_concrete",
+      "zh": "青色混凝土"
+    },
+    {
+      "id": 326,
+      "name": "cyan_concrete_powder",
+      "zh": "青色混凝土粉末"
+    },
+    {
+      "id": 327,
+      "name": "cyan_terracotta",
+      "zh": "青色陶瓦"
+    },
+    {
+      "id": 328,
+      "name": "cyan_carpet",
+      "zh": "青色地毯"
+    },
+    {
+      "id": 329,
+      "name": "purple_concrete",
+      "zh": "紫色混凝土"
+    },
+    {
+      "id": 330,
+      "name": "purple_concrete_powder",
+      "zh": "紫色混凝土粉末"
+    },
+    {
+      "id": 331,
+      "name": "purple_terracotta",
+      "zh": "紫色陶瓦"
+    },
+    {
+      "id": 332,
+      "name": "purple_carpet",
+      "zh": "紫色地毯"
+    },
+    {
+      "id": 333,
+      "name": "blue_concrete",
+      "zh": "蓝色混凝土"
+    },
+    {
+      "id": 334,
+      "name": "blue_concrete_powder",
+      "zh": "蓝色混凝土粉末"
+    },
+    {
+      "id": 335,
+      "name": "blue_terracotta",
+      "zh": "蓝色陶瓦"
+    },
+    {
+      "id": 336,
+      "name": "blue_carpet",
+      "zh": "蓝色地毯"
+    },
+    {
+      "id": 337,
+      "name": "brown_concrete",
+      "zh": "棕色混凝土"
+    },
+    {
+      "id": 338,
+      "name": "brown_concrete_powder",
+      "zh": "棕色混凝土粉末"
+    },
+    {
+      "id": 339,
+      "name": "brown_terracotta",
+      "zh": "棕色陶瓦"
+    },
+    {
+      "id": 340,
+      "name": "brown_carpet",
+      "zh": "棕色地毯"
+    },
+    {
+      "id": 341,
+      "name": "green_concrete",
+      "zh": "绿色混凝土"
+    },
+    {
+      "id": 342,
+      "name": "green_concrete_powder",
+      "zh": "绿色混凝土粉末"
+    },
+    {
+      "id": 343,
+      "name": "green_terracotta",
+      "zh": "绿色陶瓦"
+    },
+    {
+      "id": 344,
+      "name": "green_carpet",
+      "zh": "绿色地毯"
+    },
+    {
+      "id": 345,
+      "name": "red_concrete",
+      "zh": "红色混凝土"
+    },
+    {
+      "id": 346,
+      "name": "red_concrete_powder",
+      "zh": "红色混凝土粉末"
+    },
+    {
+      "id": 347,
+      "name": "red_terracotta",
+      "zh": "红色陶瓦"
+    },
+    {
+      "id": 348,
+      "name": "red_carpet",
+      "zh": "红色地毯"
+    },
+    {
+      "id": 349,
+      "name": "black_concrete",
+      "zh": "黑色混凝土"
+    },
+    {
+      "id": 350,
+      "name": "black_concrete_powder",
+      "zh": "黑色混凝土粉末"
+    },
+    {
+      "id": 351,
+      "name": "black_terracotta",
+      "zh": "黑色陶瓦"
+    },
+    {
+      "id": 352,
+      "name": "black_carpet",
+      "zh": "黑色地毯"
+    },
+    {
+      "id": 353,
+      "name": "ladder",
+      "zh": "梯子"
+    },
+    {
+      "id": 354,
+      "name": "vine",
+      "zh": "藤蔓"
+    },
+    {
+      "id": 355,
+      "name": "snow",
+      "zh": "雪"
+    },
+    {
+      "id": 356,
+      "name": "lantern",
+      "zh": "灯笼"
+    },
+    {
+      "id": 357,
+      "name": "chain",
+      "zh": "锁链"
+    },
+    {
+      "id": 358,
+      "name": "sponge",
+      "zh": "海绵"
+    },
+    {
+      "id": 359,
+      "name": "wet_sponge",
+      "zh": "湿海绵"
+    },
+    {
+      "id": 360,
+      "name": "prismarine",
+      "zh": "海晶石"
+    },
+    {
+      "id": 361,
+      "name": "prismarine_bricks",
+      "zh": "海晶石砖"
+    },
+    {
+      "id": 362,
+      "name": "dark_prismarine",
+      "zh": "暗海晶石"
+    },
+    {
+      "id": 363,
+      "name": "sea_lantern",
+      "zh": "海晶灯"
+    },
+    {
+      "id": 364,
+      "name": "andesite",
+      "zh": "安山岩"
+    },
+    {
+      "id": 365,
+      "name": "polished_andesite",
+      "zh": "磨制安山岩"
+    },
+    {
+      "id": 366,
+      "name": "diorite",
+      "zh": "闪长岩"
+    },
+    {
+      "id": 367,
+      "name": "polished_diorite",
+      "zh": "磨制闪长岩"
+    },
+    {
+      "id": 368,
+      "name": "granite",
+      "zh": "花岗岩"
+    },
+    {
+      "id": 369,
+      "name": "polished_granite",
+      "zh": "磨制花岗岩"
+    },
+    {
+      "id": 370,
+      "name": "tuff",
+      "zh": "凝灰岩"
+    },
+    {
+      "id": 371,
+      "name": "calcite",
+      "zh": "方解石"
+    },
+    {
+      "id": 372,
+      "name": "andesite_slab",
+      "zh": "安山岩台阶"
+    },
+    {
+      "id": 373,
+      "name": "andesite_stairs",
+      "zh": "安山岩楼梯"
+    },
+    {
+      "id": 374,
+      "name": "polished_andesite_slab",
+      "zh": "磨制安山岩台阶"
+    },
+    {
+      "id": 375,
+      "name": "polished_andesite_stairs",
+      "zh": "磨制安山岩楼梯"
+    },
+    {
+      "id": 376,
+      "name": "diorite_slab",
+      "zh": "闪长岩台阶"
+    },
+    {
+      "id": 377,
+      "name": "diorite_stairs",
+      "zh": "闪长岩楼梯"
+    },
+    {
+      "id": 378,
+      "name": "polished_diorite_slab",
+      "zh": "磨制闪长岩台阶"
+    },
+    {
+      "id": 379,
+      "name": "polished_diorite_stairs",
+      "zh": "磨制闪长岩楼梯"
+    },
+    {
+      "id": 380,
+      "name": "granite_slab",
+      "zh": "花岗岩台阶"
+    },
+    {
+      "id": 381,
+      "name": "granite_stairs",
+      "zh": "花岗岩楼梯"
+    },
+    {
+      "id": 382,
+      "name": "polished_granite_slab",
+      "zh": "磨制花岗岩台阶"
+    },
+    {
+      "id": 383,
+      "name": "polished_granite_stairs",
+      "zh": "磨制花岗岩楼梯"
+    },
+    {
+      "id": 384,
+      "name": "amethyst_block",
+      "zh": "紫水晶块"
+    },
+    {
+      "id": 385,
+      "name": "budding_amethyst",
+      "zh": "紫水晶母岩"
+    },
+    {
+      "id": 386,
+      "name": "small_amethyst_bud",
+      "zh": "小型紫水晶芽"
+    },
+    {
+      "id": 387,
+      "name": "medium_amethyst_bud",
+      "zh": "中型紫水晶芽"
+    },
+    {
+      "id": 388,
+      "name": "large_amethyst_bud",
+      "zh": "大型紫水晶芽"
+    },
+    {
+      "id": 389,
+      "name": "amethyst_cluster",
+      "zh": "紫水晶簇"
+    },
+    {
+      "id": 390,
+      "name": "tinted_glass",
+      "zh": "遮光玻璃"
+    },
+    {
+      "id": 391,
+      "name": "exposed_copper",
+      "zh": "斑驳的铜块"
+    },
+    {
+      "id": 392,
+      "name": "weathered_copper",
+      "zh": "锈蚀的铜块"
+    },
+    {
+      "id": 393,
+      "name": "oxidized_copper",
+      "zh": "氧化的铜块"
+    },
+    {
+      "id": 394,
+      "name": "cut_copper",
+      "zh": "切制铜块"
+    },
+    {
+      "id": 395,
+      "name": "exposed_cut_copper",
+      "zh": "斑驳的切制铜块"
+    },
+    {
+      "id": 396,
+      "name": "weathered_cut_copper",
+      "zh": "锈蚀的切制铜块"
+    },
+    {
+      "id": 397,
+      "name": "oxidized_cut_copper",
+      "zh": "氧化的切制铜块"
+    },
+    {
+      "id": 398,
+      "name": "carrots",
+      "zh": "胡萝卜"
+    },
+    {
+      "id": 399,
+      "name": "potatoes",
+      "zh": "马铃薯"
+    },
+    {
+      "id": 400,
+      "name": "beetroots",
+      "zh": "甜菜根"
+    },
+    {
+      "id": 401,
+      "name": "pumpkin_stem",
+      "zh": "南瓜茎"
+    },
+    {
+      "id": 402,
+      "name": "melon_stem",
+      "zh": "西瓜茎"
+    },
+    {
+      "id": 403,
+      "name": "sweet_berry_bush",
+      "zh": "甜浆果丛"
+    },
+    {
+      "id": 404,
+      "name": "cake",
+      "zh": "蛋糕"
+    },
+    {
+      "id": 405,
+      "name": "rail",
+      "zh": "铁轨"
+    },
+    {
+      "id": 406,
+      "name": "powered_rail",
+      "zh": "动力铁轨"
+    },
+    {
+      "id": 407,
+      "name": "redstone_wire",
+      "zh": "红石线"
+    },
+    {
+      "id": 408,
+      "name": "redstone_torch",
+      "zh": "红石火把"
+    },
+    {
+      "id": 409,
+      "name": "unlit_redstone_torch",
+      "zh": "红石火把（熄灭）"
+    },
+    {
+      "id": 410,
+      "name": "lever",
+      "zh": "拉杆"
+    },
+    {
+      "id": 411,
+      "name": "redstone_lamp",
+      "zh": "红石灯"
+    },
+    {
+      "id": 412,
+      "name": "lit_redstone_lamp",
+      "zh": "红石灯（点亮）"
+    },
+    {
+      "id": 413,
+      "name": "repeater",
+      "zh": "红石中继器"
+    },
+    {
+      "id": 414,
+      "name": "comparator",
+      "zh": "红石比较器"
+    },
+    {
+      "id": 415,
+      "name": "observer",
+      "zh": "侦测器"
+    },
+    {
+      "id": 416,
+      "name": "note_block",
+      "zh": "音符盒"
+    },
+    {
+      "id": 417,
+      "name": "daylight_detector",
+      "zh": "阳光探测器"
+    },
+    {
+      "id": 418,
+      "name": "stone_button",
+      "zh": "石质按钮"
+    },
+    {
+      "id": 419,
+      "name": "oak_button",
+      "zh": "橡木按钮"
+    },
+    {
+      "id": 420,
+      "name": "birch_button",
+      "zh": "白桦木按钮"
+    },
+    {
+      "id": 421,
+      "name": "spruce_button",
+      "zh": "云杉木按钮"
+    },
+    {
+      "id": 422,
+      "name": "cherry_button",
+      "zh": "樱花木按钮"
+    },
+    {
+      "id": 423,
+      "name": "pale_oak_button",
+      "zh": "苍白橡木按钮"
+    },
+    {
+      "id": 424,
+      "name": "poplar_button",
+      "zh": "杨木按钮"
+    },
+    {
+      "id": 425,
+      "name": "stone_pressure_plate",
+      "zh": "石质压力板"
+    },
+    {
+      "id": 426,
+      "name": "oak_pressure_plate",
+      "zh": "橡木压力板"
+    },
+    {
+      "id": 427,
+      "name": "birch_pressure_plate",
+      "zh": "白桦木压力板"
+    },
+    {
+      "id": 428,
+      "name": "spruce_pressure_plate",
+      "zh": "云杉木压力板"
+    },
+    {
+      "id": 429,
+      "name": "cherry_pressure_plate",
+      "zh": "樱花木压力板"
+    },
+    {
+      "id": 430,
+      "name": "pale_oak_pressure_plate",
+      "zh": "苍白橡木压力板"
+    },
+    {
+      "id": 431,
+      "name": "poplar_pressure_plate",
+      "zh": "杨木压力板"
+    },
+    {
+      "id": 432,
+      "name": "light_weighted_pressure_plate",
+      "zh": "轻质测重压力板"
+    },
+    {
+      "id": 433,
+      "name": "heavy_weighted_pressure_plate",
+      "zh": "重质测重压力板"
+    },
+    {
+      "id": 434,
+      "name": "piston",
+      "zh": "活塞"
+    },
+    {
+      "id": 435,
+      "name": "sticky_piston",
+      "zh": "黏性活塞"
+    },
+    {
+      "id": 436,
+      "name": "piston_head",
+      "zh": "活塞头"
+    },
+    {
+      "id": 437,
+      "name": "dispenser",
+      "zh": "发射器"
+    },
+    {
+      "id": 438,
+      "name": "dropper",
+      "zh": "投掷器"
+    },
+    {
+      "id": 439,
+      "name": "hopper",
+      "zh": "漏斗"
+    },
+    {
+      "id": 440,
+      "name": "oak_door",
+      "zh": "橡木门"
+    },
+    {
+      "id": 441,
+      "name": "oak_trapdoor",
+      "zh": "橡木活板门"
+    },
+    {
+      "id": 442,
+      "name": "oak_fence_gate",
+      "zh": "橡木栅栏门"
+    },
+    {
+      "id": 443,
+      "name": "birch_door",
+      "zh": "白桦木门"
+    },
+    {
+      "id": 444,
+      "name": "birch_trapdoor",
+      "zh": "白桦木活板门"
+    },
+    {
+      "id": 445,
+      "name": "birch_fence_gate",
+      "zh": "白桦木栅栏门"
+    },
+    {
+      "id": 446,
+      "name": "spruce_door",
+      "zh": "云杉木门"
+    },
+    {
+      "id": 447,
+      "name": "spruce_trapdoor",
+      "zh": "云杉木活板门"
+    },
+    {
+      "id": 448,
+      "name": "spruce_fence_gate",
+      "zh": "云杉木栅栏门"
+    },
+    {
+      "id": 449,
+      "name": "cherry_door",
+      "zh": "樱花木门"
+    },
+    {
+      "id": 450,
+      "name": "cherry_trapdoor",
+      "zh": "樱花木活板门"
+    },
+    {
+      "id": 451,
+      "name": "cherry_fence_gate",
+      "zh": "樱花木栅栏门"
+    },
+    {
+      "id": 452,
+      "name": "pale_oak_door",
+      "zh": "苍白橡木门"
+    },
+    {
+      "id": 453,
+      "name": "pale_oak_trapdoor",
+      "zh": "苍白橡木活板门"
+    },
+    {
+      "id": 454,
+      "name": "pale_oak_fence_gate",
+      "zh": "苍白橡木栅栏门"
+    },
+    {
+      "id": 455,
+      "name": "poplar_door",
+      "zh": "杨木门"
+    },
+    {
+      "id": 456,
+      "name": "poplar_trapdoor",
+      "zh": "杨木活板门"
+    },
+    {
+      "id": 457,
+      "name": "poplar_fence_gate",
+      "zh": "杨木栅栏门"
+    },
+    {
+      "id": 458,
+      "name": "iron_door",
+      "zh": "铁门"
+    },
+    {
+      "id": 459,
+      "name": "iron_trapdoor",
+      "zh": "铁活板门"
+    }
+  ],
+  "items": {
+    "stone": "石头",
+    "grass_block": "草方块",
+    "dirt": "泥土",
+    "snowy_grass": "雪地草方块",
+    "cobblestone": "圆石",
+    "mossy_cobblestone": "苔石",
+    "bedrock": "基岩",
+    "sand": "沙子",
+    "red_sand": "红沙",
+    "gravel": "沙砾",
+    "clay": "黏土块",
+    "sandstone": "砂岩",
+    "ice": "冰",
+    "packed_ice": "浮冰",
+    "snow_block": "雪块",
+    "obsidian": "黑曜石",
+    "deepslate": "深板岩",
+    "cobbled_deepslate": "深板岩圆石",
+    "magma_block": "岩浆块",
+    "glass": "玻璃",
+    "oak_log": "橡木原木",
+    "oak_planks": "橡木木板",
+    "birch_log": "白桦原木",
+    "birch_planks": "白桦木板",
+    "spruce_log": "云杉原木",
+    "spruce_planks": "云杉木板",
+    "cherry_log": "樱花原木",
+    "cherry_planks": "樱花木板",
+    "pale_oak_log": "苍白橡木原木",
+    "pale_oak_planks": "苍白橡木木板",
+    "poplar_log": "杨木原木",
+    "poplar_planks": "杨木木板",
+    "oak_leaves": "橡树树叶",
+    "birch_leaves": "白桦树叶",
+    "spruce_leaves": "云杉树叶",
+    "cherry_leaves": "樱花树叶",
+    "pale_oak_leaves": "苍白橡树树叶",
+    "poplar_leaves_red": "杨树树叶（红）",
+    "poplar_leaves_yellow": "杨树树叶（黄）",
+    "poplar_leaves_orange": "杨树树叶（橙）",
+    "coal_ore": "煤矿石",
+    "deepslate_coal_ore": "深层煤矿石",
+    "iron_ore": "铁矿石",
+    "deepslate_iron_ore": "深层铁矿石",
+    "copper_ore": "铜矿石",
+    "deepslate_copper_ore": "深层铜矿石",
+    "gold_ore": "金矿石",
+    "deepslate_gold_ore": "深层金矿石",
+    "redstone_ore": "红石矿石",
+    "deepslate_redstone_ore": "深层红石矿石",
+    "lapis_ore": "青金石矿石",
+    "deepslate_lapis_ore": "深层青金石矿石",
+    "diamond_ore": "钻石矿石",
+    "deepslate_diamond_ore": "深层钻石矿石",
+    "emerald_ore": "绿宝石矿石",
+    "deepslate_emerald_ore": "深层绿宝石矿石",
+    "iron_block": "铁块",
+    "gold_block": "金块",
+    "diamond_block": "钻石块",
+    "copper_block": "铜块",
+    "emerald_block": "绿宝石块",
+    "coal_block": "煤炭块",
+    "redstone_block": "红石块",
+    "lapis_block": "青金石块",
+    "crafting_table": "工作台",
+    "furnace": "熔炉",
+    "chest": "箱子",
+    "tnt": "TNT",
+    "bookshelf": "书架",
+    "bricks": "红砖块",
+    "stone_bricks": "石砖",
+    "mossy_stone_bricks": "苔石砖",
+    "glowstone": "荧石",
+    "moss_block": "苔藓块",
+    "pumpkin": "南瓜",
+    "melon": "西瓜",
+    "hay_block": "干草块",
+    "farmland": "耕地",
+    "terracotta": "陶瓦",
+    "white_wool": "白色羊毛",
+    "orange_wool": "橙色羊毛",
+    "magenta_wool": "品红色羊毛",
+    "light_blue_wool": "淡蓝色羊毛",
+    "yellow_wool": "黄色羊毛",
+    "lime_wool": "黄绿色羊毛",
+    "pink_wool": "粉红色羊毛",
+    "gray_wool": "灰色羊毛",
+    "light_gray_wool": "淡灰色羊毛",
+    "cyan_wool": "青色羊毛",
+    "purple_wool": "紫色羊毛",
+    "blue_wool": "蓝色羊毛",
+    "brown_wool": "棕色羊毛",
+    "green_wool": "绿色羊毛",
+    "red_wool": "红色羊毛",
+    "black_wool": "黑色羊毛",
+    "oak_slab": "橡木台阶",
+    "oak_stairs": "橡木楼梯",
+    "stone_slab": "石头台阶",
+    "stone_stairs": "石头楼梯",
+    "cobblestone_slab": "圆石台阶",
+    "cobblestone_stairs": "圆石楼梯",
+    "stone_brick_slab": "石砖台阶",
+    "stone_brick_stairs": "石砖楼梯",
+    "sulfur_slab": "硫磺台阶",
+    "sulfur_stairs": "硫磺楼梯",
+    "cinnabar_slab": "朱砂台阶",
+    "cinnabar_stairs": "朱砂楼梯",
+    "white_wool_slab": "白色羊毛台阶",
+    "white_wool_stairs": "白色羊毛楼梯",
+    "sandstone_slab": "砂岩台阶",
+    "sandstone_stairs": "砂岩楼梯",
+    "short_grass": "矮草丛",
+    "fern": "蕨",
+    "dandelion": "蒲公英",
+    "poppy": "虞美人",
+    "cornflower": "矢车菊",
+    "allium": "绒球葱",
+    "orange_tulip": "橙色郁金香",
+    "oxeye_daisy": "滨菊",
+    "dead_bush": "枯萎的灌木",
+    "oak_sapling": "橡树树苗",
+    "birch_sapling": "白桦树苗",
+    "spruce_sapling": "云杉树苗",
+    "cherry_sapling": "樱花树苗",
+    "poplar_sapling": "杨树树苗",
+    "red_mushroom": "红色蘑菇",
+    "brown_mushroom": "棕色蘑菇",
+    "sugar_cane": "甘蔗",
+    "cactus": "仙人掌",
+    "torch": "火把",
+    "campfire": "营火",
+    "red_bed": "红色的床",
+    "straw_bed": "稻草床",
+    "cushion": "靠垫",
+    "sulfur": "硫磺",
+    "cinnabar": "朱砂",
+    "potent_sulfur": "强效硫磺",
+    "polished_sulfur": "磨制硫磺",
+    "sulfur_bricks": "硫磺砖",
+    "polished_cinnabar": "磨制朱砂",
+    "cinnabar_bricks": "朱砂砖",
+    "sulfur_spike": "硫磺尖刺",
+    "red_shrub": "红灌木",
+    "shelf_mushroom": "层架菌",
+    "creaking_heart": "嘎枝之心",
+    "stick": "木棍",
+    "coal": "煤炭",
+    "charcoal": "木炭",
+    "raw_iron": "粗铁",
+    "raw_gold": "粗金",
+    "raw_copper": "粗铜",
+    "iron_ingot": "铁锭",
+    "gold_ingot": "金锭",
+    "copper_ingot": "铜锭",
+    "diamond": "钻石",
+    "emerald": "绿宝石",
+    "redstone": "红石粉",
+    "lapis_lazuli": "青金石",
+    "flint": "燧石",
+    "clay_ball": "黏土球",
+    "brick": "红砖",
+    "glowstone_dust": "荧石粉",
+    "book": "书",
+    "paper": "纸",
+    "string": "线",
+    "feather": "羽毛",
+    "leather": "皮革",
+    "gunpowder": "火药",
+    "bone": "骨头",
+    "bone_meal": "骨粉",
+    "slime_ball": "黏液球",
+    "wheat": "小麦",
+    "wheat_seeds": "小麦种子",
+    "arrow": "箭",
+    "apple": "苹果",
+    "bread": "面包",
+    "melon_slice": "西瓜片",
+    "porkchop": "生猪排",
+    "cooked_porkchop": "熟猪排",
+    "beef": "生牛肉",
+    "cooked_beef": "牛排",
+    "chicken": "生鸡肉",
+    "cooked_chicken": "熟鸡肉",
+    "mutton": "生羊肉",
+    "cooked_mutton": "熟羊肉",
+    "rotten_flesh": "腐肉",
+    "mushroom_stew": "蘑菇煲",
+    "shelf_mushroom_stew": "层架菌炖菜",
+    "bucket": "铁桶",
+    "water_bucket": "水桶",
+    "lava_bucket": "熔岩桶",
+    "flint_and_steel": "打火石",
+    "shears": "剪刀",
+    "bow": "弓",
+    "wooden_pickaxe": "木镐",
+    "wooden_axe": "木斧",
+    "wooden_shovel": "木锹",
+    "wooden_hoe": "木锄",
+    "wooden_sword": "木剑",
+    "stone_pickaxe": "石镐",
+    "stone_axe": "石斧",
+    "stone_shovel": "石锹",
+    "stone_hoe": "石锄",
+    "stone_sword": "石剑",
+    "iron_pickaxe": "铁镐",
+    "iron_axe": "铁斧",
+    "iron_shovel": "铁锹",
+    "iron_hoe": "铁锄",
+    "iron_sword": "铁剑",
+    "golden_pickaxe": "金镐",
+    "golden_axe": "金斧",
+    "golden_shovel": "金锹",
+    "golden_hoe": "金锄",
+    "golden_sword": "金剑",
+    "diamond_pickaxe": "钻石镐",
+    "diamond_axe": "钻石斧",
+    "diamond_shovel": "钻石锹",
+    "diamond_hoe": "钻石锄",
+    "diamond_sword": "钻石剑",
+    "pig_spawn_egg": "猪刷怪蛋",
+    "cow_spawn_egg": "牛刷怪蛋",
+    "sheep_spawn_egg": "绵羊刷怪蛋",
+    "chicken_spawn_egg": "鸡刷怪蛋",
+    "fox_spawn_egg": "狐狸刷怪蛋",
+    "zombie_spawn_egg": "僵尸刷怪蛋",
+    "skeleton_spawn_egg": "骷髅刷怪蛋",
+    "creeper_spawn_egg": "苦力怕刷怪蛋",
+    "spider_spawn_egg": "蜘蛛刷怪蛋",
+    "sulfur_cube_spawn_egg": "硫磺立方刷怪蛋",
+    "creaking_spawn_egg": "嘎枝刷怪蛋",
+    "leather_helmet": "皮革头盔",
+    "chainmail_helmet": "锁链头盔",
+    "iron_helmet": "铁头盔",
+    "golden_helmet": "金头盔",
+    "diamond_helmet": "钻石头盔",
+    "netherite_helmet": "下界合金头盔",
+    "leather_chestplate": "皮革胸甲",
+    "chainmail_chestplate": "锁链胸甲",
+    "iron_chestplate": "铁胸甲",
+    "golden_chestplate": "金胸甲",
+    "diamond_chestplate": "钻石胸甲",
+    "netherite_chestplate": "下界合金胸甲",
+    "leather_leggings": "皮革护腿",
+    "chainmail_leggings": "锁链护腿",
+    "iron_leggings": "铁护腿",
+    "golden_leggings": "金护腿",
+    "diamond_leggings": "钻石护腿",
+    "netherite_leggings": "下界合金护腿",
+    "leather_boots": "皮革靴子",
+    "chainmail_boots": "锁链靴子",
+    "iron_boots": "铁靴子",
+    "golden_boots": "金靴子",
+    "diamond_boots": "钻石靴子",
+    "netherite_boots": "下界合金靴子",
+    "coarse_dirt": "砂土",
+    "podzol": "灰化土",
+    "mycelium": "菌丝",
+    "mud": "泥巴",
+    "powder_snow": "细雪",
+    "red_sandstone": "红砂岩",
+    "raw_copper_block": "粗铜块",
+    "raw_iron_block": "粗铁块",
+    "blue_ice": "蓝冰",
+    "dripstone_block": "滴水石块",
+    "sculk": "幽匿块",
+    "smooth_basalt": "平滑玄武岩",
+    "brewing_stand": "酿造台",
+    "cauldron": "炼药锅",
+    "enchanting_table": "附魔台",
+    "anvil": "铁砧",
+    "chipped_anvil": "开裂的铁砧",
+    "damaged_anvil": "损坏的铁砧",
+    "grindstone": "砂轮",
+    "end_stone": "末地石",
+    "end_stone_bricks": "末地石砖",
+    "purpur_block": "紫珀块",
+    "purpur_pillar": "紫珀柱",
+    "cracked_stone_bricks": "裂纹石砖",
+    "end_rod": "末地烛",
+    "dragon_egg": "龙蛋",
+    "end_portal_frame": "末地传送门框架",
+    "chorus_plant": "紫颂植物",
+    "chorus_flower": "紫颂花",
+    "grass_path": "土径",
+    "composter": "堆肥桶",
+    "lectern": "讲台",
+    "smithing_table": "锻造台",
+    "barrel": "木桶",
+    "stonecutter": "切石机",
+    "cartography_table": "制图台",
+    "fletching_table": "制箭台",
+    "loom": "织布机",
+    "smoker": "烟熏炉",
+    "blast_furnace": "高炉",
+    "bell": "钟",
+    "monster_spawner": "刷怪笼",
+    "netherrack": "下界岩",
+    "soul_sand": "灵魂沙",
+    "soul_soil": "灵魂土",
+    "basalt": "玄武岩",
+    "polished_basalt": "磨制玄武岩",
+    "blackstone": "黑石",
+    "polished_blackstone": "磨制黑石",
+    "polished_blackstone_bricks": "磨制黑石砖",
+    "gilded_blackstone": "镶金黑石",
+    "nether_bricks": "下界砖块",
+    "red_nether_bricks": "红色下界砖块",
+    "nether_brick_slab": "下界砖台阶",
+    "nether_brick_stairs": "下界砖楼梯",
+    "nether_brick_fence": "下界砖栅栏",
+    "nether_quartz_ore": "下界石英矿石",
+    "nether_gold_ore": "下界金矿石",
+    "ancient_debris": "远古残骸",
+    "crying_obsidian": "哭泣的黑曜石",
+    "netherite_block": "下界合金块",
+    "crimson_stem": "绯红菌柄",
+    "warped_stem": "诡异菌柄",
+    "stripped_crimson_stem": "去皮绯红菌柄",
+    "stripped_warped_stem": "去皮诡异菌柄",
+    "crimson_planks": "绯红木板",
+    "warped_planks": "诡异木板",
+    "crimson_nylium": "绯红菌岩",
+    "warped_nylium": "诡异菌岩",
+    "nether_wart_block": "下界疣块",
+    "warped_wart_block": "诡异疣块",
+    "shroomlight": "菌光体",
+    "quartz_block": "石英块",
+    "chiseled_quartz_block": "錾制石英块",
+    "quartz_pillar": "石英柱",
+    "quartz_bricks": "石英砖",
+    "quartz_slab": "石英台阶",
+    "quartz_stairs": "石英楼梯",
+    "bone_block": "骨块",
+    "crimson_fungus": "绯红菌",
+    "warped_fungus": "诡异菌",
+    "crimson_roots": "绯红菌索",
+    "warped_roots": "诡异菌索",
+    "nether_sprouts": "下界苗",
+    "weeping_vines": "垂泪藤",
+    "twisting_vines": "缠怨藤",
+    "nether_wart": "下界疣",
+    "oak_fence": "橡木栅栏",
+    "birch_fence": "白桦木栅栏",
+    "spruce_fence": "云杉木栅栏",
+    "cherry_fence": "樱花木栅栏",
+    "pale_oak_fence": "苍白橡木栅栏",
+    "poplar_fence": "杨木栅栏",
+    "cobblestone_wall": "圆石墙",
+    "mossy_cobblestone_wall": "苔石墙",
+    "cobbled_deepslate_wall": "深板岩圆石墙",
+    "andesite_wall": "安山岩墙",
+    "diorite_wall": "闪长岩墙",
+    "granite_wall": "花岗岩墙",
+    "glass_pane": "玻璃板",
+    "iron_bars": "铁栏杆",
+    "white_stained_glass": "白色染色玻璃",
+    "white_stained_glass_pane": "白色染色玻璃板",
+    "orange_stained_glass": "橙色染色玻璃",
+    "orange_stained_glass_pane": "橙色染色玻璃板",
+    "magenta_stained_glass": "品红色染色玻璃",
+    "magenta_stained_glass_pane": "品红色染色玻璃板",
+    "light_blue_stained_glass": "淡蓝色染色玻璃",
+    "light_blue_stained_glass_pane": "淡蓝色染色玻璃板",
+    "yellow_stained_glass": "黄色染色玻璃",
+    "yellow_stained_glass_pane": "黄色染色玻璃板",
+    "lime_stained_glass": "黄绿色染色玻璃",
+    "lime_stained_glass_pane": "黄绿色染色玻璃板",
+    "pink_stained_glass": "粉红色染色玻璃",
+    "pink_stained_glass_pane": "粉红色染色玻璃板",
+    "gray_stained_glass": "灰色染色玻璃",
+    "gray_stained_glass_pane": "灰色染色玻璃板",
+    "light_gray_stained_glass": "淡灰色染色玻璃",
+    "light_gray_stained_glass_pane": "淡灰色染色玻璃板",
+    "cyan_stained_glass": "青色染色玻璃",
+    "cyan_stained_glass_pane": "青色染色玻璃板",
+    "purple_stained_glass": "紫色染色玻璃",
+    "purple_stained_glass_pane": "紫色染色玻璃板",
+    "blue_stained_glass": "蓝色染色玻璃",
+    "blue_stained_glass_pane": "蓝色染色玻璃板",
+    "brown_stained_glass": "棕色染色玻璃",
+    "brown_stained_glass_pane": "棕色染色玻璃板",
+    "green_stained_glass": "绿色染色玻璃",
+    "green_stained_glass_pane": "绿色染色玻璃板",
+    "red_stained_glass": "红色染色玻璃",
+    "red_stained_glass_pane": "红色染色玻璃板",
+    "black_stained_glass": "黑色染色玻璃",
+    "black_stained_glass_pane": "黑色染色玻璃板",
+    "white_concrete": "白色混凝土",
+    "white_concrete_powder": "白色混凝土粉末",
+    "white_terracotta": "白色陶瓦",
+    "white_carpet": "白色地毯",
+    "orange_concrete": "橙色混凝土",
+    "orange_concrete_powder": "橙色混凝土粉末",
+    "orange_terracotta": "橙色陶瓦",
+    "orange_carpet": "橙色地毯",
+    "magenta_concrete": "品红色混凝土",
+    "magenta_concrete_powder": "品红色混凝土粉末",
+    "magenta_terracotta": "品红色陶瓦",
+    "magenta_carpet": "品红色地毯",
+    "light_blue_concrete": "淡蓝色混凝土",
+    "light_blue_concrete_powder": "淡蓝色混凝土粉末",
+    "light_blue_terracotta": "淡蓝色陶瓦",
+    "light_blue_carpet": "淡蓝色地毯",
+    "yellow_concrete": "黄色混凝土",
+    "yellow_concrete_powder": "黄色混凝土粉末",
+    "yellow_terracotta": "黄色陶瓦",
+    "yellow_carpet": "黄色地毯",
+    "lime_concrete": "黄绿色混凝土",
+    "lime_concrete_powder": "黄绿色混凝土粉末",
+    "lime_terracotta": "黄绿色陶瓦",
+    "lime_carpet": "黄绿色地毯",
+    "pink_concrete": "粉红色混凝土",
+    "pink_concrete_powder": "粉红色混凝土粉末",
+    "pink_terracotta": "粉红色陶瓦",
+    "pink_carpet": "粉红色地毯",
+    "gray_concrete": "灰色混凝土",
+    "gray_concrete_powder": "灰色混凝土粉末",
+    "gray_terracotta": "灰色陶瓦",
+    "gray_carpet": "灰色地毯",
+    "light_gray_concrete": "淡灰色混凝土",
+    "light_gray_concrete_powder": "淡灰色混凝土粉末",
+    "light_gray_terracotta": "淡灰色陶瓦",
+    "light_gray_carpet": "淡灰色地毯",
+    "cyan_concrete": "青色混凝土",
+    "cyan_concrete_powder": "青色混凝土粉末",
+    "cyan_terracotta": "青色陶瓦",
+    "cyan_carpet": "青色地毯",
+    "purple_concrete": "紫色混凝土",
+    "purple_concrete_powder": "紫色混凝土粉末",
+    "purple_terracotta": "紫色陶瓦",
+    "purple_carpet": "紫色地毯",
+    "blue_concrete": "蓝色混凝土",
+    "blue_concrete_powder": "蓝色混凝土粉末",
+    "blue_terracotta": "蓝色陶瓦",
+    "blue_carpet": "蓝色地毯",
+    "brown_concrete": "棕色混凝土",
+    "brown_concrete_powder": "棕色混凝土粉末",
+    "brown_terracotta": "棕色陶瓦",
+    "brown_carpet": "棕色地毯",
+    "green_concrete": "绿色混凝土",
+    "green_concrete_powder": "绿色混凝土粉末",
+    "green_terracotta": "绿色陶瓦",
+    "green_carpet": "绿色地毯",
+    "red_concrete": "红色混凝土",
+    "red_concrete_powder": "红色混凝土粉末",
+    "red_terracotta": "红色陶瓦",
+    "red_carpet": "红色地毯",
+    "black_concrete": "黑色混凝土",
+    "black_concrete_powder": "黑色混凝土粉末",
+    "black_terracotta": "黑色陶瓦",
+    "black_carpet": "黑色地毯",
+    "ladder": "梯子",
+    "vine": "藤蔓",
+    "snow": "雪",
+    "lantern": "灯笼",
+    "chain": "锁链",
+    "sponge": "海绵",
+    "wet_sponge": "湿海绵",
+    "prismarine": "海晶石",
+    "prismarine_bricks": "海晶石砖",
+    "dark_prismarine": "暗海晶石",
+    "sea_lantern": "海晶灯",
+    "andesite": "安山岩",
+    "polished_andesite": "磨制安山岩",
+    "diorite": "闪长岩",
+    "polished_diorite": "磨制闪长岩",
+    "granite": "花岗岩",
+    "polished_granite": "磨制花岗岩",
+    "tuff": "凝灰岩",
+    "calcite": "方解石",
+    "andesite_slab": "安山岩台阶",
+    "andesite_stairs": "安山岩楼梯",
+    "polished_andesite_slab": "磨制安山岩台阶",
+    "polished_andesite_stairs": "磨制安山岩楼梯",
+    "diorite_slab": "闪长岩台阶",
+    "diorite_stairs": "闪长岩楼梯",
+    "polished_diorite_slab": "磨制闪长岩台阶",
+    "polished_diorite_stairs": "磨制闪长岩楼梯",
+    "granite_slab": "花岗岩台阶",
+    "granite_stairs": "花岗岩楼梯",
+    "polished_granite_slab": "磨制花岗岩台阶",
+    "polished_granite_stairs": "磨制花岗岩楼梯",
+    "amethyst_block": "紫水晶块",
+    "budding_amethyst": "紫水晶母岩",
+    "small_amethyst_bud": "小型紫水晶芽",
+    "medium_amethyst_bud": "中型紫水晶芽",
+    "large_amethyst_bud": "大型紫水晶芽",
+    "amethyst_cluster": "紫水晶簇",
+    "tinted_glass": "遮光玻璃",
+    "exposed_copper": "斑驳的铜块",
+    "weathered_copper": "锈蚀的铜块",
+    "oxidized_copper": "氧化的铜块",
+    "cut_copper": "切制铜块",
+    "exposed_cut_copper": "斑驳的切制铜块",
+    "weathered_cut_copper": "锈蚀的切制铜块",
+    "oxidized_cut_copper": "氧化的切制铜块",
+    "cake": "蛋糕",
+    "rail": "铁轨",
+    "powered_rail": "动力铁轨",
+    "redstone_torch": "红石火把",
+    "lever": "拉杆",
+    "redstone_lamp": "红石灯",
+    "repeater": "红石中继器",
+    "comparator": "红石比较器",
+    "observer": "侦测器",
+    "note_block": "音符盒",
+    "daylight_detector": "阳光探测器",
+    "stone_button": "石质按钮",
+    "oak_button": "橡木按钮",
+    "birch_button": "白桦木按钮",
+    "spruce_button": "云杉木按钮",
+    "cherry_button": "樱花木按钮",
+    "pale_oak_button": "苍白橡木按钮",
+    "poplar_button": "杨木按钮",
+    "stone_pressure_plate": "石质压力板",
+    "oak_pressure_plate": "橡木压力板",
+    "birch_pressure_plate": "白桦木压力板",
+    "spruce_pressure_plate": "云杉木压力板",
+    "cherry_pressure_plate": "樱花木压力板",
+    "pale_oak_pressure_plate": "苍白橡木压力板",
+    "poplar_pressure_plate": "杨木压力板",
+    "light_weighted_pressure_plate": "轻质测重压力板",
+    "heavy_weighted_pressure_plate": "重质测重压力板",
+    "piston": "活塞",
+    "sticky_piston": "黏性活塞",
+    "dispenser": "发射器",
+    "dropper": "投掷器",
+    "hopper": "漏斗",
+    "oak_trapdoor": "橡木活板门",
+    "oak_fence_gate": "橡木栅栏门",
+    "birch_trapdoor": "白桦木活板门",
+    "birch_fence_gate": "白桦木栅栏门",
+    "spruce_trapdoor": "云杉木活板门",
+    "spruce_fence_gate": "云杉木栅栏门",
+    "cherry_trapdoor": "樱花木活板门",
+    "cherry_fence_gate": "樱花木栅栏门",
+    "pale_oak_trapdoor": "苍白橡木活板门",
+    "pale_oak_fence_gate": "苍白橡木栅栏门",
+    "poplar_trapdoor": "杨木活板门",
+    "poplar_fence_gate": "杨木栅栏门",
+    "iron_trapdoor": "铁活板门",
+    "glass_bottle": "玻璃瓶",
+    "water_bottle": "水瓶",
+    "splash_water_bottle": "喷溅型水瓶",
+    "lingering_water_bottle": "滞留型水瓶",
+    "potion_awkward": "粗制的药水",
+    "splash_potion_awkward": "喷溅型粗制的药水",
+    "lingering_potion_awkward": "滞留型粗制的药水",
+    "potion_mundane": "平凡的药水",
+    "splash_potion_mundane": "喷溅型平凡的药水",
+    "lingering_potion_mundane": "滞留型平凡的药水",
+    "potion_thick": "浓稠的药水",
+    "splash_potion_thick": "喷溅型浓稠的药水",
+    "lingering_potion_thick": "滞留型浓稠的药水",
+    "potion_swiftness": "迅捷药水",
+    "splash_potion_swiftness": "喷溅型迅捷药水",
+    "lingering_potion_swiftness": "滞留型迅捷药水",
+    "potion_swiftness_long": "迅捷药水",
+    "splash_potion_swiftness_long": "喷溅型迅捷药水",
+    "lingering_potion_swiftness_long": "滞留型迅捷药水",
+    "potion_swiftness_strong": "迅捷药水",
+    "splash_potion_swiftness_strong": "喷溅型迅捷药水",
+    "lingering_potion_swiftness_strong": "滞留型迅捷药水",
+    "potion_slowness": "迟缓药水",
+    "splash_potion_slowness": "喷溅型迟缓药水",
+    "lingering_potion_slowness": "滞留型迟缓药水",
+    "potion_slowness_long": "迟缓药水",
+    "splash_potion_slowness_long": "喷溅型迟缓药水",
+    "lingering_potion_slowness_long": "滞留型迟缓药水",
+    "potion_slowness_strong": "迟缓药水",
+    "splash_potion_slowness_strong": "喷溅型迟缓药水",
+    "lingering_potion_slowness_strong": "滞留型迟缓药水",
+    "potion_leaping": "跳跃药水",
+    "splash_potion_leaping": "喷溅型跳跃药水",
+    "lingering_potion_leaping": "滞留型跳跃药水",
+    "potion_leaping_long": "跳跃药水",
+    "splash_potion_leaping_long": "喷溅型跳跃药水",
+    "lingering_potion_leaping_long": "滞留型跳跃药水",
+    "potion_leaping_strong": "跳跃药水",
+    "splash_potion_leaping_strong": "喷溅型跳跃药水",
+    "lingering_potion_leaping_strong": "滞留型跳跃药水",
+    "potion_fire_resistance": "抗火药水",
+    "splash_potion_fire_resistance": "喷溅型抗火药水",
+    "lingering_potion_fire_resistance": "滞留型抗火药水",
+    "potion_fire_resistance_long": "抗火药水",
+    "splash_potion_fire_resistance_long": "喷溅型抗火药水",
+    "lingering_potion_fire_resistance_long": "滞留型抗火药水",
+    "potion_healing": "治疗药水",
+    "splash_potion_healing": "喷溅型治疗药水",
+    "lingering_potion_healing": "滞留型治疗药水",
+    "potion_healing_strong": "治疗药水",
+    "splash_potion_healing_strong": "喷溅型治疗药水",
+    "lingering_potion_healing_strong": "滞留型治疗药水",
+    "potion_harming": "伤害药水",
+    "splash_potion_harming": "喷溅型伤害药水",
+    "lingering_potion_harming": "滞留型伤害药水",
+    "potion_harming_strong": "伤害药水",
+    "splash_potion_harming_strong": "喷溅型伤害药水",
+    "lingering_potion_harming_strong": "滞留型伤害药水",
+    "potion_poison": "剧毒药水",
+    "splash_potion_poison": "喷溅型剧毒药水",
+    "lingering_potion_poison": "滞留型剧毒药水",
+    "potion_poison_long": "剧毒药水",
+    "splash_potion_poison_long": "喷溅型剧毒药水",
+    "lingering_potion_poison_long": "滞留型剧毒药水",
+    "potion_poison_strong": "剧毒药水",
+    "splash_potion_poison_strong": "喷溅型剧毒药水",
+    "lingering_potion_poison_strong": "滞留型剧毒药水",
+    "potion_regeneration": "再生药水",
+    "splash_potion_regeneration": "喷溅型再生药水",
+    "lingering_potion_regeneration": "滞留型再生药水",
+    "potion_regeneration_long": "再生药水",
+    "splash_potion_regeneration_long": "喷溅型再生药水",
+    "lingering_potion_regeneration_long": "滞留型再生药水",
+    "potion_regeneration_strong": "再生药水",
+    "splash_potion_regeneration_strong": "喷溅型再生药水",
+    "lingering_potion_regeneration_strong": "滞留型再生药水",
+    "potion_strength": "力量药水",
+    "splash_potion_strength": "喷溅型力量药水",
+    "lingering_potion_strength": "滞留型力量药水",
+    "potion_strength_long": "力量药水",
+    "splash_potion_strength_long": "喷溅型力量药水",
+    "lingering_potion_strength_long": "滞留型力量药水",
+    "potion_strength_strong": "力量药水",
+    "splash_potion_strength_strong": "喷溅型力量药水",
+    "lingering_potion_strength_strong": "滞留型力量药水",
+    "potion_weakness": "虚弱药水",
+    "splash_potion_weakness": "喷溅型虚弱药水",
+    "lingering_potion_weakness": "滞留型虚弱药水",
+    "potion_weakness_long": "虚弱药水",
+    "splash_potion_weakness_long": "喷溅型虚弱药水",
+    "lingering_potion_weakness_long": "滞留型虚弱药水",
+    "potion_night_vision": "夜视药水",
+    "splash_potion_night_vision": "喷溅型夜视药水",
+    "lingering_potion_night_vision": "滞留型夜视药水",
+    "potion_night_vision_long": "夜视药水",
+    "splash_potion_night_vision_long": "喷溅型夜视药水",
+    "lingering_potion_night_vision_long": "滞留型夜视药水",
+    "potion_invisibility": "隐身药水",
+    "splash_potion_invisibility": "喷溅型隐身药水",
+    "lingering_potion_invisibility": "滞留型隐身药水",
+    "potion_invisibility_long": "隐身药水",
+    "splash_potion_invisibility_long": "喷溅型隐身药水",
+    "lingering_potion_invisibility_long": "滞留型隐身药水",
+    "potion_water_breathing": "水肺药水",
+    "splash_potion_water_breathing": "喷溅型水肺药水",
+    "lingering_potion_water_breathing": "滞留型水肺药水",
+    "potion_water_breathing_long": "水肺药水",
+    "splash_potion_water_breathing_long": "喷溅型水肺药水",
+    "lingering_potion_water_breathing_long": "滞留型水肺药水",
+    "potion_slow_falling": "缓降药水",
+    "splash_potion_slow_falling": "喷溅型缓降药水",
+    "lingering_potion_slow_falling": "滞留型缓降药水",
+    "potion_slow_falling_long": "缓降药水",
+    "splash_potion_slow_falling_long": "喷溅型缓降药水",
+    "lingering_potion_slow_falling_long": "滞留型缓降药水",
+    "experience_bottle": "附魔之瓶",
+    "golden_apple": "金苹果",
+    "enchanted_golden_apple": "附魔金苹果",
+    "milk_bucket": "奶桶",
+    "spider_eye": "蜘蛛眼",
+    "fermented_spider_eye": "发酵蛛眼",
+    "glistering_melon_slice": "闪烁的西瓜片",
+    "golden_carrot": "金胡萝卜",
+    "rabbit_foot": "兔子脚",
+    "sugar": "糖",
+    "enchanted_book": "附魔书",
+    "eye_of_ender": "末影之眼",
+    "ender_pearl": "末影珍珠",
+    "chorus_fruit": "紫颂果",
+    "popped_chorus_fruit": "爆裂紫颂果",
+    "end_crystal": "末地水晶",
+    "enderman_spawn_egg": "末影人刷怪蛋",
+    "endermite_spawn_egg": "末影螨刷怪蛋",
+    "netherite_sword": "下界合金剑",
+    "netherite_pickaxe": "下界合金镐",
+    "netherite_axe": "下界合金斧",
+    "netherite_shovel": "下界合金锹",
+    "netherite_hoe": "下界合金锄",
+    "villager_spawn_egg": "村民刷怪蛋",
+    "iron_golem_spawn_egg": "铁傀儡刷怪蛋",
+    "nether_brick": "下界砖",
+    "quartz": "下界石英",
+    "gold_nugget": "金粒",
+    "netherite_scrap": "下界合金碎片",
+    "netherite_ingot": "下界合金锭",
+    "blaze_rod": "烈焰棒",
+    "blaze_powder": "烈焰粉",
+    "ghast_tear": "恶魂之泪",
+    "magma_cream": "岩浆膏",
+    "fire_charge": "火焰弹",
+    "zombified_piglin_spawn_egg": "僵尸猪灵刷怪蛋",
+    "piglin_spawn_egg": "猪灵刷怪蛋",
+    "ghast_spawn_egg": "恶魂刷怪蛋",
+    "blaze_spawn_egg": "烈焰人刷怪蛋",
+    "magma_cube_spawn_egg": "岩浆怪刷怪蛋",
+    "wither_skeleton_spawn_egg": "凋灵骷髅刷怪蛋",
+    "white_dye": "白色染料",
+    "orange_dye": "橙色染料",
+    "magenta_dye": "品红色染料",
+    "light_blue_dye": "淡蓝色染料",
+    "yellow_dye": "黄色染料",
+    "lime_dye": "黄绿色染料",
+    "pink_dye": "粉红色染料",
+    "gray_dye": "灰色染料",
+    "light_gray_dye": "淡灰色染料",
+    "cyan_dye": "青色染料",
+    "purple_dye": "紫色染料",
+    "blue_dye": "蓝色染料",
+    "brown_dye": "棕色染料",
+    "green_dye": "绿色染料",
+    "red_dye": "红色染料",
+    "black_dye": "黑色染料",
+    "ink_sac": "墨囊",
+    "cocoa_beans": "可可豆",
+    "snowball": "雪球",
+    "iron_nugget": "铁粒",
+    "amethyst_shard": "紫水晶碎片",
+    "prismarine_shard": "海晶碎片",
+    "prismarine_crystals": "海晶砂粒",
+    "carrot": "胡萝卜",
+    "potato": "马铃薯",
+    "baked_potato": "烤马铃薯",
+    "poisonous_potato": "毒马铃薯",
+    "beetroot": "甜菜根",
+    "beetroot_seeds": "甜菜种子",
+    "beetroot_soup": "甜菜汤",
+    "pumpkin_seeds": "南瓜种子",
+    "melon_seeds": "西瓜种子",
+    "sweet_berries": "甜浆果",
+    "cookie": "曲奇",
+    "pumpkin_pie": "南瓜派",
+    "bowl": "碗",
+    "fishing_rod": "钓鱼竿",
+    "cod": "生鳕鱼",
+    "cooked_cod": "熟鳕鱼",
+    "salmon": "生鲑鱼",
+    "cooked_salmon": "熟鲑鱼",
+    "tropical_fish": "热带鱼",
+    "pufferfish": "河豚",
+    "oak_boat": "橡木船",
+    "birch_boat": "白桦木船",
+    "spruce_boat": "云杉木船",
+    "cherry_boat": "樱花木船",
+    "minecart": "矿车",
+    "oak_door": "橡木门",
+    "birch_door": "白桦木门",
+    "spruce_door": "云杉木门",
+    "cherry_door": "樱花木门",
+    "pale_oak_door": "苍白橡木门",
+    "poplar_door": "杨木门",
+    "iron_door": "铁门"
+  },
+  "mobs": {
+    "pig": "猪",
+    "cow": "牛",
+    "sheep": "绵羊",
+    "chicken": "鸡",
+    "fox": "狐狸",
+    "zombie": "僵尸",
+    "skeleton": "骷髅",
+    "creeper": "苦力怕",
+    "spider": "蜘蛛",
+    "sulfur_cube": "硫磺立方",
+    "creaking": "嘎枝",
+    "enderman": "末影人",
+    "endermite": "末影螨",
+    "ender_dragon": "末影龙",
+    "end_crystal": "末地水晶",
+    "villager": "村民",
+    "iron_golem": "铁傀儡",
+    "zombified_piglin": "僵尸猪灵",
+    "piglin": "猪灵",
+    "ghast": "恶魂",
+    "blaze": "烈焰人",
+    "magma_cube": "岩浆怪",
+    "wither_skeleton": "凋灵骷髅",
+    "boat": "船",
+    "minecart": "矿车"
+  }
+}

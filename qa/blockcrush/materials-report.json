@@ -1,0 +1,57 @@
+{
+  "source": {
+    "width": 1774,
+    "height": 887
+  },
+  "files": [
+    {
+      "file": "cork.webp",
+      "bytes": 47170,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "walnut.webp",
+      "bytes": 35380,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "gold.webp",
+      "bytes": 27762,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "orange.webp",
+      "bytes": 27278,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "olive.webp",
+      "bytes": 39682,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "purple.webp",
+      "bytes": 35708,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "blue.webp",
+      "bytes": 35018,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "file": "vermilion.webp",
+      "bytes": 33016,
+      "width": 384,
+      "height": 384
+    }
+  ],
+  "totalBytes": 281014
+}

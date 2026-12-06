@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "report": {
+    "loginGuard": true,
+    "world": {
+      "id": "w305a6f3892b6445b8837c9998fa7de9c",
+      "name": "Quần đảo hải tặc — Pirate Seas",
+      "mode": "creative",
+      "position": [
+        8.5,
+        134,
+        0.5
+      ],
+      "ship": 23,
+      "water": 13,
+      "license": "MIT"
+    },
+    "built": [
+      9,
+      133,
+      -3
+    ],
+    "beforeSave": {
+      "actual": 5,
+      "modified": true,
+      "busy": true,
+      "saving": 1
+    },
+    "reopen": true
+  },
+  "errors": []
+}

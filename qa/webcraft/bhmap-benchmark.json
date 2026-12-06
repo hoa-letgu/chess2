@@ -1,0 +1,15 @@
+{
+  "node": "v22.18.0",
+  "platform": "win32",
+  "cpu": "13th Gen Intel(R) Core(TM) i3-1315U",
+  "synthetic": true,
+  "volume": 262144,
+  "sourceJsonBytes": 699250,
+  "inputGzipBytes": 1542,
+  "bhmapBytes": 19570,
+  "chunks": 64,
+  "elapsedMs": 811.4090000000001,
+  "eventLoopTicks": 53,
+  "maxTimerGapMs": 17.002500000000055,
+  "note": "Node worker convert including startup, schema/checksum/compression. Excludes source fixture preparation and final main-thread verification. Not browser FPS, real-world map throughput or mobile performance."
+}

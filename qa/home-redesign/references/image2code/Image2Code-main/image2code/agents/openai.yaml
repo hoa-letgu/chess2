@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image2Code"
+  short_description: "Image-led design packs and high-fidelity screenshot-to-HTML prototypes"
+  default_prompt: "Use $image2code to create a complete image-based redesign pack or high-fidelity screenshot-to-HTML prototype with component naming and screenshot verification."

@@ -1,0 +1,15 @@
+{
+  "originalId": "local_v2_fixture",
+  "remoteId": "w4b623c30acac4b75ac8bd794a74c6cc1",
+  "seed": 12345,
+  "customName": "Tên riêng 世界",
+  "plugin": {
+    "preserved": true
+  },
+  "legacyRetained": true,
+  "localChunks": 1,
+  "serverChunks": 1,
+  "block": 65535,
+  "metadata": 255,
+  "pageErrors": []
+}

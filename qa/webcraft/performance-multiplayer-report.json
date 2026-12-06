@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "report": {
+    "roles": true,
+    "avatars": {
+      "count": 1,
+      "visible": true
+    },
+    "movement": {
+      "old": [
+        8.5,
+        134,
+        8.5
+      ],
+      "now": [
+        6.7314057162803715,
+        134,
+        8.5
+      ]
+    },
+    "built": [
+      6,
+      134,
+      5
+    ],
+    "dug": [
+      6,
+      134,
+      5
+    ],
+    "combat": true,
+    "chat": true,
+    "reconnect": true,
+    "mobileInput": {
+      "start": [
+        8.5,
+        134,
+        8.5
+      ],
+      "now": [
+        10.656003113522374,
+        134,
+        8.5
+      ],
+      "chat": true
+    }
+  },
+  "errors": []
+}

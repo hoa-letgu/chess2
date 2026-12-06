@@ -1,0 +1,106 @@
+TAP version 13
+# (node:19008) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+ok 1 - maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+  ---
+  duration_ms: 6281.6054
+  type: 'test'
+  ...
+# Subtest: active match can reconnect and settle once while its game is hidden; other games remain available
+ok 2 - active match can reconnect and settle once while its game is hidden; other games remain available
+  ---
+  duration_ms: 476.8665
+  type: 'test'
+  ...
+# Subtest: settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+ok 3 - settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+  ---
+  duration_ms: 555.2857
+  type: 'test'
+  ...
+# Subtest: public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+ok 4 - public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+  ---
+  duration_ms: 932.337
+  type: 'test'
+  ...
+# (node:20676) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: public server exposes only built files, SPA routes and the shared API
+ok 5 - public server exposes only built files, SPA routes and the shared API
+  ---
+  duration_ms: 300.7458
+  type: 'test'
+  ...
+# Subtest: public origin checks keep same-host HTTPS and reject cross-site socket origins
+ok 6 - public origin checks keep same-host HTTPS and reject cross-site socket origins
+  ---
+  duration_ms: 3.5367
+  type: 'test'
+  ...
+# Subtest: HTTPS tunnel host supports secure login and authenticated realtime on the same port
+ok 7 - HTTPS tunnel host supports secure login and authenticated realtime on the same port
+  ---
+  duration_ms: 411.198
+  type: 'test'
+  ...
+# Subtest: trusted loopback proxy distinguishes login limits for separate visitor IPs
+ok 8 - trusted loopback proxy distinguishes login limits for separate visitor IPs
+  ---
+  duration_ms: 3395.127
+  type: 'test'
+  ...
+# (node:22732) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: worm skins: shared catalog preserves legacy IDs, validates choices and never changes physics or food colors
+ok 9 - worm skins: shared catalog preserves legacy IDs, validates choices and never changes physics or food colors
+  ---
+  duration_ms: 51.9856
+  type: 'test'
+  ...
+# Subtest: worm: server rejects malformed input and ignores forged score/coordinates
+ok 10 - worm: server rejects malformed input and ignores forged score/coordinates
+  ---
+  duration_ms: 0.9551
+  type: 'test'
+  ...
+# Subtest: worm: energy grows body, boost spends score and preserves peak record
+ok 11 - worm: energy grows body, boost spends score and preserves peak record
+  ---
+  duration_ms: 2.8244
+  type: 'test'
+  ...
+# Subtest: worm: boundary death produces food and settles once
+ok 12 - worm: boundary death produces food and settles once
+  ---
+  duration_ms: 0.7579
+  type: 'test'
+  ...
+# Subtest: worm: body collision credits the survivor and head-on kills both fairly
+ok 13 - worm: body collision credits the survivor and head-on kills both fairly
+  ---
+  duration_ms: 1.4828
+  type: 'test'
+  ...
+# Subtest: worm: spawn protection and room cap are enforced
+ok 14 - worm: spawn protection and room cap are enforced
+  ---
+  duration_ms: 2.4197
+  type: 'test'
+  ...
+# Subtest: worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+ok 15 - worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+  ---
+  duration_ms: 4195.1808
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10715.2543

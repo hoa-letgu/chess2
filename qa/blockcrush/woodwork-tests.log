@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: immutable placement rejects overlap, edge wrap and invalid coordinates
+ok 1 - immutable placement rejects overlap, edge wrap and invalid coordinates
+  ---
+  duration_ms: 5.0397
+  type: 'test'
+  ...
+# Subtest: crossing row and column clear atomically and score shared cell once
+ok 2 - crossing row and column clear atomically and score shared cell once
+  ---
+  duration_ms: 1.1803
+  type: 'test'
+  ...
+# Subtest: consecutive clearing moves increase combo, a nonclear resets it
+ok 3 - consecutive clearing moves increase combo, a nonclear resets it
+  ---
+  duration_ms: 0.8622
+  type: 'test'
+  ...
+# Subtest: deal only refreshes once all three slots are used; detects blocked tray
+ok 4 - deal only refreshes once all three slots are used; detects blocked tray
+  ---
+  duration_ms: 2.2219
+  type: 'test'
+  ...
+# Subtest: all seven silhouettes have nonoverlapping exact tilings, playable to completion
+ok 5 - all seven silhouettes have nonoverlapping exact tilings, playable to completion
+  ---
+  duration_ms: 4.9218
+  type: 'test'
+  ...
+# Subtest: rotation is reversible and keeps a stranded-but-rotatable puzzle alive
+ok 6 - rotation is reversible and keeps a stranded-but-rotatable puzzle alive
+  ---
+  duration_ms: 7.4358
+  type: 'test'
+  ...
+# Subtest: save round-trip preserves both modes and malformed data is rejected
+ok 7 - save round-trip preserves both modes and malformed data is rejected
+  ---
+  duration_ms: 1.8276
+  type: 'test'
+  ...
+# Subtest: continuous wood contours preserve every shape and silhouette area without internal grid edges
+ok 8 - continuous wood contours preserve every shape and silhouette area without internal grid edges
+  ---
+  duration_ms: 4.9815
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 623.6799

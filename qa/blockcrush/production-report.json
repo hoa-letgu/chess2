@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "productionBuild": true,
+  "games": 18,
+  "newGame": {
+    "id": "blockcrush",
+    "name": "Block Crush",
+    "mode": "solo",
+    "maintenance": false,
+    "message": "",
+    "version": 0,
+    "updated": null
+  },
+  "placementScore": 9,
+  "errors": []
+}

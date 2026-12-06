@@ -33,7 +33,7 @@ function pieceColor(p: XiangqiPieceKey | null): "red" | "black" | null {
 export function generateLegalMoves(
   board: (XiangqiPieceKey | null | "")[][],
   square: string,
-  piece?: XiangqiPieceKey          // ⭐ Cho phép optional
+  piece?: XiangqiPieceKey | null          // ⭐ Cho phép optional
 ): string[] {
 
   // Nếu piece không truyền vào → tự lấy từ board

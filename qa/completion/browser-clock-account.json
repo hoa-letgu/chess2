@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "Two isolated players see active clocks",
+      "pass": true
+    },
+    {
+      "name": "Move and turn synchronized",
+      "pass": true
+    },
+    {
+      "name": "Fischer increment applied",
+      "pass": true
+    },
+    {
+      "name": "Online page has no horizontal overflow on phone",
+      "pass": true
+    },
+    {
+      "name": "Server clock ends table without client winner claim",
+      "pass": true
+    },
+    {
+      "name": "Clock stops on both clients",
+      "pass": true
+    },
+    {
+      "name": "Other session invalidated",
+      "pass": true
+    },
+    {
+      "name": "Current session remains valid",
+      "pass": true
+    },
+    {
+      "name": "Password changed with current session rotated",
+      "pass": true
+    },
+    {
+      "name": "Recovery code generated once",
+      "pass": true
+    },
+    {
+      "name": "Recovery code not redisplayed",
+      "pass": true
+    },
+    {
+      "name": "Recovery through phone UI succeeds",
+      "pass": true
+    },
+    {
+      "name": "Login after recovery works",
+      "pass": true
+    },
+    {
+      "name": "Recovery code consumed",
+      "pass": true
+    },
+    {
+      "name": "Wallet unchanged after security operations",
+      "pass": true
+    },
+    {
+      "name": "No application runtime exceptions",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

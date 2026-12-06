@@ -1,0 +1,16 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "sora",
+  "archivo",
+  "gabarito"
+ ],
+ "moments": [
+  {
+   "id": "word-highlight",
+   "at": "2026-12-01T12:01:25.199Z",
+   "seed": "1cce2f61"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+- generic [ref=f14e24]:
+  - heading "Cài đặt" [level=2] [ref=f14e25]
+  - generic [ref=f14e26]:
+    - generic [ref=f14e27]:
+      - slider [ref=f14e28] [cursor=pointer]: "70"
+      - generic: Góc nhìn：Mặc định
+    - 'button "Độ khó: chọn khi tạo thế giới" [disabled] [ref=f14e29]'
+  - generic [ref=f14e31]:
+    - button "Đồ họa…" [ref=f14e32] [cursor=pointer]
+    - button "Âm nhạc và âm thanh…" [ref=f14e33] [cursor=pointer]
+  - generic [ref=f14e34]:
+    - button "Điều khiển…" [ref=f14e35] [cursor=pointer]
+    - button "Bản đồ nhỏ và giao diện…" [ref=f14e36] [cursor=pointer]
+  - generic [ref=f14e37]:
+    - 'button "Ngôn ngữ: Tiếng Việt" [disabled] [ref=f14e38]'
+    - 'button "Tài nguyên: VoxeLibre" [disabled] [ref=f14e39]'
+  - button "Xong" [ref=f14e41] [cursor=pointer]

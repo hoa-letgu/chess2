@@ -1,0 +1,135 @@
+{
+  "initial": {
+    "id": "wmx6t9pg1",
+    "seed": 12345,
+    "position": [
+      29.54198874717476,
+      146,
+      54.5
+    ],
+    "inv": [
+      {
+        "id": "stone",
+        "n": 64
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "blocks": {
+    "built": [
+      31,
+      146,
+      53
+    ],
+    "dug": [
+      29,
+      145,
+      52
+    ]
+  },
+  "restoreCopy": true,
+  "loaded": {
+    "built": 1,
+    "stone": 1,
+    "dug": 0,
+    "inv": [
+      {
+        "id": "stone",
+        "n": 64
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "position": [
+      29.54198874717476,
+      146,
+      54.5
+    ]
+  },
+  "offline": {
+    "pending": true,
+    "batch": true
+  },
+  "reconnected": true,
+  "conflict": {
+    "keptLocalCopy": true,
+    "position": [
+      20,
+      203.51994656,
+      20
+    ],
+    "pending": true
+  },
+  "resolved": {
+    "x": 10,
+    "pending": false
+  },
+  "pageErrors": []
+}

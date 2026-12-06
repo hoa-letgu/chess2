@@ -4,6 +4,7 @@ import { opposite } from "../utils/rules";
 import { playMove } from "../utils/goPlay";
 import { boardToKey } from "../utils/boardKey";
 
+export type GoState={board:Board;turn:Exclude<Stone,null>;history:string[]};
 export function applyMove(
   state: {
     board: Board;
@@ -20,12 +21,12 @@ export function applyMove(
   if (!nextBoard) return { ok: false };
 
   // 🔴 DÒNG QUAN TRỌNG – CHỈ TRUYỀN Board
-  const key = boardToKey(nextBoard);
+  const key = boardToKey(nextBoard.board);
 
   return {
     ok: true,
     state: {
-      board: nextBoard,
+      board: nextBoard.board,
       turn: opposite(turn),
       history: [...history, key],
     },

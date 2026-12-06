@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: ten concentric semicircle zones have rising power and populations in correct bands
+ok 1 - ten concentric semicircle zones have rising power and populations in correct bands
+  ---
+  duration_ms: 11.2781
+  type: 'test'
+  ...
+# Subtest: eating weaker fish increases strength; stronger fish ends run once
+ok 2 - eating weaker fish increases strength; stronger fish ends run once
+  ---
+  duration_ms: 117.131
+  type: 'test'
+  ...
+# Subtest: evolution grants brief shield; temporary shield expires
+ok 3 - evolution grants brief shield; temporary shield expires
+  ---
+  duration_ms: 3.7735
+  type: 'test'
+  ...
+# Subtest: boost drains and restores stamina; movement is normalized and clamped to sea
+ok 4 - boost drains and restores stamina; movement is normalized and clamped to sea
+  ---
+  duration_ms: 1.8863
+  type: 'test'
+  ...
+# Subtest: magnet only attracts edible fish; pickups and fish respawn after cooldown
+ok 5 - magnet only attracts edible fish; pickups and fish respawn after cooldown
+  ---
+  duration_ms: 4.2276
+  type: 'test'
+  ...
+# Subtest: defeating outer boss wins, without requiring an artificial zone lock
+ok 6 - defeating outer boss wins, without requiring an artificial zone lock
+  ---
+  duration_ms: 2.1926
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 768.5471

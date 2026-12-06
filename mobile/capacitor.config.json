@@ -1,0 +1,21 @@
+{
+  "appId": "vn.blockhaven.game",
+  "appName": "BLOCK HAVEN",
+  "webDir": "www",
+  "backgroundColor": "#102620",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "ios": {
+    "contentInset": "automatic"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

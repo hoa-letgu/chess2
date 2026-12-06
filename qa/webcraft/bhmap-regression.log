@@ -1,0 +1,303 @@
+TAP version 13
+# (node:3280) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: recovery requires password, stores hash only, rotates and is single-use
+ok 1 - recovery requires password, stores hash only, rotates and is single-use
+  ---
+  duration_ms: 628.6272
+  type: 'test'
+  ...
+# Subtest: password changes rotate sessions and recovery without touching wallets or admin role
+ok 2 - password changes rotate sessions and recovery without touching wallets or admin role
+  ---
+  duration_ms: 475.482
+  type: 'test'
+  ...
+# Subtest: session revocation preserves current session and cannot touch another user
+ok 3 - session revocation preserves current session and cannot touch another user
+  ---
+  duration_ms: 454.7926
+  type: 'test'
+  ...
+# (node:19036) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: live WAL backup restores accounts, ledger and rules without overwriting source
+ok 4 - live WAL backup restores accounts, ledger and rules without overwriting source
+  ---
+  duration_ms: 229.6902
+  type: 'test'
+  ...
+# (node:1880) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+ok 5 - maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+  ---
+  duration_ms: 3162.4558
+  type: 'test'
+  ...
+# Subtest: active match can reconnect and settle once while its game is hidden; other games remain available
+ok 6 - active match can reconnect and settle once while its game is hidden; other games remain available
+  ---
+  duration_ms: 241.3109
+  type: 'test'
+  ...
+# Subtest: settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+ok 7 - settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+  ---
+  duration_ms: 255.3082
+  type: 'test'
+  ...
+# Subtest: public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+ok 8 - public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+  ---
+  duration_ms: 535.6557
+  type: 'test'
+  ...
+# (node:1192) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: public server exposes only built files, SPA routes and the shared API
+ok 9 - public server exposes only built files, SPA routes and the shared API
+  ---
+  duration_ms: 161.4528
+  type: 'test'
+  ...
+# Subtest: public origin checks keep same-host HTTPS and reject cross-site socket origins
+ok 10 - public origin checks keep same-host HTTPS and reject cross-site socket origins
+  ---
+  duration_ms: 1.646
+  type: 'test'
+  ...
+# Subtest: HTTPS tunnel host supports secure login and authenticated realtime on the same port
+ok 11 - HTTPS tunnel host supports secure login and authenticated realtime on the same port
+  ---
+  duration_ms: 238.1167
+  type: 'test'
+  ...
+# Subtest: trusted loopback proxy distinguishes login limits for separate visitor IPs
+ok 12 - trusted loopback proxy distinguishes login limits for separate visitor IPs
+  ---
+  duration_ms: 1757.912
+  type: 'test'
+  ...
+# (node:3472) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: public spec/schema; private library import/export and stateless converter preserve accounts/worlds
+ok 13 - public spec/schema; private library import/export and stateless converter preserve accounts/worlds
+  ---
+  duration_ms: 4428.6102
+  type: 'test'
+  ...
+# Subtest: bhmap gzip/none, chunk edges, namespaces, unknown states and attribution round-trip
+ok 14 - bhmap gzip/none, chunk edges, namespaces, unknown states and attribution round-trip
+  ---
+  duration_ms: 36.4335
+  type: 'test'
+  ...
+# Subtest: public world shares native IDs/metadata/seed/dimension while removing private data; source remains identical
+ok 15 - public world shares native IDs/metadata/seed/dimension while removing private data; source remains identical
+  ---
+  duration_ms: 188.4482
+  type: 'test'
+  ...
+# Subtest: schema/version/privacy/checksum, palette bounds, holes/overlap and gzip bombs are rejected
+ok 16 - schema/version/privacy/checksum, palette bounds, holes/overlap and gzip bombs are rejected
+  ---
+  duration_ms: 28.968
+  type: 'test'
+  ...
+# Subtest: Minecraft converters retain geometry/states and explicit public attribution in both supported formats
+ok 17 - Minecraft converters retain geometry/states and explicit public attribution in both supported formats
+  ---
+  duration_ms: 392.7889
+  type: 'test'
+  ...
+# Subtest: worker parse/export/convert use bhmap without storing source account fields
+ok 18 - worker parse/export/convert use bhmap without storing source account fields
+  ---
+  duration_ms: 3323.0958
+  type: 'test'
+  ...
+# Subtest: public example fixes canonical hash and local converter validates, round-trips, and refuses overwrites
+ok 19 - public example fixes canonical hash and local converter validates, round-trips, and refuses overwrites
+  ---
+  duration_ms: 3683.188
+  type: 'test'
+  ...
+# (node:12308) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: private map library, exact source, exports, native new-world restore and failures preserve existing worlds
+ok 20 - private map library, exact source, exports, native new-world restore and failures preserve existing worlds
+  ---
+  duration_ms: 9029.6931
+  type: 'test'
+  ...
+# Unknown block moon_crystal replacing with air
+# Subtest: WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+ok 21 - WebCraft envelope/native snapshot preserves metadata, typed arrays, negative chunk keys and unknown IDs
+  ---
+  duration_ms: 172.5821
+  type: 'test'
+  ...
+# Subtest: Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+ok 22 - Sponge v1/v2/v3 read through Prismarine and preserve raw palette instead of fallback air
+  ---
+  duration_ms: 222.2637
+  type: 'test'
+  ...
+# Subtest: MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+ok 23 - MCEdit Alpha AddBlocks uses correct low/even nibble and reports unknown IDs, never stone fallback
+  ---
+  duration_ms: 1.813
+  type: 'test'
+  ...
+# Subtest: export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+ok 24 - export JSON/WebCraft and Sponge/MCEdit round trip; unsupported export refuses loss
+  ---
+  duration_ms: 178.9081
+  type: 'test'
+  ...
+# Subtest: strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+ok 25 - strict schemas reject invalid palette, byte lengths, versions, varints and oversized/deep NBT
+  ---
+  duration_ms: 211.6459
+  type: 'test'
+  ...
+# Subtest: mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+ok 26 - mapping treats unsupported state explicitly and keeps all native block IDs unchanged
+  ---
+  duration_ms: 1.0605
+  type: 'test'
+  ...
+# Subtest: worker limits and round-trip payload never change a world while analyzing
+ok 27 - worker limits and round-trip payload never change a world while analyzing
+  ---
+  duration_ms: 1995.3597
+  type: 'test'
+  ...
+# (node:18824) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: little-endian TypedArray data, unknown IDs, biome and metadata round-trip without loss
+ok 28 - little-endian TypedArray data, unknown IDs, biome and metadata round-trip without loss
+  ---
+  duration_ms: 13.4842
+  type: 'test'
+  ...
+# Subtest: atomic staged save, optimistic conflict, idempotent retries, delta-only updates and account isolation
+ok 29 - atomic staged save, optimistic conflict, idempotent retries, delta-only updates and account isolation
+  ---
+  duration_ms: 170.5673
+  type: 'test'
+  ...
+# Subtest: world restore creates a new world; SQLite backup survives restart with accounts, chunks and receipts
+ok 30 - world restore creates a new world; SQLite backup survives restart with accounts, chunks and receipts
+  ---
+  duration_ms: 232.1653
+  type: 'test'
+  ...
+# Subtest: SHA fallback and browser codec match native hashes including LAN HTTP paths
+ok 31 - SHA fallback and browser codec match native hashes including LAN HTTP paths
+  ---
+  duration_ms: 83.999
+  type: 'test'
+  ...
+# Subtest: HTTP reuses registration/login; rejects unauthenticated, CSRF, switched account and another owner
+ok 32 - HTTP reuses registration/login; rejects unauthenticated, CSRF, switched account and another owner
+  ---
+  duration_ms: 416.2695
+  type: 'test'
+  ...
+# Subtest: geometry-only world bootstraps a fresh player with existing spawn hooks; native saves keep their loader
+ok 33 - geometry-only world bootstraps a fresh player with existing spawn hooks; native saves keep their loader
+  ---
+  duration_ms: 10.7563
+  type: 'test'
+  ...
+# Subtest: rotation and negative chunk boundaries preserve direction, skip unknown/air, and respect height
+ok 34 - rotation and negative chunk boundaries preserve direction, skip unknown/air, and respect height
+  ---
+  duration_ms: 8.7576
+  type: 'test'
+  ...
+# Subtest: placement saves before writing, refuses occupied cells, restores full metadata/containers, guards later edits
+ok 35 - placement saves before writing, refuses occupied cells, restores full metadata/containers, guards later edits
+  ---
+  duration_ms: 14.3935
+  type: 'test'
+  ...
+# Subtest: cancellation after edits rolls back and never persists a partial checkpoint
+ok 36 - cancellation after edits rolls back and never persists a partial checkpoint
+  ---
+  duration_ms: 9.999
+  type: 'test'
+  ...
+# Subtest: every original display candidate has Vietnamese text and preserves all interpolations
+ok 37 - every original display candidate has Vietnamese text and preserves all interpolations
+  ---
+  duration_ms: 8.9956
+  type: 'test'
+  ...
+# Subtest: formatter preserves user names, markup escaping and replacement-like characters
+ok 38 - formatter preserves user names, markup escaping and replacement-like characters
+  ---
+  duration_ms: 0.3079
+  type: 'test'
+  ...
+# Subtest: Vietnamese catalog covers exactly the original block and item keys
+ok 39 - Vietnamese catalog covers exactly the original block and item keys
+  ---
+  duration_ms: 1.1353
+  type: 'test'
+  ...
+# Subtest: terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+ok 40 - terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+  ---
+  duration_ms: 445.5703
+  type: 'test'
+  ...
+# Subtest: all localized source calls reference a catalog entry; IDs and save schema are untouched
+ok 41 - all localized source calls reference a catalog entry; IDs and save schema are untouched
+  ---
+  duration_ms: 735.4336
+  type: 'test'
+  ...
+# Subtest: gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+ok 42 - gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+  ---
+  duration_ms: 2232.998
+  type: 'test'
+  ...
+# (node:13608) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: local storage open failure rejects visibly instead of hanging or showing an empty world list
+ok 43 - local storage open failure rejects visibly instead of hanging or showing an empty world list
+  ---
+  duration_ms: 3.6279
+  type: 'test'
+  ...
+# Subtest: incomplete collection is never published; unchanged chunks are not resent
+ok 44 - incomplete collection is never published; unchanged chunks are not resent
+  ---
+  duration_ms: 154.008
+  type: 'test'
+  ...
+# Subtest: lost acknowledgment retains a durable batch, retry commits exactly once
+ok 45 - lost acknowledgment retains a durable batch, retry commits exactly once
+  ---
+  duration_ms: 145.1533
+  type: 'test'
+  ...
+# Subtest: edits arriving during an in-flight commit remain pending and survive the next commit
+ok 46 - edits arriving during an in-flight commit remain pending and survive the next commit
+  ---
+  duration_ms: 147.8246
+  type: 'test'
+  ...
+1..46
+# tests 46
+# suites 0
+# pass 46
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10527.423

@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "Offline UI entry chess",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry xiangqi",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry go",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry gomoku",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry ludo",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry oanquan",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry cochem",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry coup",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry tycoon",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry shogi",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry checkers",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry othello",
+      "pass": true
+    },
+    {
+      "name": "Offline UI entry cothe",
+      "pass": true
+    },
+    {
+      "name": "No application runtime exceptions",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

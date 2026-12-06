@@ -1,0 +1,225 @@
+- generic [ref=e2]:
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - link "Đi đến nội dung chính" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - complementary "Điều hướng sảnh game" [ref=e5]:
+      - link "Board Arena — Trang chủ" [ref=e6] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=e10]:
+          - text: BOARD
+          - generic [ref=e11]: ARENA
+      - generic [ref=e12]: KHÔNG GIAN CỦA BẠN
+      - navigation [ref=e13]:
+        - button "Thư viện game" [ref=e14] [cursor=pointer]
+        - button "Sảnh online" [ref=e23] [cursor=pointer]
+        - button "Luyện cùng bot" [ref=e35] [cursor=pointer]
+        - button "Yêu thích" [ref=e40] [cursor=pointer]:
+          - generic [ref=e44]: "0"
+      - generic [ref=e45]:
+        - text: MỘT CHÚT THỬ THÁCH
+        - generic [aria-hidden] [ref=e46]: ♞
+        - heading "Mỗi ván cờ, một cách nghĩ mới." [level=2] [ref=e47]: Mỗi ván cờ,một cách nghĩ mới.
+        - paragraph [ref=e48]: Chọn một trò chơi và tìm nước đi của riêng bạn.
+        - link "Chọn bàn cờ" [ref=e49] [cursor=pointer]:
+          - /url: "#games"
+      - generic [ref=e53]:
+        - link "Quản trị" [ref=e54] [cursor=pointer]:
+          - /url: "#admin"
+        - generic [ref=e62]: BOARD ARENA CLUB
+    - generic [ref=e63]:
+      - banner [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e68]: Sảnh game
+          - generic [ref=e69]: /
+          - generic [ref=e70]: Chơi theo cách của bạn
+        - link "Tìm trò chơi" [ref=e71] [cursor=pointer]:
+          - /url: "#games"
+        - button "Tài khoản & ví xu" [ref=e75] [cursor=pointer]
+      - main [ref=e83]:
+        - region "Thế giới cờ. Trong tầm tay." [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: BOARD ARENA · WEBGAME
+            - heading "Thế giới cờ. Trong tầm tay." [level=1] [ref=e88]: Thế giới cờ.Trong tầm tay.
+            - paragraph [ref=e89]: Từ bàn cờ quen thuộc đến những thử thách mới. Luyện cùng bot hoặc rủ bạn vào một ván đấu online.
+            - generic [ref=e90]:
+              - link "Chọn trò chơi" [ref=e91] [cursor=pointer]:
+                - /url: "#games"
+              - button "Vào sảnh online" [ref=e94] [cursor=pointer]
+            - generic [ref=e98]: Chơi với bot miễn phí, không cần tài khoản
+          - generic [ref=e101]: THE NEXT MOVE IS YOURS
+        - generic "Trải nghiệm chơi" [ref=e105]:
+          - generic [ref=e106]: 14 trò chơi trong một sảnh
+          - generic [ref=e112]: Luyện tập với bot
+          - generic [ref=e116]: Kết nối qua phòng đấu
+        - region "Thư viện trò chơi 14" [ref=e122]:
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]: TÌM BÀN CỜ CỦA BẠN
+              - heading "Thư viện trò chơi 14" [level=2] [ref=e126]:
+                - text: Thư viện trò chơi
+                - generic [ref=e127]: "14"
+            - generic [ref=e128]:
+              - generic [ref=e132]: Tìm trò chơi
+              - searchbox "Tìm trò chơi" [ref=e133]
+          - generic [ref=e134]:
+            - group "Thể loại trò chơi" [ref=e135]:
+              - button "Tất cả" [pressed] [ref=e136] [cursor=pointer]
+              - button "Chiến thuật" [ref=e137] [cursor=pointer]
+              - button "Dân gian Việt" [ref=e138] [cursor=pointer]
+              - button "Giải trí" [ref=e139] [cursor=pointer]
+            - status [ref=e140]: 14 trò chơi
+          - generic [ref=e141]:
+            - article [ref=e142]:
+              - button "Chơi WORMZILLA.IO" [ref=e143] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: NEON SURVIVAL
+                  - heading "WORMZILLA.IO" [level=3] [ref=e151]
+                  - paragraph [ref=e152]: Nhỏ nhưng lì. Lớn là trùm. Rủ hội bạn vào đấu trường sâu neon.
+                  - generic [ref=e153]:
+                    - generic [ref=e154]: Online miễn phí
+                    - generic [ref=e160]: Online
+              - button "Yêu thích WORMZILLA.IO" [ref=e169] [cursor=pointer]
+            - article [ref=e172]:
+              - button "Chơi Cờ vua" [ref=e173] [cursor=pointer]:
+                - generic [ref=e179]:
+                  - generic [ref=e180]: CHESS
+                  - heading "Cờ vua" [level=3] [ref=e181]
+                  - paragraph [ref=e182]: Mỗi nước đi, một bước tiến. Làm chủ bàn cờ 64 ô.
+                  - generic [ref=e183]:
+                    - generic [ref=e184]: Đấu bot
+                    - generic [ref=e188]: Online
+              - button "Yêu thích Cờ vua" [ref=e197] [cursor=pointer]
+            - article [ref=e200]:
+              - button "Chơi Cờ tướng" [ref=e201] [cursor=pointer]:
+                - generic [ref=e207]:
+                  - generic [ref=e208]: XIANGQI
+                  - heading "Cờ tướng" [level=3] [ref=e209]
+                  - paragraph [ref=e210]: Bày binh bố trận. Khẳng định tài cầm quân.
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: Đấu bot
+                    - generic [ref=e216]: Online
+              - button "Yêu thích Cờ tướng" [ref=e225] [cursor=pointer]
+            - article [ref=e228]:
+              - button "Chơi Cờ vây" [ref=e229] [cursor=pointer]:
+                - generic [ref=e235]:
+                  - generic [ref=e236]: GO
+                  - heading "Cờ vây" [level=3] [ref=e237]
+                  - paragraph [ref=e238]: Tư duy rộng mở. Tạo thế trận từ từng quân cờ.
+                  - generic [ref=e239]:
+                    - generic [ref=e240]: Đấu bot
+                    - generic [ref=e244]: Online
+              - button "Yêu thích Cờ vây" [ref=e253] [cursor=pointer]
+            - article [ref=e256]:
+              - button "Chơi Cờ caro" [ref=e257] [cursor=pointer]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]: GOMOKU
+                  - heading "Cờ caro" [level=3] [ref=e265]
+                  - paragraph [ref=e266]: Năm quân liên tiếp. Một khoảnh khắc quyết định.
+                  - generic [ref=e267]:
+                    - generic [ref=e268]: Đấu bot
+                    - generic [ref=e272]: Online
+              - button "Yêu thích Cờ caro" [ref=e281] [cursor=pointer]
+            - article [ref=e284]:
+              - button "Chơi Cờ cá ngựa" [ref=e285] [cursor=pointer]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]: LUDO
+                  - heading "Cờ cá ngựa" [level=3] [ref=e293]
+                  - paragraph [ref=e294]: Bốn sắc màu. Một cuộc đua. Tung xúc xắc và bứt phá.
+                  - generic [ref=e295]:
+                    - generic [ref=e296]: Đấu bot
+                    - generic [ref=e300]: Online
+              - button "Yêu thích Cờ cá ngựa" [ref=e309] [cursor=pointer]
+            - article [ref=e312]:
+              - button "Chơi Ô ăn quan" [ref=e313] [cursor=pointer]:
+                - generic [ref=e319]:
+                  - generic [ref=e320]: LÀNG QUÊ
+                  - heading "Ô ăn quan" [level=3] [ref=e321]
+                  - paragraph [ref=e322]: Nhặt từng hòn sỏi. Gửi cả tuổi thơ dưới bóng tre làng.
+                  - generic [ref=e323]:
+                    - generic [ref=e324]: Đấu bot
+                    - generic [ref=e328]: Online
+              - button "Yêu thích Ô ăn quan" [ref=e337] [cursor=pointer]
+            - article [ref=e340]:
+              - button "Chơi Cờ chém" [ref=e341] [cursor=pointer]:
+                - generic [ref=e347]:
+                  - generic [ref=e348]: SÂN ĐÌNH
+                  - heading "Cờ chém" [level=3] [ref=e349]
+                  - paragraph [ref=e350]: Đi một nước thật khéo, gánh đôi niềm vui bên ao sen làng.
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: Đấu bot
+                    - generic [ref=e356]: Online
+              - button "Yêu thích Cờ chém" [ref=e365] [cursor=pointer]
+            - article [ref=e368]:
+              - button "Chơi Cờ úp" [ref=e369] [cursor=pointer]:
+                - generic [ref=e375]:
+                  - generic [ref=e376]: LONG ẨN KỲ
+                  - heading "Cờ úp" [level=3] [ref=e377]
+                  - paragraph [ref=e378]: Ẩn quân dưỡng thế. Lật cờ định giang sơn.
+                  - generic [ref=e379]:
+                    - generic [ref=e380]: Đấu bot
+                    - generic [ref=e384]: Online
+              - button "Yêu thích Cờ úp" [ref=e393] [cursor=pointer]
+            - article [ref=e396]:
+              - button "Chơi Cờ tỷ phú" [ref=e397] [cursor=pointer]:
+                - generic [ref=e403]:
+                  - generic [ref=e404]: EMPIRE AVENUE
+                  - heading "Cờ tỷ phú" [level=3] [ref=e405]
+                  - paragraph [ref=e406]: Mua phố. Xây nhà. Viết giấc mơ Mỹ theo cách của bạn.
+                  - generic [ref=e407]:
+                    - generic [ref=e408]: Đấu bot
+                    - generic [ref=e412]: Online
+              - button "Yêu thích Cờ tỷ phú" [ref=e421] [cursor=pointer]
+            - article [ref=e424]:
+              - button "Chơi Shogi" [ref=e425] [cursor=pointer]:
+                - generic [ref=e431]:
+                  - generic [ref=e432]: SHŌGUN DOJO
+                  - heading "Shogi" [level=3] [ref=e433]
+                  - paragraph [ref=e434]: Tĩnh tâm. Định thế trận. Một nước cờ, một ý chí.
+                  - generic [ref=e435]:
+                    - generic [ref=e436]: Đấu bot
+                    - generic [ref=e440]: Online
+              - button "Yêu thích Shogi" [ref=e449] [cursor=pointer]
+            - article [ref=e452]:
+              - button "Chơi Cờ Đam" [ref=e453] [cursor=pointer]:
+                - generic [ref=e459]:
+                  - generic [ref=e460]: IRON CROWN
+                  - heading "Cờ Đam" [level=3] [ref=e461]
+                  - paragraph [ref=e462]: Định chiến tuyến. Đoạt vương quyền. Viết nên khúc khải hoàn.
+                  - generic [ref=e463]:
+                    - generic [ref=e464]: Đấu bot
+                    - generic [ref=e468]: Online
+              - button "Yêu thích Cờ Đam" [ref=e477] [cursor=pointer]
+            - article [ref=e480]:
+              - button "Chơi Othello" [ref=e481] [cursor=pointer]:
+                - generic [ref=e487]:
+                  - generic [ref=e488]: HUYỀN NGỌC
+                  - heading "Othello" [level=3] [ref=e489]
+                  - paragraph [ref=e490]: Một nước chuyển thế. Hắc bạch giao tranh. Nắm càn khôn trên ngọc đài.
+                  - generic [ref=e491]:
+                    - generic [ref=e492]: Đấu bot
+                    - generic [ref=e496]: Online
+              - button "Yêu thích Othello" [ref=e505] [cursor=pointer]
+            - article [ref=e508]:
+              - button "Chơi Cờ thế" [ref=e509] [cursor=pointer]:
+                - generic [ref=e515]:
+                  - generic [ref=e516]: THIÊN CƠ KỲ TRẬN
+                  - heading "Cờ thế" [level=3] [ref=e517]
+                  - paragraph [ref=e518]: Phá thế hiểm. Khai mở kỳ trận. Một nước định càn khôn.
+                  - generic [ref=e519]:
+                    - generic [ref=e520]: Offline · Phá thế
+                    - generic [ref=e524]: Online
+              - button "Yêu thích Cờ thế" [ref=e533] [cursor=pointer]
+        - region "Một mình luyện cờ. Cùng bạn so tài." [ref=e536]:
+          - generic [ref=e547]:
+            - heading "Một mình luyện cờ. Cùng bạn so tài." [level=2] [ref=e548]
+            - paragraph [ref=e549]: Chọn chế độ ngay khi vào game. Phòng online có bàn miễn phí 0 xu.
+          - link "Tìm trò chơi" [ref=e550] [cursor=pointer]:
+            - /url: "#games"
+        - generic [ref=e554]:
+          - button "Luật chơi" [ref=e555] [cursor=pointer]
+          - link "BOARD ARENA" [ref=e558] [cursor=pointer]:
+            - /url: "#top"
+          - generic [ref=e561]: Cờ trí tuệ & trò chơi dân gian
+          - link "Quản trị" [ref=e562] [cursor=pointer]:
+            - /url: "#admin"

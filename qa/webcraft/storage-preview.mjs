@@ -1,0 +1,13 @@
+import express from '../../api/node_modules/express/index.js';
+import { createServer } from 'node:http';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { randomUUID } from 'node:crypto';
+import { installArena } from '../../api/arena/server.js';
+import {installPublicUi} from '../../api/public-ui.js';
+const app = express(), server = createServer(app);
+const dbPath = process.env.BH_QA_DB || join(tmpdir(), `blockhaven-qa-${randomUUID()}.sqlite`);
+const runtime = installArena(app, server, { dbPath, paymentEnv: { ARENA_BACKUP_ENABLED: '0' } });
+if(process.env.BH_QA_LOBBY==='1')installPublicUi(app);else app.get('/', (req, res) => res.redirect('/blockhaven/'));
+server.listen(5187, '127.0.0.1', () => console.log(JSON.stringify({ url: 'http://127.0.0.1:5187/blockhaven/', dbPath })));
+for (const signal of ['SIGINT', 'SIGTERM']) process.once(signal, async () => { await runtime.close(); process.exit(0); });

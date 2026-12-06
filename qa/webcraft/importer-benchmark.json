@@ -1,0 +1,14 @@
+{
+  "node": "v22.18.0",
+  "platform": "win32",
+  "cpu": "13th Gen Intel(R) Core(TM) i3-1315U",
+  "synthetic": true,
+  "volume": 262144,
+  "previewSamples": 4096,
+  "inputBytes": 832,
+  "expandedBytes": 699190,
+  "elapsedMs": 493.97020000000003,
+  "eventLoopTicks": 31,
+  "maxTimerGapMs": 19.8194,
+  "note": "Worker parse including startup; timer is Node responsiveness, not browser FPS or real-world map throughput."
+}

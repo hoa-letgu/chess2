@@ -1,0 +1,12 @@
+import type { Dispatch,ReactNode,RefObject,SetStateAction } from 'react';
+import type { Chess,Color } from 'chess.js';
+import type { Socket } from 'socket.io-client';
+export type PopupState={type:string|null;message?:ReactNode;onAccept?:(()=>void)|null;onReject?:(()=>void)|null};
+export type PopupProps={popup:PopupState;setPopup?:Dispatch<SetStateAction<PopupState>>};
+export type GameMode='bot'|'botvsbot'|'online'|null;
+export type LegacyRoom={roomName:string;players:number};
+export type ChessLastMove={from:string;to:string;inCheckSquare?:string|null;color?:Color};
+export type ChessSync={color:Color;fen:string;history:string[];historyIndex:number;lastMove?:ChessLastMove|null;moveId?:string};
+export type OnlineRoomOptions={mode:GameMode;socket:Socket|null;roomId:string;setConnected:Dispatch<SetStateAction<boolean>>;setOnlineColor:Dispatch<SetStateAction<Color|null>>;setFen:Dispatch<SetStateAction<string>>;setHistory:Dispatch<SetStateAction<string[]>>;setHistoryIndex:Dispatch<SetStateAction<number>>;setLastMove:(move:ChessLastMove|null)=>void;lastLocalMoveIdRef:RefObject<string|null>;resetAnimation?:()=>void;isJoiningRef:RefObject<boolean>};
+export type PlayerMoveOptions={fen:string;gameRef:RefObject<Chess>;history:string[];historyIndex:number;pushState:(fen:string,history:string[],index:number,emit?:boolean,lastMove?:ChessLastMove|null)=>void;mode:GameMode;playerColor:Color;onlineColor:Color|null;setLastMove:(move:ChessLastMove|null)=>void;onMoveApplied?:(game:Chess)=>void;setIsAnimating:Dispatch<SetStateAction<boolean>>;isJoiningRef:RefObject<boolean>};
+export type ChessSettingsProps={open:boolean;onClose:()=>void;mode:GameMode;setMode:(mode:Exclude<GameMode,null>)=>void;roomId:string;setRoomId:(id:string)=>void;socket:Socket|null;roomList:LegacyRoom[];loadRooms:()=>void;newRoomName:string;setNewRoomName:(name:string)=>void};

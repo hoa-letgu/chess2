@@ -1,3 +1,4 @@
+import type { OnlineRoomOptions, ChessSync } from '@/games/common/ui-types';
 // src/games/chess/hooks/useOnlineRoom.ts
 import { useEffect } from "react";
 import { flushSync } from "react-dom";
@@ -15,7 +16,7 @@ export function useOnlineRoom({
   lastLocalMoveIdRef,
   resetAnimation,
   isJoiningRef,
-}) {
+}: OnlineRoomOptions) {
   useEffect(() => {
     if (mode !== "online" || !socket) return;
 
@@ -25,7 +26,7 @@ export function useOnlineRoom({
     // ============================
     // JOIN ROOM
     // ============================
-    const onRoomJoined = (payload) => {
+    const onRoomJoined = (payload: ChessSync) => {
       console.log("ROOM JOINED:", payload);
 
       isJoiningRef.current = true; // chỉ block CLICK, không block update
@@ -49,7 +50,7 @@ export function useOnlineRoom({
     // ============================
     // UPDATE TỪ NGƯỜI KHÁC
     // ============================
-    const onGameUpdate = (payload) => {
+    const onGameUpdate = (payload:ChessSync) => {
       console.log("GAME UPDATE:", payload);
 
       // Nếu là nước của mình thì bỏ qua

@@ -1,11 +1,12 @@
 import { applyMove } from "./goEngine";
 import type { GoState } from "./goEngine";
-import type { Stone } from "./rules";
+import type { Stone,Board } from "./rules";
 
 export function findBotMove(
-  state: GoState,
+  board: Board,
   bot: Stone
 ): { r: number; c: number } | null {
+  const state:GoState={board,turn:bot??'white',history:[]};
   const size = state.board.length;
 
   for (let r = 0; r < size; r++) {

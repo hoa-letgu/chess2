@@ -1,0 +1,16 @@
+PASS catalog-13
+PASS offline-chess
+PASS offline-xiangqi
+PASS offline-go
+PASS offline-gomoku
+PASS offline-ludo
+PASS offline-oanquan
+PASS offline-cochem
+PASS offline-coup
+PASS offline-tycoon
+PASS offline-shogi
+PASS offline-checkers
+PASS offline-othello
+PASS offline-cothe
+PASS admin-denied-player
+PASS admin-dashboard

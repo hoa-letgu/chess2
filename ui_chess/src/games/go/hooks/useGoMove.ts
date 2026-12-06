@@ -30,7 +30,7 @@ export function useGoMove({
     const next = playMove(board, r, c, turn);
     if (!next) return;
 
-    const key = boardToKey(next);
+    const key = boardToKey(next.board);
 
     // ✅ SIMPLE KO
     if (
@@ -40,7 +40,7 @@ export function useGoMove({
       return;
     }
 
-    setBoard(next);
+    setBoard(next.board);
     setHistory([...history, key]);
     setTurn(turn === "black" ? "white" : "black");
   };

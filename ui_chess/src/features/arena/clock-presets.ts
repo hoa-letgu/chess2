@@ -1,0 +1,1 @@
+export const CLOCK_CHOICES=[['10+0','10 phút mỗi bên'],['3+2','3 phút + 2 giây/nước'],['5+3','5 phút + 3 giây/nước'],['15+10','15 phút + 10 giây/nước'],['turn-60','60 giây mỗi lượt'],['turn-120','120 giây mỗi lượt'],['none','Không giới hạn']];

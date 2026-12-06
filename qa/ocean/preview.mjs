@@ -1,0 +1,11 @@
+import express from '../../api/node_modules/express/index.js';
+import {Server} from '../../api/node_modules/socket.io/dist/index.js';
+import {createServer} from 'node:http';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {installArena} from '../../api/arena/server.js';
+import {installPublicUi} from '../../api/public-ui.js';
+const dir=mkdtempSync(join(tmpdir(),'ocean-qa-')),app=express(),http=createServer(app),arena=installArena(app,http,{dbPath:join(dir,'test.sqlite')}),legacy=new Server(http);
+installPublicUi(app);http.listen(5192,'127.0.0.1',()=>console.log('Ocean QA ready: 5192'));
+process.on('SIGINT',async()=>{legacy.close();await arena.close();http.close();if(dir.startsWith(join(tmpdir(),'ocean-qa-')))rmSync(dir,{recursive:true,force:true});process.exit(0);});

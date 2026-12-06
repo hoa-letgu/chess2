@@ -1,0 +1,6 @@
+### Ran Playwright code
+```js
+await (async page=>{await page.setViewportSize({width:1440,height:1000});await page.goto("http://127.0.0.1:5189/");await page.getByRole("button",{name:"Chơi Cá lớn nuốt cá bé",exact:true}).click();await page.screenshot({path:"qa/ocean/menu-desktop.png"});await page.getByRole("button",{name:"Bản đồ 10 vùng",exact:true}).click();await page.screenshot({path:"qa/ocean/map-desktop.png"});})(page);
+```
+### Events
+- New console entries: .playwright-cli\console-2026-12-01T14-25-30-415Z.log#L14-L20

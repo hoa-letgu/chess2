@@ -1,0 +1,170 @@
+{
+  "phase": "before",
+  "method": "Same host Chrome; mobile is emulated, no physical phone. Idle 6 seconds after 4-second warm-up, UI-created Creative plains seed 12345. Task CPU is renderer-main-thread time, not whole-system CPU/GPU utilization.",
+  "reports": [
+    {
+      "profile": "desktop",
+      "phase": "before",
+      "enterMs": 498,
+      "state": "playing",
+      "viewport": [
+        1280,
+        720
+      ],
+      "dpr": 1.0000000149011612,
+      "buffer": [
+        1280,
+        720
+      ],
+      "rd": 6,
+      "backend": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "gpuTimerSupported": true,
+      "heap": {
+        "used": 199359365,
+        "total": 246176121
+      },
+      "chunkBytes": 69599232,
+      "meshBytes": 56635376,
+      "chunks": 177,
+      "rendererMemory": {
+        "geometries": 157,
+        "textures": 6
+      },
+      "frames": {
+        "n": 346,
+        "p50": 16.69999999999891,
+        "p95": 17.100000000000364,
+        "max": 66.59999999999945,
+        "mean": 17.383526011560697
+      },
+      "fps": 57.525728631519435,
+      "drawCalls": {
+        "n": 346,
+        "p50": 154,
+        "p95": 154,
+        "max": 154,
+        "mean": 154
+      },
+      "triangles": {
+        "n": 346,
+        "p50": 358036,
+        "p95": 358036,
+        "max": 358036,
+        "mean": 358036
+      },
+      "generationMs": {
+        "n": 179,
+        "p50": 7.600000001490116,
+        "p95": 13.100000001490116,
+        "max": 25.5,
+        "mean": 7.683798882839733
+      },
+      "meshMs": {
+        "n": 130,
+        "p50": 6.800000004470348,
+        "p95": 12,
+        "max": 52.399999998509884,
+        "mean": 7.776923076808453
+      },
+      "streamMs": {
+        "n": 565,
+        "p50": 0.20000000298023224,
+        "p95": 17.5,
+        "max": 54.600000001490116,
+        "mean": 4.153805309784623
+      },
+      "centerBlockHash": 3521343438,
+      "position": [
+        31.5,
+        146,
+        54.5
+      ],
+      "quality": "legacy",
+      "cpuTaskPercent": 49.70069310827301,
+      "errors": []
+    },
+    {
+      "profile": "mobile",
+      "phase": "before",
+      "enterMs": 399,
+      "state": "playing",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3.0000001192092896,
+      "buffer": [
+        780,
+        1688
+      ],
+      "rd": 6,
+      "backend": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A9) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "gpuTimerSupported": true,
+      "heap": {
+        "used": 185300133,
+        "total": 246843089
+      },
+      "chunkBytes": 69599232,
+      "meshBytes": 56635376,
+      "chunks": 177,
+      "rendererMemory": {
+        "geometries": 120,
+        "textures": 5
+      },
+      "frames": {
+        "n": 346,
+        "p50": 16.69999999999891,
+        "p95": 17,
+        "max": 66.70000000000073,
+        "mean": 17.334682080924857
+      },
+      "fps": 57.68781886691786,
+      "drawCalls": {
+        "n": 346,
+        "p50": 117,
+        "p95": 117,
+        "max": 117,
+        "mean": 117
+      },
+      "triangles": {
+        "n": 346,
+        "p50": 293676,
+        "p95": 293676,
+        "max": 293676,
+        "mean": 293676
+      },
+      "generationMs": {
+        "n": 177,
+        "p50": 7.5,
+        "p95": 9.899999998509884,
+        "max": 13,
+        "mean": 7.001694914942744
+      },
+      "meshMs": {
+        "n": 123,
+        "p50": 7.199999995529652,
+        "p95": 9.600000001490116,
+        "max": 62.79999999701977,
+        "mean": 8.04552845596298
+      },
+      "streamMs": {
+        "n": 569,
+        "p50": 0.29999999701976776,
+        "p95": 17.599999994039536,
+        "max": 64.60000000149012,
+        "mean": 3.9623901582141334
+      },
+      "centerBlockHash": 3521343438,
+      "position": [
+        31.5,
+        146,
+        54.5
+      ],
+      "quality": "legacy",
+      "cpuTaskPercent": 56.39132659669562,
+      "errors": []
+    }
+  ]
+}

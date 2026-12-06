@@ -1,0 +1,35 @@
+[    2902ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[    3065ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[    3076ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[    3103ms] [LOG] 🔌 Socket connected: vequnwpZA4Dbg0_yAAAA @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[   17553ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[   17666ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   17669ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   17688ms] [LOG] 🔌 Socket connected: kjonrb6PUOajqWtyAAAB @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[   18863ms] [LOG] BJS - [19:36:40]: Babylon.js v9.38.1 - WebGPU1 engine @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-J4DZ2XK7.js?v=4f3fbdcd:45
+[   71164ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[   71222ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   71224ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[   71238ms] [LOG] 🔌 Socket connected: EDBh1BaCx2fLJ0H9AAAC @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[   71842ms] [LOG] BJS - [19:37:33]: Babylon.js v9.38.1 - WebGPU1 engine @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-J4DZ2XK7.js?v=4f3fbdcd:45
+[  112495ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[  112557ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  112561ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  112575ms] [LOG] 🔌 Socket connected: qJ8cnRyXZ2EXa2EoAAAD @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  113124ms] [LOG] BJS - [19:38:14]: Babylon.js v9.38.1 - WebGPU1 engine @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-J4DZ2XK7.js?v=4f3fbdcd:45
+[  172544ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  232557ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  236623ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[  236706ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  236710ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  236728ms] [LOG] 🔌 Socket connected: OrftSlFdNkNH7CBvAAAF @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  237433ms] [LOG] BJS - [19:40:18]: Babylon.js v9.38.1 - WebGPU1 engine @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-J4DZ2XK7.js?v=4f3fbdcd:45
+[  242005ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5185/node_modules/.vite/deps/react-dom_client.js?v=4f3fbdcd:20103
+[  242098ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  242105ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  242125ms] [LOG] 🔌 Socket connected: ABNc0xoWlrKGrd3aAAAG @ http://127.0.0.1:5185/src/context/SocketProvider.tsx:13
+[  242712ms] [LOG] BJS - [19:40:24]: Babylon.js v9.38.1 - WebGPU1 engine @ http://127.0.0.1:5185/node_modules/.vite/deps/chunk-J4DZ2XK7.js?v=4f3fbdcd:45
+[  302099ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  362087ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  422090ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1
+[  482101ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://127.0.0.1:5185/api/arena/me:1

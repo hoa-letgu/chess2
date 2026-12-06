@@ -1,3 +1,6 @@
+import type { Socket } from 'socket.io-client';
+import type { LegacyRoom } from '@/games/common/ui-types';
+type RoomSettingsProps={showSettings:boolean;setShowSettings:(value:boolean)=>void;mode:'bot'|'online'|null;setMode:(mode:'bot'|'online')=>void;newRoomName:string;setNewRoomName:(name:string)=>void;roomList:LegacyRoom[];loadRooms:()=>void;socket:Socket|null;setRoomId:(id:string)=>void;resetBoardState:()=>void};
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -22,7 +25,7 @@ export function RoomSettings({
   socket,
   setRoomId,
   resetBoardState,
-}) {
+}:RoomSettingsProps) {
   return (
     <Dialog open={showSettings} onOpenChange={setShowSettings}>
       <DialogContent className="bg-slate-900 text-white border border-slate-700 max-w-sm">
@@ -81,7 +84,7 @@ export function RoomSettings({
 
                   const initFen = boardToFen(initialBoard, "red");
 
-                  socket.emit("room:create", {
+                  socket?.emit("room:create", {
                     name: newRoomName.trim(),
                     initFen,
                   });
@@ -127,7 +130,7 @@ export function RoomSettings({
 
                         setRoomId(room.roomName);
 
-                        socket.emit("room:join", {
+                        socket?.emit("room:join", {
                           roomId: room.roomName, // ⚠️ ĐÚNG KEY
                           initFen,
                         });

@@ -47,34 +47,34 @@ function pstSoldier(side: Side, r: number, c: number): number {
   }
 }
 
-function pstHorse(side: Side, r: number, c: number): number {
+function pstHorse(_side: Side, r: number, c: number): number {
   // Ngựa thích trung tâm
   const center = (c >= 2 && c <= 6 && r >= 2 && r <= 7) ? 10 : 0;
   return 6 + center;
 }
 
-function pstChariot(side: Side, r: number, c: number): number {
+function pstChariot(_side: Side, _r: number, _c: number): number {
   // Xe mạnh ở hàng và cột mở
   return 12;
 }
 
-function pstCannon(side: Side, r: number, c: number): number {
+function pstCannon(_side: Side, r: number, c: number): number {
   // Pháo thích trung tâm
   const center = (c >= 2 && c <= 6 && r >= 2 && r <= 7) ? 8 : 0;
   return 6 + center;
 }
 
-function pstElephant(side: Side, r: number, c: number): number {
+function pstElephant(_side: Side, _r: number, _c: number): number {
   // Tượng phòng thủ
   return 4;
 }
 
-function pstAdvisor(side: Side, r: number, c: number): number {
+function pstAdvisor(_side: Side, _r: number, _c: number): number {
   // Sĩ luôn trong cung, ít thay đổi
   return 3;
 }
 
-function pstGeneral(side: Side, r: number, c: number): number {
+function pstGeneral(_side: Side, _r: number, _c: number): number {
   // Tướng an toàn trong cung
   return 0;
 }

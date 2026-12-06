@@ -1,0 +1,31 @@
+{
+  "reportText": "Báo cáo tương thích\n\n3 × 1 × 2 · 6 ô\n\n1 ô không tương thích sẽ bị bỏ qua khi đặt.\n\ncustom:moon_crystal × 1: Block từ mod/namespace chưa hỗ trợ.\nXem trước trong thế giới\nWebCraft JSON\nBLOCK HAVEN .bhmap\nWebCraft nén\nSponge .schem v2\nMCEdit .schematic\nĐồng ý xuất schematic không kèm entity/container (JSON/file nguồn giữ nguyên)\nXuất map\nTải lại file nguồn nguyên vẹn",
+  "publicAttribution": "Builder Alias",
+  "before": {
+    "id": "wmx74ry7x",
+    "blocks": [
+      0,
+      0,
+      0
+    ]
+  },
+  "placed": "Đã đặt công trình. Trạng thái lưu: Đã lưu trên máy chủ",
+  "after": {
+    "stone": 1,
+    "stairs": 100,
+    "meta": 3,
+    "unknown": 0,
+    "stoneId": 1,
+    "stairsId": 100
+  },
+  "reloaded": [
+    1,
+    3
+  ],
+  "undo": "Đã khôi phục khu vực trước lần đặt; các vùng khác được giữ nguyên.",
+  "createdWorld": "wf99f7ffffcd44f008645f6f777694fbd",
+  "newWorld": "Đã tạo bản world mới trên máy chủ; thế giới đang mở không thay đổi.",
+  "restoredAuthor": "Builder Alias",
+  "restoredLicense": "CC-BY-4.0",
+  "pageErrors": []
+}

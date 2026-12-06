@@ -1,7 +1,7 @@
+import type { ChessSettingsProps } from '@/games/common/ui-types';
 // src/games/chess/components/SettingsDialog.tsx
-import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { Switch } from "@/components/ui/switch";
+import { Dialog,DialogContent,DialogHeader,DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 
 export function SettingsDialog({
@@ -9,14 +9,14 @@ export function SettingsDialog({
   onClose,
   mode,
   setMode,
-  roomId,
+  roomId: _roomId,
   setRoomId,
   socket,
   roomList,
   loadRooms,
   newRoomName,
   setNewRoomName,
-}) {
+}: ChessSettingsProps) {
   return (
     <Dialog open={open} onOpenChange={onClose}>
       <DialogContent className="bg-slate-900 border border-slate-700 text-white">
@@ -62,7 +62,7 @@ export function SettingsDialog({
               />
 
               <Button
-                onClick={() => socket.emit("room:create", { name: newRoomName })}
+                onClick={() => socket?.emit("room:create", { name: newRoomName })}
                 className="w-full bg-green-700"
               >
                 ➕ Tạo phòng mới
@@ -76,7 +76,7 @@ export function SettingsDialog({
                 {roomList.map((r) => (
                   <div key={r.roomName} className="p-2 border rounded flex justify-between">
                     <span>{r.roomName} – {r.players}/2</span>
-                    <Button onClick={() => socket.emit("room:join", { roomName: r.roomName })}>
+                    <Button onClick={() => socket?.emit("room:join", { roomName: r.roomName })}>
                       Join
                     </Button>
                   </div>

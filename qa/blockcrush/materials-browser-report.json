@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "report": {
+    "materials": [
+      "gold",
+      "orange",
+      "olive",
+      "purple",
+      "blue",
+      "vermilion"
+    ],
+    "placedAndUndoKeepColor": true,
+    "touchAndReloadKeepColor": true,
+    "viewports": [
+      {
+        "width": 390,
+        "scroll": 390
+      },
+      {
+        "width": 320,
+        "scroll": 320
+      },
+      {
+        "width": 768,
+        "scroll": 768
+      },
+      {
+        "width": 844,
+        "scroll": 844
+      }
+    ],
+    "images": [
+      {
+        "file": "vermilion.webp",
+        "status": 200
+      },
+      {
+        "file": "walnut.webp",
+        "status": 200
+      },
+      {
+        "file": "blue.webp",
+        "status": 200
+      },
+      {
+        "file": "olive.webp",
+        "status": 200
+      },
+      {
+        "file": "purple.webp",
+        "status": 200
+      },
+      {
+        "file": "orange.webp",
+        "status": 200
+      },
+      {
+        "file": "gold.webp",
+        "status": 200
+      },
+      {
+        "file": "cork.webp",
+        "status": 200
+      }
+    ]
+  },
+  "errors": []
+}

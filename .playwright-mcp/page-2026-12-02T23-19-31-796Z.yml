@@ -1,0 +1,9 @@
+- generic [ref=f12e21]:
+  - heading "选择世界" [level=2] [ref=f12e22]
+  - generic [ref=f12e23]: 还没有世界，点击「创建新的世界」开始。
+  - generic [ref=f12e25]:
+    - button "进入选中的世界" [disabled] [ref=f12e26]
+    - button "创建新的世界" [ref=f12e27] [cursor=pointer]
+  - generic [ref=f12e28]:
+    - button "删除" [disabled] [ref=f12e29]
+    - button "取消" [ref=f12e30] [cursor=pointer]

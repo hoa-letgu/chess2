@@ -1,8 +1,8 @@
 // src/games/chess/utils/chessEngine.ts
-import { Chess, Move } from "chess.js";
-import { openingTree } from "./openingTree";
+import { Chess,Move } from "chess.js";
 import { ecoOpenings } from "./ecoTree";
 import { orderMovesHeuristic } from "./moveHeuristics";
+import { openingTree } from "./openingTree";
 
 // --------------------------------------
 // 1) TYPE SQUARE
@@ -127,62 +127,6 @@ export function evaluateBoard(game: Chess): number {
   score += (game.turn() === "w" ? mobility : -mobility);
 
   return score;
-}
-
-
-
-// --------------------------------------
-// 5) MOVE ORDERING
-// --------------------------------------
-function scoreMoveForOrdering(game: Chess, mv: Move): number {
-  let score = 0;
-
-  // SEE cho capture
-  if (mv.captured) {
-    const see = simpleSEE(game, mv);
-    if (see < 0) score -= 1000;   // cấm thí ngu
-    else score += see;
-  }
-
-  // Promotion
-  if ((mv as any).promotion === "q") score += 800;
-
-  // Check bonus
-  game.move(mv);
-  if (game.inCheck()) score += 100;
-  game.undo();
-
-  return score;
-}
-
-
-function orderMoves(game: Chess, moves: Move[]): Move[] {
-  return moves
-    .map(m => ({ mv: m, score: scoreMoveForOrdering(game, m) }))
-    .sort((a, b) => b.score - a.score)
-    .map(x => x.mv);
-}
-function simpleSEE(game: Chess, mv: Move): number {
-  const captured = game.get(mv.to as any);
-  if (!captured) return 0;
-
-  const gain = PIECE_VALUES[captured.type];
-
-  game.move(mv);
-
-  // đối thủ bắt lại tốt nhất
-  const replies = game.moves({ verbose: true }) as Move[];
-  let worstLoss = 0;
-
-  for (const r of replies) {
-    if (r.to === mv.to && r.captured) {
-      const loss = PIECE_VALUES[r.captured];
-      if (loss > worstLoss) worstLoss = loss;
-    }
-  }
-
-  game.undo();
-  return gain - worstLoss;
 }
 
 

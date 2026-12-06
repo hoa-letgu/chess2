@@ -1,0 +1,25 @@
+import {useId,type CSSProperties,type PointerEvent,type RefObject} from 'react';
+import {canPlace,dimensions,target,type Game,type Cell} from './engine';
+import {outline} from './wood-shapes';
+import WoodPiece from './WoodPiece';
+import {WOOD_MATERIALS,woodTexture} from './wood-materials';
+const positions=[{left:50,top:12},{left:12,top:30},{left:87,top:31},{left:13,top:78},{left:86,top:78},{left:50,top:91}];
+type Props={game:Game;boardRef:RefObject<HTMLDivElement|null>;selected:number|null;preview:Set<number>;valid:boolean;blocked:boolean;dragging:boolean;onHover:(x:number,y:number)=>void;onPlace:(x:number,y:number)=>void;onDown:(e:PointerEvent<HTMLButtonElement>,slot:number)=>void;onMove:(e:PointerEvent<HTMLButtonElement>)=>void;onUp:(e:PointerEvent<HTMLButtonElement>)=>void;onCancel:()=>void;onSelect:(slot:number)=>void};
+export default function MosaicStage({game,boardRef,selected,preview,valid,blocked,dragging,onHover,onPlace,onDown,onMove,onUp,onCancel,onSelect}:Props){
+  const active=selected===null?null:game.tray[selected];
+  const id=useId().replaceAll(':',''),mask=target(game.level),cells:Cell[]=[...mask].map(i=>[i%6,Math.floor(i/6)]),d=outline(cells,60);
+  // Old saves contain only cell colors. Group them by color without adding save fields.
+  const placed=Array.from({length:6},(_,i)=>({id:`placed-${i}`,color:i+1,cells:game.board.flatMap((c,index)=>c===i+1?[[index%6,Math.floor(index/6)] as Cell]:[])})).filter(p=>p.cells.length);
+  return <div className={`bc-workbench ${dragging?'is-dragging':''}`} aria-label="Bàn ghép gỗ">
+    <div className="bc-carved-board" ref={boardRef}>
+      <svg className="bc-carving" viewBox="0 0 360 360" aria-hidden="true"><defs><linearGradient id={`${id}rim`} x1="0" y1="0" x2=".8" y2="1"><stop stopColor="#e1ad69"/><stop offset=".28" stopColor="#98612d"/><stop offset=".7" stopColor="#c38d4b"/><stop offset="1" stopColor="#75451c"/></linearGradient><linearGradient id={`${id}depth`} x2="0" y2="1"><stop stopColor="#1c0a01"/><stop offset=".2" stopColor="#512303"/><stop offset=".75" stopColor="#a34d0b"/><stop offset="1" stopColor="#c77a23"/></linearGradient><pattern id={`${id}wood`} width="360" height="360" patternUnits="userSpaceOnUse"><rect width="360" height="360" fill="#7b350e"/><image href={woodTexture('walnut')} width="360" height="360" preserveAspectRatio="none"/></pattern><filter id={`${id}shade`} x="-20%" y="-20%" width="150%" height="150%"><feGaussianBlur stdDeviation="4"/></filter><clipPath id={`${id}clip`}><path d={d}/></clipPath></defs>
+        <path d={d} fill="#4c260a" stroke="#4b2a1199" strokeWidth="17" transform="translate(2 6)" filter={`url(#${id}shade)`}/><path d={d} fill={`url(#${id}wood)`} stroke={`url(#${id}rim)`} strokeWidth="10" strokeLinejoin="miter"/>
+        <g clipPath={`url(#${id}clip)`}><path d={d} fill="#bc710d" opacity=".12"/><path d={d} fill={`url(#${id}depth)`} opacity=".26"/><path d={d} fill="none" stroke="#1f0c01" strokeWidth="24" opacity=".95" transform="translate(0 7)" filter={`url(#${id}shade)`}/></g>
+        <path d={d} fill="none" stroke="#f4ce9377" strokeWidth="1.3" transform="translate(-1 -2)"/>
+      </svg>
+      <svg className="bc-inlaid" viewBox="0 0 360 360" aria-hidden="true"><defs>{WOOD_MATERIALS.slice(1).map((m,i)=><pattern key={m.name} id={`${id}material-${i+1}`} width="240" height="240" patternUnits="userSpaceOnUse"><rect width="240" height="240" fill={m.face}/><image href={woodTexture(m.name)} width="240" height="240" preserveAspectRatio="none"/><rect width="240" height="240" fill={m.face} opacity={m.tint}/></pattern>)}</defs>{placed.map(p=><g key={p.id} data-inlaid-material={WOOD_MATERIALS[p.color].name}><path d={outline(p.cells,60)} fill={`url(#${id}material-${p.color})`}/><path d={outline(p.cells,60)} fill="none" stroke={WOOD_MATERIALS[p.color].edge} strokeWidth="2"/></g>)}</svg>
+      <div className="bc-mosaic-hitgrid" role="group" aria-label="Khuôn ghép gỗ">{game.board.map((color,i)=><button key={i} disabled={blocked||(!mask.has(i)&&!(active&&canPlace(game,active,i%6,Math.floor(i/6))))} className={`bc-mosaic-hit ${preview.has(i)?valid?'bc-wood-preview':'bc-wood-invalid':''}`} data-cell={i} data-filled={color>0} aria-label={`Hàng ${Math.floor(i/6)+1}, cột ${i%6+1}${color?', đã có khối':''}`} onPointerEnter={()=>onHover(i%6,Math.floor(i/6))} onClick={()=>onPlace(i%6,Math.floor(i/6))}/>)}</div>
+    </div>
+    <div className="bc-loose-pieces" aria-label="Các mảnh gỗ">{game.tray.map((p,i)=>{const pos=positions[i%positions.length];if(!p)return null;const size=dimensions(p.cells);return <button key={i} className={`bc-loose-piece ${selected===i?'bc-wood-selected':''}`} disabled={blocked} style={{left:`${pos.left}%`,top:`${pos.top}%`,'--pw':size.width,'--ph':size.height} as CSSProperties} aria-label={`Chọn khối ${i+1}`} aria-pressed={selected===i} onPointerDown={e=>onDown(e,i)} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onCancel} onLostPointerCapture={onCancel} onClick={e=>{if(e.detail===0)onSelect(i);}}><WoodPiece piece={p} unit={52}/><span>{i+1}</span></button>;})}</div>
+  </div>;
+}

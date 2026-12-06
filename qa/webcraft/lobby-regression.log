@@ -1,0 +1,116 @@
+TAP version 13
+# (node:9836) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+ok 1 - maintenance blocks creation/join for all 13 games, preserves balances and can reopen waiting games
+  ---
+  duration_ms: 2279.6091
+  type: 'test'
+  ...
+# Subtest: active match can reconnect and settle once while its game is hidden; other games remain available
+ok 2 - active match can reconnect and settle once while its game is hidden; other games remain available
+  ---
+  duration_ms: 157.6965
+  type: 'test'
+  ...
+# Subtest: settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+ok 3 - settings reject ordinary users, invalid game/values, stale updates and persist across SQLite restart
+  ---
+  duration_ms: 184.7869
+  type: 'test'
+  ...
+# Subtest: public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+ok 4 - public catalog and room filtering reflect admin-only, CSRF-protected maintenance updates
+  ---
+  duration_ms: 258.2149
+  type: 'test'
+  ...
+# (node:17824) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: public server exposes only built files, SPA routes and the shared API
+ok 5 - public server exposes only built files, SPA routes and the shared API
+  ---
+  duration_ms: 148.2168
+  type: 'test'
+  ...
+# Subtest: public origin checks keep same-host HTTPS and reject cross-site socket origins
+ok 6 - public origin checks keep same-host HTTPS and reject cross-site socket origins
+  ---
+  duration_ms: 0.9993
+  type: 'test'
+  ...
+# Subtest: HTTPS tunnel host supports secure login and authenticated realtime on the same port
+ok 7 - HTTPS tunnel host supports secure login and authenticated realtime on the same port
+  ---
+  duration_ms: 184.8886
+  type: 'test'
+  ...
+# Subtest: trusted loopback proxy distinguishes login limits for separate visitor IPs
+ok 8 - trusted loopback proxy distinguishes login limits for separate visitor IPs
+  ---
+  duration_ms: 1194.4193
+  type: 'test'
+  ...
+# Subtest: every original display candidate has Vietnamese text and preserves all interpolations
+ok 9 - every original display candidate has Vietnamese text and preserves all interpolations
+  ---
+  duration_ms: 7.5863
+  type: 'test'
+  ...
+# Subtest: formatter preserves user names, markup escaping and replacement-like characters
+ok 10 - formatter preserves user names, markup escaping and replacement-like characters
+  ---
+  duration_ms: 0.4411
+  type: 'test'
+  ...
+# Subtest: Vietnamese catalog covers exactly the original block and item keys
+ok 11 - Vietnamese catalog covers exactly the original block and item keys
+  ---
+  duration_ms: 1.3193
+  type: 'test'
+  ...
+# Subtest: terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+ok 12 - terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+  ---
+  duration_ms: 300.1168
+  type: 'test'
+  ...
+# Subtest: all localized source calls reference a catalog entry; IDs and save schema are untouched
+ok 13 - all localized source calls reference a catalog entry; IDs and save schema are untouched
+  ---
+  duration_ms: 573.8514
+  type: 'test'
+  ...
+# Subtest: gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+ok 14 - gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+  ---
+  duration_ms: 1976.481
+  type: 'test'
+  ...
+# Subtest: native fetch routes only local BLOCK HAVEN API, preserves binary requests, keeps session in RAM and enforces HTTPS
+ok 15 - native fetch routes only local BLOCK HAVEN API, preserves binary requests, keeps session in RAM and enforces HTTPS
+  ---
+  duration_ms: 40.7737
+  type: 'test'
+  ...
+# Subtest: exploration keeps versioned unknown metadata, bounds tiles and retains edits pending an older ACK
+ok 16 - exploration keeps versioned unknown metadata, bounds tiles and retains edits pending an older ACK
+  ---
+  duration_ms: 32.7394
+  type: 'test'
+  ...
+# Subtest: background save queues immediately, releases controls, awaits durable cache; online never writes singleplayer state
+ok 17 - background save queues immediately, releases controls, awaits durable cache; online never writes singleplayer state
+  ---
+  duration_ms: 2.9634
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3768.3568

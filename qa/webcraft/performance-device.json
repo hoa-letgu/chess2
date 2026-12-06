@@ -1,0 +1,9 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i3-1315U",
+  "logicalCores": 8,
+  "totalMemoryGiB": 7.695304870605469,
+  "platform": "win32",
+  "release": "10.0.26200",
+  "browserGPU": "ANGLE Intel UHD D3D11, from benchmark WebGL debug renderer",
+  "mobile": "Chrome emulation on same PC; no physical device"
+}

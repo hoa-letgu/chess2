@@ -1,0 +1,48 @@
+TAP version 13
+# (node:12372) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: worm: server rejects malformed input and ignores forged score/coordinates
+ok 1 - worm: server rejects malformed input and ignores forged score/coordinates
+  ---
+  duration_ms: 3.8449
+  type: 'test'
+  ...
+# Subtest: worm: energy grows body, boost spends score and cannot drain below minimum
+ok 2 - worm: energy grows body, boost spends score and cannot drain below minimum
+  ---
+  duration_ms: 4.5368
+  type: 'test'
+  ...
+# Subtest: worm: boundary death produces food and settles once
+ok 3 - worm: boundary death produces food and settles once
+  ---
+  duration_ms: 0.5313
+  type: 'test'
+  ...
+# Subtest: worm: body collision credits the survivor and head-on kills both fairly
+ok 4 - worm: body collision credits the survivor and head-on kills both fairly
+  ---
+  duration_ms: 0.9811
+  type: 'test'
+  ...
+# Subtest: worm: spawn protection and room cap are enforced
+ok 5 - worm: spawn protection and room cap are enforced
+  ---
+  duration_ms: 3.0776
+  type: 'test'
+  ...
+# Subtest: worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+ok 6 - worm: authenticated isolated sockets share live movement, reject duplicate sessions and persist free runs
+  ---
+  duration_ms: 4072.6639
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6533.7958

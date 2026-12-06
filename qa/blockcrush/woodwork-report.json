@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "report": {
+    "featuredSilhouette": true,
+    "solveAndUndo": true,
+    "touchAndResume": true,
+    "viewports": [
+      {
+        "width": 390,
+        "scroll": 390
+      },
+      {
+        "width": 320,
+        "scroll": 320
+      },
+      {
+        "width": 768,
+        "scroll": 768
+      },
+      {
+        "width": 844,
+        "scroll": 844
+      }
+    ],
+    "classicPreserved": true
+  },
+  "errors": []
+}

@@ -1,0 +1,51 @@
+async page => {
+  const base = 'http://127.0.0.1:5187/';
+  const checks = [];
+  const check = (name, value) => { checks.push({ name, pass: !!value }); if (!value) throw Error(name); };
+  const response = await page.request.get(`${base}api/arena/games`);
+  const catalog = await response.json();
+  await page.route('**/api/arena/games', route => route.fulfill({ json: { ...catalog, games: catalog.games.map(game => ({ ...game, maintenance: game.id === 'chess' })) } }));
+  await page.goto(base);
+  await page.locator('.arena-game-card').nth(11).waitFor();
+  check('Maintenance hides game card', await page.locator('.arena-game-card').count() === 12 && await page.getByRole('button', { name: 'Chơi Cờ vua', exact: true }).count() === 0);
+  await page.getByRole('button', { name: 'Luyện cùng bot', exact: true }).click();
+  await page.locator('.offline-arena[data-game=xiangqi]').waitFor();
+  check('Practice chooses an available game during maintenance', true);
+  await page.unroute('**/api/arena/games');
+  await page.route('**/api/arena/games', route => route.fulfill({ json: { ...catalog, games: catalog.games.map(game => ({ ...game, maintenance: true })) } }));
+  await page.goto(base);
+  await page.getByRole('heading', { name: 'Thư viện đang bảo trì' }).waitFor();
+  check('All-maintenance state', await page.locator('.arena-game-card').count() === 0);
+  check('Unavailable quick-start disabled', await page.getByRole('button', { name: 'Vào sảnh online', exact: true }).isDisabled() && await page.getByRole('button', { name: 'Luyện cùng bot', exact: true }).isDisabled());
+  check('Account remains accessible during maintenance', await page.getByRole('button', { name: /Tài khoản & ví xu/ }).isEnabled());
+  await page.unroute('**/api/arena/games');
+  await page.route('**/api/arena/games', route => route.fulfill({ status: 503, json: { error: 'QA service unavailable' } }));
+  await page.reload();
+  await page.getByRole('heading', { name: 'Chưa tải được thư viện' }).waitFor();
+  check('API failure has retry action', await page.getByRole('button', { name: 'Tải lại trang', exact: true }).isVisible());
+  check('API failure distinguished from maintenance', await page.getByRole('heading', { name: 'Thư viện đang bảo trì' }).count() === 0);
+  await page.unroute('**/api/arena/games');
+  await page.route('**/api/arena/promotions', route => route.fulfill({ json: { items: [{ id:'qa-event',kind:'event',title:'Sự kiện kiểm thử giao diện',description:'Nội dung do admin cấu hình.',link:'',imageUrl:'/lobby/chess-club.jpg',width:1536,height:1024 }] } }));
+  await page.reload();
+  await page.getByRole('heading', { name: 'Sự kiện kiểm thử giao diện' }).waitFor();
+  check('Admin promotional content retained', await page.locator('.lobby-promotion').count() === 1);
+  await page.unroute('**/api/arena/promotions');
+  await page.reload();
+  await page.locator('.arena-game-card').nth(12).waitFor();
+  for (const width of [1440, 1024, 820, 768, 390, 320]) {
+    await page.setViewportSize({width,height:width>=1000?1000:844});
+    await page.evaluate(() => window.scrollTo(0,0));
+    await page.waitForFunction(() => [...document.images].filter(img => { const r=img.getBoundingClientRect(); return r.top<innerHeight && r.bottom>0; }).every(img => img.complete && img.naturalWidth>0));
+    check(`Final layout no overflow ${width}`, await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1));
+    await page.screenshot({path:`qa/home-redesign/home-${width}.png`,animations:'disabled'});
+  }
+  await page.setViewportSize({width:1440,height:1000});
+  await page.locator('.arena-footer').scrollIntoViewIfNeeded();
+  await page.evaluate(() => Promise.all([...document.images].map(img => img.decode().catch(() => {}))));
+  await page.evaluate(() => window.scrollTo(0,0));
+  await page.screenshot({path:'qa/home-redesign/home-desktop-full.png',fullPage:true,animations:'disabled'});
+  await page.setViewportSize({width:390,height:844});
+  await page.screenshot({path:'qa/home-redesign/home-mobile-full.png',fullPage:true,animations:'disabled'});
+  await page.evaluate(data => { window.__homeStatesQA=data; }, {checks,fixtureMode:'Browser network mocks for maintenance, API failure and admin banner; no production data changed.'});
+  return {checks};
+}

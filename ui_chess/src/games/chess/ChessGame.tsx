@@ -1,11 +1,11 @@
 import { BOT_PRESETS } from '@/features/arena/bot-presets';
-import { MatchHeader, MatchPlayers } from '@/features/arena/MatchSurface';
+import { MatchHeader,MatchPlayers } from '@/features/arena/MatchSurface';
 // ======================================
 // src/games/chess/ChessGame.tsx
 // ======================================
 
-import React, { useRef, useState, useEffect, useMemo, useCallback } from "react";
 import { Chess } from "chess.js";
+import { useCallback,useEffect,useMemo,useRef,useState } from "react";
 
 import { ChessBoard } from "@/games/chess/components/ChessBoard";
 
@@ -16,16 +16,16 @@ import { usePlayerMove } from "@/games/chess/hooks/usePlayerMove";
 import { useSocket } from "@/context/SocketProvider";
 
 import { Button } from "@/components/ui/button";
-import { RoomSettings } from "@/games/chess/components/RoomSettings";
-import { PopupModal } from "@/games/chess/components/PopupModal";
 import { OnlineActions } from "@/games/chess/components/OnlineActions";
+import { PopupModal } from "@/games/chess/components/PopupModal";
+import { RoomSettings } from "@/games/chess/components/RoomSettings";
 
-import { randomUUID } from "@/games/chess/utils/randomUUID";
 import { detectGameEnd } from "@/games/chess/utils/detectGameEnd";
-import { showSuccess, showError } from "@/games/common/toast";
+import { randomUUID } from "@/games/chess/utils/randomUUID";
+import { showError,showSuccess } from "@/games/common/toast";
 
-import { PIECE_IMG, isPieceKey } from "@/games/chess/utils/pieces";
 import type { PieceKey } from "@/games/chess/utils/pieces";
+import { PIECE_IMG,isPieceKey } from "@/games/chess/utils/pieces";
 
 const START_FEN = new Chess().fen();
 
@@ -114,61 +114,8 @@ function boardToFen(setupBoard: SetupPiece[][], turn: "w" | "b") {
   return `${boardPart} ${turn} ${castling} ${ep} ${halfmove} ${fullmove}`;
 }
 
-type SetupSnapshot = {
-  version: 1;
-  board: SetupPiece[][];
-  turn: "w" | "b";
-  botSide: "w" | "b";
-};
 
-function serializeSetup(setupBoard: SetupPiece[][], turn: "w" | "b", botSide: "w" | "b") {
-  const payload: SetupSnapshot = {
-    version: 1,
-    board: setupBoard,
-    turn,
-    botSide,
-  };
-  return JSON.stringify(payload);
-}
 
-function parseSetupSnapshot(raw: string): SetupSnapshot {
-  const data = JSON.parse(raw);
-
-  if (!data || typeof data !== "object") {
-    throw new Error("Dữ liệu setup không hợp lệ.");
-  }
-
-  if (!Array.isArray(data.board) || data.board.length !== 8) {
-    throw new Error("Board phải có 8 hàng.");
-  }
-
-  for (const row of data.board) {
-    if (!Array.isArray(row) || row.length !== 8) {
-      throw new Error("Mỗi hàng của board phải có 8 ô.");
-    }
-
-    for (const cell of row) {
-      if (cell !== null && !isPieceKey(cell)) {
-        throw new Error(`Quân cờ không hợp lệ: ${String(cell)}`);
-      }
-    }
-  }
-
-  if (data.turn !== "w" && data.turn !== "b") {
-    throw new Error("turn phải là 'w' hoặc 'b'.");
-  }
-
-  if (data.botSide !== "w" && data.botSide !== "b") {
-    throw new Error("botSide phải là 'w' hoặc 'b'.");
-  }
-
-  return {
-    version: 1,
-    board: data.board,
-    turn: data.turn,
-    botSide: data.botSide,
-  };
-}
 
 export default function ChessGame({ onExit }: { onExit: () => void }) {
   const socket = useSocket();
@@ -201,11 +148,9 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
 
   const [botDepth] = useState<number>(BOT_PRESETS.chess.depth);
   const [botThinking, setBotThinking] = useState(false);
-  const [setupText, setSetupText] = useState("");
   // const [isAnimating, setIsAnimating] = useState(false);
 
-  const [roomList, setRoomList] = useState<any[]>([]);
-  const [newRoomName, setNewRoomName] = useState("");
+  const [, setRoomList] = useState<any[]>([]);
 
   const [gameFinished, setGameFinished] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
@@ -290,7 +235,7 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
     setHistoryIndex(newIdx);
 
     if (mode === "online" && emit && socket && roomId) {
-      socket.emit("game:state", {
+      socket?.emit("game:state", {
         roomName: roomId,
         fen: newFen,
         history: newHist,
@@ -456,11 +401,11 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
           type: "gameEnd",
           message,
           onAccept: () => {
-            socket.emit("game:restart", { roomName: roomId });
+            socket?.emit("game:restart", { roomName: roomId });
             setPopup({ type: null });
           },
           onReject: () => {
-            socket.emit("room:leave:request", { roomName: roomId });
+            socket?.emit("room:leave:request", { roomName: roomId });
             setPopup({ type: null });
           },
         });
@@ -528,7 +473,7 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
     if (!socket) return;
 
     socket.on("rooms:list:response", (list: any) => setRoomList(list));
-    socket.on("rooms:update", () => socket.emit("rooms:list"));
+    socket.on("rooms:update", () => socket?.emit("rooms:list"));
 
     socket.on("game:update", ({ fen, history, historyIndex, lastMove }: any) => {
       const g = new Chess();
@@ -551,7 +496,7 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
     socket.on("room:created", ({ roomName }: any) => {
       showSuccess("Tạo phòng thành công", `Phòng: ${roomName}`);
       setRoomId(roomName);
-      socket.emit("room:join", { roomName });
+      socket?.emit("room:join", { roomName });
       setShowSettings(false);
     });
 
@@ -580,11 +525,11 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
         type: "leaveConfirm",
         message: "Đối thủ xin rời phòng. Đồng ý?",
         onAccept: () => {
-          socket.emit("room:leave:approved", { roomName: roomId });
+          socket?.emit("room:leave:approved", { roomName: roomId });
           setPopup({ type: null });
         },
         onReject: () => {
-          socket.emit("room:leave:denied", { roomName: roomId });
+          socket?.emit("room:leave:denied", { roomName: roomId });
           setPopup({ type: null });
         },
       });
@@ -616,12 +561,12 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
         type: "drawConfirm",
         message: "Đối thủ đề nghị hòa. Đồng ý?",
         onAccept: () => {
-          socket.emit("draw:accept", { roomName: roomId });
+          socket?.emit("draw:accept", { roomName: roomId });
           resetMatchOnly();
           setPopup({ type: null });
         },
         onReject: () => {
-          socket.emit("draw:reject", { roomName: roomId });
+          socket?.emit("draw:reject", { roomName: roomId });
           setPopup({ type: null });
         },
       });
@@ -636,7 +581,7 @@ export default function ChessGame({ onExit }: { onExit: () => void }) {
       showError("Hoà bị từ chối", "Đối thủ không đồng ý hòa");
     });
 
-    return () => socket.off();
+    return () => { socket.off(); };
   }, [socket, roomId, handleCheckmate, resetBoardState, resetFullGame, resetMatchOnly, resetAnimation]);
 
   // =======================

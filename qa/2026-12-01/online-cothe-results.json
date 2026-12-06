@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "name": "wallet-demo-topup-ui",
+      "status": "pass",
+      "detail": 4000
+    },
+    {
+      "name": "online-cothe",
+      "status": "pass",
+      "detail": {
+        "version": 2,
+        "matched": true,
+        "broken": [],
+        "finished": "finished"
+      }
+    },
+    {
+      "name": "logout",
+      "status": "pass",
+      "detail": 401
+    }
+  ],
+  "errors": [],
+  "method": "UI create/join/resign, canonical legal first move via authenticated HTTP, two isolated browser sessions"
+}

@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "api": {
+    "passed": 93,
+    "failed": 0,
+    "log": "api-tests.log"
+  },
+  "gameModels": {
+    "passed": 157,
+    "failed": 0,
+    "log": "game-tests.log"
+  },
+  "browser": {
+    "passed": 49,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "catalog-13",
+        "status": "pass",
+        "detail": true
+      },
+      {
+        "name": "offline-chess",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 393
+          }
+        }
+      },
+      {
+        "name": "offline-xiangqi",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 393
+          }
+        }
+      },
+      {
+        "name": "offline-go",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-gomoku",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 393
+          }
+        }
+      },
+      {
+        "name": "offline-ludo",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-oanquan",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-cochem",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-coup",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-tycoon",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-shogi",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-checkers",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-othello",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "offline-cothe",
+        "status": "pass",
+        "detail": {
+          "boardCount": 1,
+          "broken": [],
+          "size": {
+            "view": 393,
+            "scroll": 378
+          }
+        }
+      },
+      {
+        "name": "admin-denied-player",
+        "status": "pass",
+        "detail": "Normal player denied"
+      },
+      {
+        "name": "admin-dashboard",
+        "status": "pass",
+        "detail": "BOARD ARENA\nQUẢN TRỊ HỆ THỐNG\n\nKHÔNG GIAN QUẢN TRỊ\n\nTổng quan\nBanner & sự kiện\nBảo trì trò chơi\nHiệu quả trò chơi\nNgười chơi\nLịch sử nạp\nƯu đãi nạp xu\nCấu hình thanh toán\nBảng xếp hạng\nRà soát giao dịch\n XU DEMO\n\nCổng ở môi trường Sandbox.\n\nTrở về sảnh game\nTRUNG TÂM ĐIỀU HÀNH\nqa_admin\n\nTHỐNG KÊ & PHÂN TÍCH\n\nTổng quan\n\nNắm bắt hoạt động. Theo dõi dòng xu. Hiểu người chơi.\n\nLàm mới\nTừ ngày\nĐến ngày\nSố ván tối thiểu để xếp hạng\n1 ván\n5 ván\n10 ván\n20 ván\n50 ván\nÁp dụng\nNgày báo cáo theo UTC · Cập nhật 17:31:18\nĐang xem xu demo. Xu demo / kiểm thử tách khỏi xu thật. Thu nạp chỉ tính đơn Live đã xác minh, theo số tiền sau ưu đãi; chưa trừ phí cổng hoặc hoàn tiền. Tiền cược và quỹ thắng không phải doanh thu nền tảng.\nThu nạp Live · thực thu VNĐ\n0 ₫\nĐơn đã xác nhận · chưa trừ phí cổng\nXu nạp của ví đang xem\n1.000\n1 giao dịch thành công\nVán bắt đầu trong kỳ\n0\n0 bàn đang chơi hiện tại\nTổng tài khoản\n3\n2 tài khoản đang online\nXu nạp theo ngày\n\nXu nạp được ghi nhận thành công của ví đang xem\n\n1.000\n12-01\n\nCẦN CHÚ Ý\n\n0\nTín hiệu cần rà soát\n\nĐối chiếu sổ xu, nạp dồn và kết quả có xu lặp lại.\n\nMở danh sách rà soát\nTrò chơi được yêu thích\n\nXếp theo số ván online bắt đầu trong kỳ\n\nXem 13 trò\nTrò chơi\tVán bắt đầu\tNgười chơi\tHoàn thành\tTổng xu đặt\tPhí bàn\n01Cờ vua\t0\t0\t0\t0 xu\t0 ₫\n02Cờ tướng\t0\t0\t0\t0 xu\t0 ₫\n03Cờ vây\t0\t0\t0\t0 xu\t0 ₫\n04Cờ caro\t0\t0\t0\t0 xu\t0 ₫\n05Cờ thế\t0\t0\t0\t0 xu\t0 ₫\n06Cờ cá ngựa\t0\t0\t0\t0 xu\t0 ₫\n07Ô ăn quan\t0\t0\t0\t0 xu\t0 ₫\n08Cờ chém\t0\t0\t0\t0 xu\t0 ₫\n09Cờ úp\t0\t0\t0\t0 xu\t0 ₫\n10Cờ tỷ phú\t0\t0\t0\t0 xu\t0 ₫\n11Shogi\t0\t0\t0\t0 xu\t0 ₫\n12Cờ Đam\t0\t0\t0\t0 xu\t0 ₫\n13Othello\t0\t0\t0\t0 xu\t0 ₫\nBOARD ARENA · ADMIN\nSQLite · 13 game online · XU DEMO"
+      },
+      {
+        "name": "admin-mobile",
+        "status": "pass",
+        "detail": {
+          "view": 393,
+          "scroll": 378
+        }
+      },
+      {
+        "name": "admin-tab-Tổng quan",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Banner & sự kiện",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Bảo trì trò chơi",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Hiệu quả trò chơi",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Người chơi",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Lịch sử nạp",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Ưu đãi nạp xu",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Cấu hình thanh toán",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Bảng xếp hạng",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "admin-tab-Rà soát giao dịch",
+        "status": "pass",
+        "detail": {
+          "alerts": []
+        }
+      },
+      {
+        "name": "maintenance-on-off",
+        "status": "pass",
+        "detail": "on/off saved"
+      },
+      {
+        "name": "banner-upload",
+        "status": "pass",
+        "detail": "Draft image uploaded"
+      },
+      {
+        "name": "wallet-admin-adjust-and-lock",
+        "status": "pass",
+        "detail": "Credit, partial lock, unlock through UI"
+      },
+      {
+        "name": "wallet-demo-topup-ui",
+        "status": "pass",
+        "detail": 4000
+      },
+      {
+        "name": "online-chess",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-xiangqi",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-go",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-gomoku",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-ludo",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-oanquan",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-cochem",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-coup",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-tycoon",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-shogi",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-checkers",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-othello",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "online-cothe",
+        "status": "pass",
+        "detail": {
+          "version": 2,
+          "matched": true,
+          "broken": [],
+          "finished": "finished"
+        }
+      },
+      {
+        "name": "logout",
+        "status": "pass",
+        "detail": 401
+      },
+      {
+        "name": "register-ui",
+        "status": "pass"
+      },
+      {
+        "name": "login-reject-wrong-password",
+        "status": "pass"
+      },
+      {
+        "name": "login-ui",
+        "status": "pass"
+      },
+      {
+        "name": "logout-ui",
+        "status": "pass"
+      }
+    ],
+    "errors": []
+  },
+  "staticChecks": {
+    "typescriptErrors": 255,
+    "eslintErrors": 185,
+    "eslintWarnings": 10,
+    "productionBuild": "FAILED: TypeScript errors",
+    "vitePackaging": "BLOCKED: Windows security rejected esbuild.exe as virus or potentially unwanted software; protection not disabled"
+  },
+  "mcp": {
+    "node_repl": "Available; tool invoked successfully",
+    "playwright": "Configured in Codex but namespace unavailable in this session. Used cached local Playwright with isolated Edge over CDP as fallback.",
+    "filesystem": "Configured root D:\\nodejs does not match this project. Configuration was inspected, not changed."
+  },
+  "environment": {
+    "backend": "isolated API with SQLite :memory:",
+    "frontend": "Existing ui_chess/dist, built 2026-11-20. NOT a freshly compiled source build.",
+    "browser": "Local Edge headless, isolated profile, 1366x900 desktop / 393x852 mobile",
+    "accounts": "qa_admin, qa_player_a, qa_player_b and temporary registration accounts; memory only"
+  },
+  "limits": [
+    "Browser tests exercised the existing packaged UI because fresh compilation is blocked.",
+    "Offline: opening and rendering all 13 games, images and viewport checks; not every game played to completion in UI. Rule tests include game simulations and edge cases.",
+    "Online: UI create/join/resign; first legal command sent via authenticated HTTP, followed by two-client canonical-state comparison and rendered-board check.",
+    "Payment provider tests use mocked sandbox responses and signed webhook fixtures. No live merchant charge, bank settlement or real-money refund was performed.",
+    "UI tested: demo topup, register/login/logout, denied admin access, 10 admin tabs, maintenance toggle, banner draft upload, credit/partial-lock/unlock. Other admin mutations are covered through automated API tests or read-only UI navigation.",
+    "No load/concurrency-at-scale test, external public hosting test, exhaustive accessibility audit, or full penetration test.",
+    "MCP configuration was not rewritten or reloaded."
+  ]
+}

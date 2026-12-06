@@ -1,0 +1,12 @@
+{
+  "browserScripts": 63,
+  "backendModules": 10,
+  "exactDownload": true,
+  "builtWorld": {
+    "kind": "world",
+    "author": "World Builder",
+    "license": "CC-BY-4.0",
+    "chunks": 1
+  },
+  "noPrivateFields": true
+}

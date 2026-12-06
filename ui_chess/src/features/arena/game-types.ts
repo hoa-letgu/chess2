@@ -4,6 +4,7 @@ export const ARENA_GAMES = {
   tycoon: 'Cờ tỷ phú', shogi: 'Shogi', checkers: 'Cờ Đam', othello: 'Othello',
 } as const;
 export type ArenaGame = keyof typeof ARENA_GAMES;
+export type LibraryGame = ArenaGame | 'wormzilla' | 'oceaneater' | 'tictactoe' | 'blockhaven' | 'blockcrush';
 export type ClassicGame = 'chess' | 'xiangqi' | 'go' | 'gomoku' | 'cothe';
 export function isArenaGame(value: string): value is ArenaGame { return Object.hasOwn(ARENA_GAMES, value); }
 export function isClassicGame(value: ArenaGame): value is ClassicGame { return ['chess', 'xiangqi', 'go', 'gomoku', 'cothe'].includes(value); }

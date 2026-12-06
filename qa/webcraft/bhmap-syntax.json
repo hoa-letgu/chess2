@@ -1,0 +1,22 @@
+{
+  "browserScripts": 57,
+  "worker": true,
+  "checkedBackendModules": [
+    "api/blockhaven/routes.js",
+    "api/blockhaven/importer/schema.js",
+    "api/blockhaven/importer/minecraft.js",
+    "api/blockhaven/importer/worker.js",
+    "api/blockhaven/importer/routes.js",
+    "api/blockhaven/bhmap/cli.mjs",
+    "api/blockhaven/bhmap/converter.js",
+    "api/blockhaven/bhmap/json.js",
+    "api/blockhaven/bhmap/privacy.js",
+    "api/blockhaven/bhmap/validation.js"
+  ],
+  "optionalMissing": [
+    "assets/vanilla/tex.js",
+    "assets/vanilla/snd.js",
+    "assets/vanilla/biomes.js",
+    "assets/vanilla/worldgen.js"
+  ]
+}

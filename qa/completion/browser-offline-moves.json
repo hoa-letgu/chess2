@@ -1,0 +1,1 @@
+{"checks":[{"name":"Legal player move and bot response chess","pass":true},{"name":"Legal player move and bot response xiangqi","pass":true},{"name":"Legal player move and bot response go","pass":true},{"name":"Legal player move and bot response gomoku","pass":true},{"name":"No runtime exceptions","pass":true}],"errors":[]}

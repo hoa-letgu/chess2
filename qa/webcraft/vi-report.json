@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "stage": 2,
+  "locale": "vi",
+  "unitTests": {
+    "passed": 6,
+    "failed": 0
+  },
+  "syntax": {
+    "scripts": 40,
+    "failed": 0
+  },
+  "registry": {
+    "blocks": 460,
+    "items": 752,
+    "idsSha256": "3a5a93d80204e4fd1aa43b82da6cb7eb1d88a27b8217cd7bba38f547a538ebf9",
+    "untranslatedLabels": 0
+  },
+  "browserChecks": [
+    "title",
+    "video settings",
+    "audio settings",
+    "controls",
+    "minimap settings",
+    "credits",
+    "about",
+    "legacy WebCraft save load",
+    "inventory",
+    "minimap",
+    "world map",
+    "F3",
+    "Vietnamese creative search",
+    "technical ID search",
+    "custom Unicode world name survives reload"
+  ],
+  "search": {
+    "vietnamese": "kim cương",
+    "technicalId": "diamond",
+    "results": 13,
+    "tooltip": "Quặng kim cương"
+  },
+  "saveRoundTrip": {
+    "name": "QA Tiếng Việt 世界 ${1}",
+    "seed": 12345,
+    "worldVersion": 2,
+    "mode": "creative"
+  },
+  "layout": {
+    "desktop": [
+      1280,
+      800
+    ],
+    "smallViewport": [
+      390,
+      844
+    ],
+    "buttonOverflow": 0,
+    "horizontalOverflow": false
+  },
+  "knownResource404": [
+    "assets/vanilla/tex.js",
+    "assets/vanilla/snd.js",
+    "assets/vanilla/biomes.js",
+    "assets/vanilla/worldgen.js"
+  ],
+  "limitations": [
+    "No real mobile gameplay or performance benchmark",
+    "NPC labels/registry and static UI coverage checked, not every NPC encounter or plugin gameplay branch",
+    "Synthetic Escape/pointer-lock automation varies; layout checks used reload/menu UI"
+  ]
+}

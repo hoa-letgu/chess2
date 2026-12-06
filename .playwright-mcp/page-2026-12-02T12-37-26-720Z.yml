@@ -1,0 +1,64 @@
+- generic [active]:
+  - generic:
+    - region "Notifications alt+T"
+    - main [ref=f1e1]:
+      - generic "Thế giới Blockhaven 3D" [ref=f1e3]
+      - generic:
+        - button "Sảnh game" [ref=f1e4] [cursor=pointer]
+        - link "BLOCK HAVEN" [ref=f1e8] [cursor=pointer]:
+          - /url: "#"
+          - text: BLOCK
+          - generic [ref=f1e12]: HAVEN
+        - generic [ref=f1e13]:
+          - button "Chọn nhân vật" [ref=f1e14] [cursor=pointer]:
+            - generic [aria-hidden] [ref=f1e15]: ☺
+          - button "Lưu thế giới" [ref=f1e16] [cursor=pointer]
+          - button "Tạm dừng" [ref=f1e21] [cursor=pointer]
+      - generic [aria-hidden]: +
+      - generic:
+        - generic: Sân sáng tạo SÁNG TẠO
+        - generic: Đi bộ · Space để nhảy
+        - generic: Thuyền trưởng
+        - generic: X 35.3 · Y 11.0 · Z 38.5
+        - generic: Ban ngày · Đã đào 0 · Đã đặt 0
+      - generic: Cỏ · Cỏ đang chọn
+      - button "Bấm để điều khiển chuột · Esc để nghỉ" [ref=f1e25] [cursor=pointer]
+      - group "Thanh vật liệu" [ref=f1e31]:
+        - 'button "Ô 1: Cỏ" [pressed] [ref=f1e32] [cursor=pointer]':
+          - generic [ref=f1e33]: "1"
+          - generic [ref=f1e35]: ∞
+        - 'button "Ô 2: Đất" [ref=f1e36] [cursor=pointer]':
+          - generic [ref=f1e37]: "2"
+          - generic [ref=f1e39]: ∞
+        - 'button "Ô 3: Đá" [ref=f1e40] [cursor=pointer]':
+          - generic [ref=f1e41]: "3"
+          - generic [ref=f1e43]: ∞
+        - 'button "Ô 4: Gỗ" [ref=f1e44] [cursor=pointer]':
+          - generic [ref=f1e45]: "4"
+          - generic [ref=f1e47]: ∞
+        - 'button "Ô 5: Cát" [ref=f1e48] [cursor=pointer]':
+          - generic [ref=f1e49]: "5"
+          - generic [ref=f1e51]: ∞
+        - 'button "Ô 6: Ván gỗ" [ref=f1e52] [cursor=pointer]':
+          - generic [ref=f1e53]: "6"
+          - generic [ref=f1e55]: ∞
+        - 'button "Ô 7: Gạch" [ref=f1e56] [cursor=pointer]':
+          - generic [ref=f1e57]: "7"
+          - generic [ref=f1e59]: ∞
+        - 'button "Ô 8: Kính" [ref=f1e60] [cursor=pointer]':
+          - generic [ref=f1e61]: "8"
+          - generic [ref=f1e63]: ∞
+      - status: Đã lưu thế giới trên thiết bị.
+      - generic [ref=f1e64]:
+        - button "Bật bay" [ref=f1e65] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e66]: ↕
+          - generic [ref=f1e67]: Bật bay · Z
+        - button "Đào khối" [ref=f1e68] [cursor=pointer]:
+          - generic [ref=f1e73]: Đào / đánh
+        - button "Đặt khối" [ref=f1e74] [cursor=pointer]
+        - button "Mở túi đồ" [ref=f1e79] [cursor=pointer]:
+          - generic [ref=f1e84]: Túi đồ
+      - complementary "Thông số đồ họa":
+        - button "Góc nhìn thứ nhất" [ref=f1e85] [cursor=pointer]
+        - 'button "Chất lượng: Tự động" [ref=f1e86] [cursor=pointer]'
+        - generic: WebGPU · 60 FPS · 11 draws48/48 chunks · 0 chờ · 266 tam giácRAM 30 MB · mesh 0.9 ms · nét 100%

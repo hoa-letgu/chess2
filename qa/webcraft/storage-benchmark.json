@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "node": "v22.18.0",
+  "platform": "win32",
+  "cpu": "13th Gen Intel(R) Core(TM) i3-1315U",
+  "backend": "SQLite :memory:, native deflate level 1",
+  "scenario": "8 synthetic layered chunks; not real terrain traversal or FPS benchmark",
+  "chunks": 8,
+  "rawBytes": 2359296,
+  "wireJsonBytes": 3164454,
+  "compressedBlobBytes": 12384,
+  "stageMs": 20.70939999999996,
+  "commitMs": 0.5124000000000706
+}

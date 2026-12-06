@@ -1,0 +1,90 @@
+TAP version 13
+# Subtest: every original display candidate has Vietnamese text and preserves all interpolations
+ok 1 - every original display candidate has Vietnamese text and preserves all interpolations
+  ---
+  duration_ms: 11.0599
+  type: 'test'
+  ...
+# Subtest: formatter preserves user names, markup escaping and replacement-like characters
+ok 2 - formatter preserves user names, markup escaping and replacement-like characters
+  ---
+  duration_ms: 0.516
+  type: 'test'
+  ...
+# Subtest: Vietnamese catalog covers exactly the original block and item keys
+ok 3 - Vietnamese catalog covers exactly the original block and item keys
+  ---
+  duration_ms: 1.5838
+  type: 'test'
+  ...
+# Subtest: terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+ok 4 - terrain, meshing, collision-independent registries and license files remain byte-identical to upstream
+  ---
+  duration_ms: 729.6481
+  type: 'test'
+  ...
+# Subtest: all localized source calls reference a catalog entry; IDs and save schema are untouched
+ok 5 - all localized source calls reference a catalog entry; IDs and save schema are untouched
+  ---
+  duration_ms: 825.0495
+  type: 'test'
+  ...
+# Subtest: gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+ok 6 - gameplay modules differ only by presentation lookups, not algorithms, IDs or numeric constants
+  ---
+  duration_ms: 6345.374
+  type: 'test'
+  ...
+# Subtest: creative pirate kit uses existing items and refilling does not duplicate existing stacks
+ok 7 - creative pirate kit uses existing items and refilling does not duplicate existing stacks
+  ---
+  duration_ms: 23.6082
+  type: 'test'
+  ...
+# Subtest: existing named stacks and full inventories are preserved
+ok 8 - existing named stacks and full inventories are preserved
+  ---
+  duration_ms: 12.7722
+  type: 'test'
+  ...
+# Subtest: survival, other worlds and multiplayer cannot receive this creative kit
+ok 9 - survival, other worlds and multiplayer cannot receive this creative kit
+  ---
+  duration_ms: 11.1958
+  type: 'test'
+  ...
+# (node:12948) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: local storage open failure rejects visibly instead of hanging or showing an empty world list
+ok 10 - local storage open failure rejects visibly instead of hanging or showing an empty world list
+  ---
+  duration_ms: 7.0337
+  type: 'test'
+  ...
+# Subtest: incomplete collection is never published; unchanged chunks are not resent
+ok 11 - incomplete collection is never published; unchanged chunks are not resent
+  ---
+  duration_ms: 197.6262
+  type: 'test'
+  ...
+# Subtest: lost acknowledgment retains a durable batch, retry commits exactly once
+ok 12 - lost acknowledgment retains a durable batch, retry commits exactly once
+  ---
+  duration_ms: 186.218
+  type: 'test'
+  ...
+# Subtest: edits arriving during an in-flight commit remain pending and survive the next commit
+ok 13 - edits arriving during an in-flight commit remain pending and survive the next commit
+  ---
+  duration_ms: 186.5586
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8838.2636

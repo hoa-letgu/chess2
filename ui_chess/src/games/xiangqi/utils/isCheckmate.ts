@@ -1,17 +1,6 @@
-export function isCheckmate(board, side) {
-  if (!isInCheck(board, side)) return false;
-
-  const moves = generateLegalMoves(board, side);
-
-  for (const mv of moves) {
-    const clone = cloneBoard(board);
-    clone[mv.to.r][mv.to.c] = clone[mv.from.r][mv.from.c];
-    clone[mv.from.r][mv.from.c] = null;
-
-    if (!isInCheck(clone, side)) {
-      return false; // Có nước thoát
-    }
-  }
-
-  return true; // Không có nước thoát nào
+import { isInCheck } from './isInCheck';
+import { generateAllMoves } from './rules';
+import type { XiangqiPieceKey } from './pieces';
+export function isCheckmate(board:(XiangqiPieceKey|null|'')[][],side:'red'|'black'){
+  return isInCheck(board,side)&&generateAllMoves(board,side).length===0;
 }

@@ -1,3 +1,5 @@
+import type { PlayerMoveOptions } from '@/games/common/ui-types';
+import type { Square } from 'chess.js';
 // src/games/chess/hooks/usePlayerMove.ts
 import { useState } from "react";
 import { Chess } from "chess.js";
@@ -17,8 +19,8 @@ export function usePlayerMove({
   setIsAnimating,   // ⭐ Thêm mới
   isJoiningRef,
 
-}) {
-  const [selectedSquare, setSelectedSquare] = useState<string | null>(null);
+}: PlayerMoveOptions) {
+  const [selectedSquare, setSelectedSquare] = useState<Square | null>(null);
   const [legalTargets, setLegalTargets] = useState<string[]>([]);
   const [movingPiece, setMovingPiece] = useState<any>(null);
   const [movingPath, setMovingPath] = useState<any[]>([]);
@@ -35,7 +37,9 @@ export function usePlayerMove({
 	  setHidePiece(null);
 	  setIsAnimating(false);
 	};
-  const handleSquareClick = (square: string) => {
+  const handleSquareClick = (rawSquare: string) => {
+    if(!/^[a-h][1-8]$/.test(rawSquare))return;
+    const square=rawSquare as Square;
 	if (mode === "botvsbot") return; // ignore click
 
 	if (isJoiningRef.current) {
@@ -84,6 +88,7 @@ export function usePlayerMove({
     }
 
     const piece = game.get(from);
+    if(!piece)return;
     let promotion: string | undefined = undefined;
 
     if (piece.type === "p" && (to[1] === "1" || to[1] === "8"))

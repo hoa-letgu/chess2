@@ -1,0 +1,11 @@
+{
+  "runtime": "v22.18.0",
+  "device": "Windows Node worker; not a GPU/FPS benchmark",
+  "seed": 12345,
+  "cellsPerColumn": 98304,
+  "rawBytes": 294912,
+  "gzipBytes": 4400,
+  "reductionPercent": 98.51,
+  "scenarioMs": 785,
+  "terrain": "pinned WebCraft core, negative-coordinate determinism"
+}

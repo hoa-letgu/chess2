@@ -1,0 +1,186 @@
+{
+  "ui": "prebuilt 2026-11-20",
+  "results": [
+    {
+      "name": "catalog-13",
+      "status": "pass",
+      "detail": true
+    },
+    {
+      "name": "offline-chess",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 393
+        }
+      }
+    },
+    {
+      "name": "offline-xiangqi",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 393
+        }
+      }
+    },
+    {
+      "name": "offline-go",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-gomoku",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 393
+        }
+      }
+    },
+    {
+      "name": "offline-ludo",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-oanquan",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-cochem",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-coup",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-tycoon",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-shogi",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-checkers",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-othello",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "offline-cothe",
+      "status": "pass",
+      "detail": {
+        "boardCount": 1,
+        "broken": [],
+        "size": {
+          "view": 393,
+          "scroll": 378
+        }
+      }
+    },
+    {
+      "name": "admin-denied-player",
+      "status": "pass",
+      "detail": "Normal player denied"
+    },
+    {
+      "name": "admin-dashboard",
+      "status": "pass",
+      "detail": "BOARD ARENA\nQUẢN TRỊ HỆ THỐNG\n\nKHÔNG GIAN QUẢN TRỊ\n\nTổng quan\nBanner & sự kiện\nBảo trì trò chơi\nHiệu quả trò chơi\nNgười chơi\nLịch sử nạp\nƯu đãi nạp xu\nCấu hình thanh toán\nBảng xếp hạng\nRà soát giao dịch\n XU DEMO\n\nCổng ở môi trường Sandbox.\n\nTrở về sảnh game\nTRUNG TÂM ĐIỀU HÀNH\nqa_admin\n\nTHỐNG KÊ & PHÂN TÍCH\n\nTổng quan\n\nNắm bắt hoạt động. Theo dõi dòng xu. Hiểu người chơi.\n\nLàm mới\nTừ ngày\nĐến ngày\nSố ván tối thiểu để xếp hạng\n1 ván\n5 ván\n10 ván\n20 ván\n50 ván\nÁp dụng\nNgày báo cáo theo UTC · Cập nhật 17:31:18\nĐang xem xu demo. Xu demo / kiểm thử tách khỏi xu thật. Thu nạp chỉ tính đơn Live đã xác minh, theo số tiền sau ưu đãi; chưa trừ phí cổng hoặc hoàn tiền. Tiền cược và quỹ thắng không phải doanh thu nền tảng.\nThu nạp Live · thực thu VNĐ\n0 ₫\nĐơn đã xác nhận · chưa trừ phí cổng\nXu nạp của ví đang xem\n1.000\n1 giao dịch thành công\nVán bắt đầu trong kỳ\n0\n0 bàn đang chơi hiện tại\nTổng tài khoản\n3\n2 tài khoản đang online\nXu nạp theo ngày\n\nXu nạp được ghi nhận thành công của ví đang xem\n\n1.000\n12-01\n\nCẦN CHÚ Ý\n\n0\nTín hiệu cần rà soát\n\nĐối chiếu sổ xu, nạp dồn và kết quả có xu lặp lại.\n\nMở danh sách rà soát\nTrò chơi được yêu thích\n\nXếp theo số ván online bắt đầu trong kỳ\n\nXem 13 trò\nTrò chơi\tVán bắt đầu\tNgười chơi\tHoàn thành\tTổng xu đặt\tPhí bàn\n01Cờ vua\t0\t0\t0\t0 xu\t0 ₫\n02Cờ tướng\t0\t0\t0\t0 xu\t0 ₫\n03Cờ vây\t0\t0\t0\t0 xu\t0 ₫\n04Cờ caro\t0\t0\t0\t0 xu\t0 ₫\n05Cờ thế\t0\t0\t0\t0 xu\t0 ₫\n06Cờ cá ngựa\t0\t0\t0\t0 xu\t0 ₫\n07Ô ăn quan\t0\t0\t0\t0 xu\t0 ₫\n08Cờ chém\t0\t0\t0\t0 xu\t0 ₫\n09Cờ úp\t0\t0\t0\t0 xu\t0 ₫\n10Cờ tỷ phú\t0\t0\t0\t0 xu\t0 ₫\n11Shogi\t0\t0\t0\t0 xu\t0 ₫\n12Cờ Đam\t0\t0\t0\t0 xu\t0 ₫\n13Othello\t0\t0\t0\t0 xu\t0 ₫\nBOARD ARENA · ADMIN\nSQLite · 13 game online · XU DEMO"
+    },
+    {
+      "name": "admin-mobile",
+      "status": "pass",
+      "detail": {
+        "view": 393,
+        "scroll": 378
+      }
+    }
+  ],
+  "errors": [],
+  "failures": []
+}

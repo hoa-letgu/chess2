@@ -1,0 +1,15 @@
+- generic [ref=f12e31]:
+  - heading "创建新的世界" [level=2] [ref=f12e32]
+  - generic [ref=f12e33]:
+    - text: 世界名称
+    - textbox "世界名称" [ref=f12e34]: 新的世界
+  - generic [ref=f12e35]:
+    - button "游戏模式：生存" [ref=f12e36] [cursor=pointer]
+    - button "难度：普通" [ref=f12e37] [cursor=pointer]
+  - generic [ref=f12e38]: 探索神秘的世界，建造、收集、合成并与怪物战斗。
+  - generic [ref=f12e39]:
+    - button "允许作弊（命令）：开" [ref=f12e40] [cursor=pointer]
+    - button "更多世界选项..." [ref=f12e41] [cursor=pointer]
+  - generic [ref=f12e42]:
+    - button "创建新的世界" [ref=f12e43] [cursor=pointer]
+    - button "取消" [ref=f12e44] [cursor=pointer]

@@ -1,0 +1,39 @@
+ui_chess/src/games/chess/ChessGame.tsx(151,10): error TS6133: 'setupText' is declared but its value is never read.
+ui_chess/src/games/chess/ChessGame.tsx(151,21): error TS6133: 'setSetupText' is declared but its value is never read.
+ui_chess/src/games/chess/ChessGame.tsx(154,10): error TS6133: 'roomList' is declared but its value is never read.
+ui_chess/src/games/chess/ChessGame.tsx(155,10): error TS6133: 'newRoomName' is declared but its value is never read.
+ui_chess/src/games/chess/ChessGame.tsx(155,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+ui_chess/src/games/chess/ChessGame.tsx(474,13): error TS2345: Argument of type '() => (() => Socket<DefaultEventsMap, DefaultEventsMap>) | undefined' is not assignable to parameter of type 'EffectCallback'.
+  Type '(() => Socket<DefaultEventsMap, DefaultEventsMap>) | undefined' is not assignable to type 'void | Destructor'.
+    Type '() => Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'void | Destructor'.
+      Type '() => Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'Destructor'.
+        Type 'Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'void | { [UNDEFINED_VOID_ONLY]: never; }'.
+ui_chess/src/games/chess/components/GameResultPopup.tsx(2,1): error TS6133: 'React' is declared but its value is never read.
+ui_chess/src/games/chess/components/PromotionPopup.tsx(2,1): error TS6133: 'React' is declared but its value is never read.
+ui_chess/src/games/chess/components/SettingsDialog.tsx(5,1): error TS6133: 'Switch' is declared but its value is never read.
+ui_chess/src/games/chess/utils/chessEngine.ts(159,10): error TS6133: 'orderMoves' is declared but its value is never read.
+ui_chess/src/games/go/components/RoomSettingsGo.tsx(2,1): error TS6192: All imports in import declaration are unused.
+ui_chess/src/games/go/GoGame.tsx(39,10): error TS6133: 'roomList' is declared but its value is never read.
+ui_chess/src/games/go/GoGame.tsx(40,10): error TS6133: 'newRoomName' is declared but its value is never read.
+ui_chess/src/games/go/GoGame.tsx(40,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+ui_chess/src/games/go/hooks/useGoBot.ts(26,30): error TS2345: Argument of type 'Board' is not assignable to parameter of type 'GoState'.
+  Type 'Stone[][]' is missing the following properties from type 'GoState': board, turn, history
+ui_chess/src/games/go/utils/goCandidates.ts(2,22): error TS6196: 'Stone' is declared but never used.
+ui_chess/src/games/go/utils/liberties.ts(4,7): error TS6133: 'DIRS' is declared but its value is never read.
+ui_chess/src/games/go/utils/liberties.ts(24,19): error TS2304: Cannot find name 'externalVisited'.
+ui_chess/src/games/go/utils/liberties.ts(65,38): error TS2554: Expected 3 arguments, but got 4.
+ui_chess/src/games/gomoku/components/RoomSettingsGomoku.tsx(3,1): error TS6133: 'React' is declared but its value is never read.
+ui_chess/src/games/gomoku/GomokuGame.tsx(42,10): error TS6133: 'newRoomName' is declared but its value is never read.
+ui_chess/src/games/gomoku/GomokuGame.tsx(42,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+ui_chess/src/games/gomoku/GomokuGame.tsx(43,10): error TS6133: 'roomList' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(33,8): error TS6133: 'fen' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(42,10): error TS6133: 'roomList' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(43,10): error TS6133: 'newRoomName' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(43,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(45,10): error TS6133: 'connected' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(45,21): error TS6133: 'setConnected' is declared but its value is never read.
+ui_chess/src/games/xiangqi/XiangqiGame.tsx(99,14): error TS2345: Argument of type '("" | XiangqiPieceKey | null)[][]' is not assignable to parameter of type 'SetStateAction<(XiangqiPieceKey | null)[][]>'.
+  Type '("" | XiangqiPieceKey | null)[][]' is not assignable to type '(XiangqiPieceKey | null)[][]'.
+    Type '("" | XiangqiPieceKey | null)[]' is not assignable to type '(XiangqiPieceKey | null)[]'.
+      Type '"" | XiangqiPieceKey | null' is not assignable to type 'XiangqiPieceKey | null'.
+        Type '""' is not assignable to type 'XiangqiPieceKey | null'.

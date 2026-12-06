@@ -1,0 +1,4 @@
+[     112ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5186/assets/vanilla/tex.js?v=202610041600:1
+[     124ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5186/assets/vanilla/snd.js?v=202610041600:1
+[     145ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5186/assets/vanilla/biomes.js?v=202610041600:1
+[     147ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5186/assets/vanilla/worldgen.js?v=202610041600:1

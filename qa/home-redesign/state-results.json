@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "Maintenance hides game card",
+      "pass": true
+    },
+    {
+      "name": "Practice chooses an available game during maintenance",
+      "pass": true
+    },
+    {
+      "name": "All-maintenance state",
+      "pass": true
+    },
+    {
+      "name": "Unavailable quick-start disabled",
+      "pass": true
+    },
+    {
+      "name": "Account remains accessible during maintenance",
+      "pass": true
+    },
+    {
+      "name": "API failure has retry action",
+      "pass": true
+    },
+    {
+      "name": "API failure distinguished from maintenance",
+      "pass": true
+    },
+    {
+      "name": "Admin promotional content retained",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 1024",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 820",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 768",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 390",
+      "pass": true
+    },
+    {
+      "name": "Final layout no overflow 320",
+      "pass": true
+    }
+  ],
+  "fixtureMode": "Browser network mocks for maintenance, API failure and admin banner; no production data changed."
+}

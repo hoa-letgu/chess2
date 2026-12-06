@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {getGroup,removeDeadGroups} from '../../ui_chess/src/games/go/utils/liberties';
+import {applyMove} from '../../ui_chess/src/games/go/utils/goEngine';
+import {initialBoard} from '../../ui_chess/src/games/xiangqi/utils/initialBoard';
+import {generateAllMoves} from '../../ui_chess/src/games/xiangqi/utils/rules';
+import {isCheckmate} from '../../ui_chess/src/games/xiangqi/utils/isCheckmate';
+assert.equal(getGroup([['black',null,null],[null,null,null],[null,null,null]],0,0).liberties,2);
+assert.equal(removeDeadGroups([['black','white',null],['white',null,null],[null,null,null]],'black')[0][0],null);
+const empty=Array.from({length:3},()=>Array(3).fill(null));
+const result=applyMove({board:empty,turn:'black',history:[]},1,1);
+assert.equal(result.ok,true);assert.ok(Array.isArray(result.state?.board));assert.equal(result.state?.board[1][1],'black');
+assert.ok(generateAllMoves(initialBoard,'red').length>0);assert.equal(isCheckmate(initialBoard,'red'),false);
+console.log('Legacy Go and Xiangqi utility checks passed');

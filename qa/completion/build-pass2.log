@@ -1,0 +1,215 @@
+src/games/chess/ChessGame.tsx(151,10): error TS6133: 'setupText' is declared but its value is never read.
+src/games/chess/ChessGame.tsx(151,21): error TS6133: 'setSetupText' is declared but its value is never read.
+src/games/chess/ChessGame.tsx(154,10): error TS6133: 'roomList' is declared but its value is never read.
+src/games/chess/ChessGame.tsx(155,10): error TS6133: 'newRoomName' is declared but its value is never read.
+src/games/chess/ChessGame.tsx(155,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+src/games/chess/ChessGame.tsx(406,13): error TS18047: 'socket' is possibly 'null'.
+src/games/chess/ChessGame.tsx(410,13): error TS18047: 'socket' is possibly 'null'.
+src/games/chess/ChessGame.tsx(474,13): error TS2345: Argument of type '() => (() => Socket<DefaultEventsMap, DefaultEventsMap>) | undefined' is not assignable to parameter of type 'EffectCallback'.
+  Type '(() => Socket<DefaultEventsMap, DefaultEventsMap>) | undefined' is not assignable to type 'void | Destructor'.
+    Type '() => Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'void | Destructor'.
+      Type '() => Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'Destructor'.
+        Type 'Socket<DefaultEventsMap, DefaultEventsMap>' is not assignable to type 'void | { [UNDEFINED_VOID_ONLY]: never; }'.
+src/games/chess/ChessGame.tsx(492,67): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(495,43): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(499,43): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(510,34): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(579,26): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(583,35): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(595,39): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/ChessGame.tsx(605,39): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/components/ChessBoard.tsx(105,18): error TS2503: Cannot find namespace 'JSX'.
+src/games/chess/components/ChessPopup.tsx(5,30): error TS7031: Binding element 'popup' implicitly has an 'any' type.
+src/games/chess/components/ChessPopup.tsx(5,47): error TS7031: Binding element '_setPopup' implicitly has an 'any' type.
+src/games/chess/components/GameResultPopup.tsx(2,1): error TS6133: 'React' is declared but its value is never read.
+src/games/chess/components/OnlineActions.tsx(28,53): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/components/OnlineActions.tsx(40,47): error TS2554: Expected 1 arguments, but got 2.
+src/games/chess/components/PopupModal.tsx(10,30): error TS7031: Binding element 'popup' implicitly has an 'any' type.
+src/games/chess/components/PopupModal.tsx(10,47): error TS7031: Binding element '_setPopup' implicitly has an 'any' type.
+src/games/chess/components/PromotionPopup.tsx(2,1): error TS6133: 'React' is declared but its value is never read.
+src/games/chess/components/SettingsDialog.tsx(4,1): error TS6133: 'Switch' is declared but its value is never read.
+src/games/chess/components/SettingsDialog.tsx(8,3): error TS7031: Binding element 'open' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(9,3): error TS7031: Binding element 'onClose' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(10,3): error TS7031: Binding element 'mode' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(11,3): error TS7031: Binding element 'setMode' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(12,11): error TS7031: Binding element '_roomId' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(13,3): error TS7031: Binding element 'setRoomId' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(14,3): error TS7031: Binding element 'socket' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(15,3): error TS7031: Binding element 'roomList' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(16,3): error TS7031: Binding element 'loadRooms' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(17,3): error TS7031: Binding element 'newRoomName' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(18,3): error TS7031: Binding element 'setNewRoomName' implicitly has an 'any' type.
+src/games/chess/components/SettingsDialog.tsx(76,32): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(6,3): error TS7031: Binding element 'mode' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(7,3): error TS7031: Binding element 'socket' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(8,3): error TS7031: Binding element 'roomId' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(9,3): error TS7031: Binding element 'setConnected' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(10,3): error TS7031: Binding element 'setOnlineColor' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(11,3): error TS7031: Binding element 'setFen' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(12,3): error TS7031: Binding element 'setHistory' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(13,3): error TS7031: Binding element 'setHistoryIndex' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(14,3): error TS7031: Binding element 'setLastMove' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(15,3): error TS7031: Binding element 'lastLocalMoveIdRef' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(16,3): error TS7031: Binding element 'resetAnimation' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(17,3): error TS7031: Binding element 'isJoiningRef' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(28,27): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/games/chess/hooks/useOnlineRoom.ts(52,27): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(7,3): error TS7031: Binding element 'fen' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(8,3): error TS7031: Binding element 'gameRef' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(9,3): error TS7031: Binding element 'history' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(10,3): error TS7031: Binding element 'historyIndex' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(11,3): error TS7031: Binding element 'pushState' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(12,3): error TS7031: Binding element 'mode' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(13,3): error TS7031: Binding element 'playerColor' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(14,3): error TS7031: Binding element 'onlineColor' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(15,3): error TS7031: Binding element 'setLastMove' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(16,3): error TS7031: Binding element 'onMoveApplied' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(17,3): error TS7031: Binding element 'setIsAnimating' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(18,3): error TS7031: Binding element 'isJoiningRef' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(69,34): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/games/chess/hooks/usePlayerMove.ts(78,30): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/games/chess/hooks/usePopup.ts(12,16): error TS2322: Type 'string' is not assignable to type 'null'.
+src/games/chess/hooks/usePopup.ts(12,44): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/chess/hooks/usePopup.ts(12,69): error TS2345: Argument of type '{ type: null; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': message, onAccept, onReject
+src/games/chess/hooks/useRoomSocket.ts(4,1): error TS6133: 'randomUUID1' is declared but its value is never read.
+src/games/chess/hooks/useRoomSocket.ts(4,29): error TS2307: Cannot find module '@/games/chess/utils/randomUUID1' or its corresponding type declarations.
+src/games/chess/hooks/useRoomSocket.ts(50,20): error TS2552: Cannot find name 'randomUUID'. Did you mean 'randomUUID1'?
+src/games/chess/hooks/useRoomSocket.ts(75,34): error TS7031: Binding element 'roomName' implicitly has an 'any' type.
+src/games/chess/hooks/useRoomSocket.ts(97,31): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/games/chess/hooks/useRoomSocket.ts(108,31): error TS7006: Parameter 'payload' implicitly has an 'any' type.
+src/games/chess/utils/chessEngine.ts(159,10): error TS6133: 'orderMoves' is declared but its value is never read.
+src/games/go/bot/go-bot.worker.ts(3,109): error TS2345: Argument of type 'number' is not assignable to parameter of type '5'.
+src/games/go/components/PopupModal.tsx(10,30): error TS7031: Binding element 'popup' implicitly has an 'any' type.
+src/games/go/components/PopupModal.tsx(10,47): error TS7031: Binding element '_setPopup' implicitly has an 'any' type.
+src/games/go/components/RoomSettingsGo.tsx(2,1): error TS6192: All imports in import declaration are unused.
+src/games/go/GoGame.tsx(39,10): error TS6133: 'roomList' is declared but its value is never read.
+src/games/go/GoGame.tsx(40,10): error TS6133: 'newRoomName' is declared but its value is never read.
+src/games/go/GoGame.tsx(40,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+src/games/go/hooks/useGoMove.ts(33,28): error TS2345: Argument of type 'PlayResult' is not assignable to parameter of type 'Board'.
+  Type 'PlayResult' is missing the following properties from type 'Stone[][]': length, pop, push, concat, and 29 more.
+src/games/go/hooks/useGoMove.ts(43,14): error TS2345: Argument of type 'PlayResult' is not assignable to parameter of type 'Board'.
+  Type 'PlayResult' is missing the following properties from type 'Stone[][]': length, pop, push, concat, and 29 more.
+src/games/go/utils/goBot.ts(2,15): error TS2305: Module '"./goEngine"' has no exported member 'GoState'.
+src/games/go/utils/goCandidates.ts(2,22): error TS6196: 'Stone' is declared but never used.
+src/games/go/utils/goEngine.ts(23,26): error TS2345: Argument of type 'PlayResult' is not assignable to parameter of type 'Board'.
+  Type 'PlayResult' is missing the following properties from type 'Stone[][]': length, pop, push, concat, and 29 more.
+src/games/go/utils/liberties.ts(4,7): error TS6133: 'DIRS' is declared but its value is never read.
+src/games/go/utils/liberties.ts(64,38): error TS2554: Expected 3 arguments, but got 4.
+src/games/gomoku/components/PopupModal.tsx(10,30): error TS7031: Binding element 'popup' implicitly has an 'any' type.
+src/games/gomoku/components/PopupModal.tsx(10,47): error TS7031: Binding element '_setPopup' implicitly has an 'any' type.
+src/games/gomoku/components/RoomSettingsGomoku.tsx(3,1): error TS6133: 'React' is declared but its value is never read.
+src/games/gomoku/GomokuGame.tsx(42,10): error TS6133: 'newRoomName' is declared but its value is never read.
+src/games/gomoku/GomokuGame.tsx(42,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+src/games/gomoku/GomokuGame.tsx(43,10): error TS6133: 'roomList' is declared but its value is never read.
+src/games/gomoku/GomokuGame.tsx(58,7): error TS18047: 'socket' is possibly 'null'.
+src/games/gomoku/GomokuGame.tsx(106,2): error TS2353: Object literal may only specify known properties, and 'resetGame' does not exist in type '{ enabled: boolean; socket: any; roomId: string | null; setBoard: (b: Cell[][]) => void; setTurn: (t: Cell) => void; setWinner: (w: Cell) => void; setPopup: (p: any) => void; setSeat: (s: Cell) => void; setRoomReady: (r: boolean) => void; }'.
+src/games/gomoku/GomokuGame.tsx(170,6): error TS18047: 'socket' is possibly 'null'.
+src/games/gomoku/hooks/useGomokuOnline.ts(70,13): error TS2304: Cannot find name 'createEmptyBoard'.
+src/games/gomoku/hooks/useGomokuState.ts(2,36): error TS2307: Cannot find module '../utils/types' or its corresponding type declarations.
+src/games/gomoku/hooks/useGomokuState.ts(15,14): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+src/games/gomoku/hooks/useGomokuState.ts(18,29): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/games/gomoku/hooks/useGomokuState.ts(22,13): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/games/xiangqi/components/PopupModal.tsx(10,30): error TS7031: Binding element 'popup' implicitly has an 'any' type.
+src/games/xiangqi/components/PopupModal.tsx(10,47): error TS7031: Binding element '_setPopup' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(14,3): error TS7031: Binding element 'showSettings' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(15,3): error TS7031: Binding element 'setShowSettings' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(16,3): error TS7031: Binding element 'mode' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(17,3): error TS7031: Binding element 'setMode' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(18,3): error TS7031: Binding element 'newRoomName' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(19,3): error TS7031: Binding element 'setNewRoomName' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(20,3): error TS7031: Binding element 'roomList' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(21,3): error TS7031: Binding element 'loadRooms' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(22,3): error TS7031: Binding element 'socket' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(23,3): error TS7031: Binding element 'setRoomId' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(24,3): error TS7031: Binding element 'resetBoardState' implicitly has an 'any' type.
+src/games/xiangqi/components/RoomSettings.tsx(109,32): error TS7006: Parameter 'room' implicitly has an 'any' type.
+src/games/xiangqi/utils/cloneBoard.ts(2,28): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/cloneBoard.ts(3,20): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/games/xiangqi/utils/isCheckmate.ts(1,29): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/isCheckmate.ts(1,36): error TS7006: Parameter 'side' implicitly has an 'any' type.
+src/games/xiangqi/utils/isCheckmate.ts(2,8): error TS2304: Cannot find name 'isInCheck'.
+src/games/xiangqi/utils/isCheckmate.ts(4,17): error TS2304: Cannot find name 'generateLegalMoves'.
+src/games/xiangqi/utils/isCheckmate.ts(7,19): error TS2304: Cannot find name 'cloneBoard'.
+src/games/xiangqi/utils/isCheckmate.ts(11,10): error TS2304: Cannot find name 'isInCheck'.
+src/games/xiangqi/utils/isInCheck.ts(3,27): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(25,21): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(25,28): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(25,31): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(52,21): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(52,28): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(52,31): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(81,22): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(81,29): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(81,32): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(115,19): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(115,26): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(115,29): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(146,21): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(146,28): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(146,31): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(177,20): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(177,27): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(177,30): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(216,21): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(216,28): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(216,31): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(247,24): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(247,31): error TS7006: Parameter 'r' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(247,34): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(263,32): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(270,26): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/moveGenerator.ts(311,43): error TS2345: Argument of type 'boolean | null | undefined' is not assignable to parameter of type 'boolean'.
+  Type 'undefined' is not assignable to type 'boolean'.
+src/games/xiangqi/utils/rules.ts(42,5): error TS2322: Type 'XiangqiPieceKey | null' is not assignable to type 'XiangqiPieceKey | undefined'.
+  Type 'null' is not assignable to type 'XiangqiPieceKey | undefined'.
+src/games/xiangqi/utils/utilsBoard.ts(23,28): error TS7006: Parameter 'board' implicitly has an 'any' type.
+src/games/xiangqi/utils/utilsBoard.ts(25,15): error TS7006: Parameter 'row' implicitly has an 'any' type.
+src/games/xiangqi/utils/utilsBoard.ts(26,15): error TS7006: Parameter 'cell' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(26,36): error TS2304: Cannot find name 'GameMode'.
+src/games/xiangqi/XiangqiGame.tsx(32,8): error TS6133: 'fen' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(41,10): error TS6133: 'roomList' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(42,10): error TS6133: 'newRoomName' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(42,23): error TS6133: 'setNewRoomName' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(44,10): error TS6133: 'connected' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(44,21): error TS6133: 'setConnected' is declared but its value is never read.
+src/games/xiangqi/XiangqiGame.tsx(87,25): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(121,13): error TS2345: Argument of type 'string' is not assignable to parameter of type 'SetStateAction<Side>'.
+src/games/xiangqi/XiangqiGame.tsx(143,13): error TS2345: Argument of type 'string' is not assignable to parameter of type 'SetStateAction<Side>'.
+src/games/xiangqi/XiangqiGame.tsx(153,22): error TS7031: Binding element 'from' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(153,28): error TS7031: Binding element 'to' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(153,32): error TS7031: Binding element 'piece' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(153,39): error TS7031: Binding element 'check' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(192,48): error TS2345: Argument of type 'any[]' is not assignable to parameter of type 'SetStateAction<never[]>'.
+  Type 'any[]' is not assignable to type 'never[]'.
+    Type 'any' is not assignable to type 'never'.
+src/games/xiangqi/XiangqiGame.tsx(219,5): error TS2554: Expected 1 arguments, but got 0.
+src/games/xiangqi/XiangqiGame.tsx(222,7): error TS2322: Type 'string' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(225,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(228,18): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(230,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(232,18): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(236,25): error TS7031: Binding element 'result' implicitly has an 'any' type.
+src/games/xiangqi/XiangqiGame.tsx(348,3): error TS2322: Type '({ from, to, piece, check }: { from: any; to: any; piece: any; check: any; }) => void' is not assignable to type '(move: { from: string; to: string; piece: XiangqiPieceKey; capture: XiangqiPieceKey | null; check?: boolean | undefined; }) => void'.
+  Types of parameters '__0' and 'move' are incompatible.
+    Type '{ from: string; to: string; piece: XiangqiPieceKey; capture: XiangqiPieceKey | null; check?: boolean | undefined; }' is not assignable to type '{ from: any; to: any; piece: any; check: any; }'.
+      Property 'check' is optional in type '{ from: string; to: string; piece: XiangqiPieceKey; capture: XiangqiPieceKey | null; check?: boolean | undefined; }' but required in type '{ from: any; to: any; piece: any; check: any; }'.
+src/games/xiangqi/XiangqiGame.tsx(407,7): error TS2322: Type 'string' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(409,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(413,18): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(415,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(422,18): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(461,34): error TS2367: This comparison appears to be unintentional because the types '"black"' and '"red"' have no overlap.
+src/games/xiangqi/XiangqiGame.tsx(534,7): error TS2322: Type 'string' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(537,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(538,6): error TS18047: 'socket' is possibly 'null'.
+src/games/xiangqi/XiangqiGame.tsx(539,15): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(541,7): error TS2322: Type '() => void' is not assignable to type 'null'.
+src/games/xiangqi/XiangqiGame.tsx(542,15): error TS2345: Argument of type '{ type: null; message: string; }' is not assignable to parameter of type 'SetStateAction<{ type: null; message: string; onAccept: null; onReject: null; }>'.
+  Type '{ type: null; message: string; }' is missing the following properties from type '{ type: null; message: string; onAccept: null; onReject: null; }': onAccept, onReject
+src/games/xiangqi/XiangqiGame.tsx(558,8): error TS18047: 'socket' is possibly 'null'.

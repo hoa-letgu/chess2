@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react';
 import { KingResultBadge } from '@/features/arena/KingResultBadge';
 import { useChessMotion } from '@/features/arena/useChessMotion';
 import { BoardSurface } from '@/features/arena/MatchSurface';
@@ -84,13 +85,13 @@ export function ChessBoard({
   movingPiece,
   // giữ để không phá props
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  movingPath,
+  movingPath: _movingPath,
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  movingStep,
+  movingStep: _movingStep,
   hidePiece,
   deadKingSquare,
   viewColor,
-  pieceTheme,
+  pieceTheme: _pieceTheme,
   onClick,
 
   // setup
@@ -102,7 +103,7 @@ export function ChessBoard({
   setupPick,
 }: Props) {
   const isWhiteView = viewColor === "w";
-  const squares: JSX.Element[] = [];
+  const squares: ReactElement[] = [];
 
   // ================================
   // đo kích thước bàn cờ (px)

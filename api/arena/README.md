@@ -97,3 +97,7 @@ Kiểm tra giao diện riêng: `node arena/test-support/admin-preview.mjs` dùng
 Xem [PAYMENTS.md](PAYMENTS.md) để tự cấu hình merchant trong admin, chọn Sandbox/Live, bật tắt kênh, quản lý khóa mã hóa và đăng ký webhook. Tỷ lệ mặc định theo yêu cầu là **1 VNĐ = 1 xu**. Các ví demo, kiểm thử và tiền thật được giữ riêng.
 
 Cờ thế: phòng hai người chọn sẵn bài tập, Đỏ chiếu liên tiếp để chiếu bí trong giới hạn; Đen hóa giải. Bàn 0 xu, trạng thái và kết quả lưu SQLite. Offline luyện tập riêng với máy và lưu sao trên thiết bị.
+
+## Hướng dẫn bổ sung
+
+Luật công bố, đồng hồ online, mã khôi phục cá nhân, sao lưu SQLite và hồ sơ/xem lại ván: xem [OPERATIONS.md](./OPERATIONS.md).

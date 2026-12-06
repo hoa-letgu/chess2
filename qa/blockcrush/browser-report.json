@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "report": {
+    "classicTapDragUndo": true,
+    "resumePause": true,
+    "puzzleSolveRotateNext": true,
+    "mobileTapDrag": true,
+    "viewports": [
+      {
+        "width": 390,
+        "scroll": 390
+      },
+      {
+        "width": 320,
+        "scroll": 320
+      },
+      {
+        "width": 768,
+        "scroll": 768
+      },
+      {
+        "width": 844,
+        "scroll": 844
+      }
+    ],
+    "assets": 200
+  },
+  "errors": []
+}

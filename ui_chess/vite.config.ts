@@ -13,9 +13,11 @@ export default defineConfig({
     },
   },
   server: {
-    host: "192.168.1.8", // hoặc true để mở tất cả địa chỉ mạng
+    host: true,          // Nhận kết nối localhost và mọi IP mạng hiện tại của máy
     port: 5173,           // tuỳ chỉnh nếu muốn
     proxy: {
+      "/blockhaven": { target: arenaTarget, changeOrigin: false },
+      "/api/blockhaven": { target: arenaTarget, changeOrigin: false },
       "/api/arena": { target: arenaTarget, changeOrigin: false },
       "/arena-socket": { target: arenaTarget, ws: true, changeOrigin: false },
       "/socket.io": { target: arenaTarget, ws: true, changeOrigin: false },

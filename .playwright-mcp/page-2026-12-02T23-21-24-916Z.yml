@@ -1,0 +1,12 @@
+- generic [ref=f12e123]:
+  - generic [ref=f12e124]: WEBCRAFT
+  - generic [ref=f12e125]: Wilderness Bound!
+  - generic [ref=f12e126]:
+    - button "单人游戏" [ref=f12e127] [cursor=pointer]
+    - button "多人游戏" [disabled] [ref=f12e128]
+    - button "关于本作与功能清单" [ref=f12e129] [cursor=pointer]
+    - generic [ref=f12e130]:
+      - button "选项..." [ref=f12e131] [cursor=pointer]
+      - button "制作人员与素材" [ref=f12e132] [cursor=pointer]
+  - generic [ref=f12e133]: WebCraft 网页版（参考 Java 版 26.3）
+  - generic [ref=f12e134]: 非官方作品，与 Mojang/Microsoft 无关

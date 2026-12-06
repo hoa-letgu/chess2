@@ -1,0 +1,64 @@
+project: Board Arena
+mode: redesign
+platform: web
+design_read:
+  surface_type: game lobby
+  audience: Vietnamese board-game players
+  visual_language: green-black and bone club
+style_policy:
+  preserve_existing: false
+  requested_change: professional homepage redesign with preserved game workflows
+adjustment_level:
+  level: 3
+  rationale: homepage layout refactor
+visual_dials:
+  layout_variance: 5
+  motion_intensity: 3
+  visual_density: 6
+source_provenance:
+  screenshots: [input/before-desktop.png]
+  source_files: [src/App.tsx, src/lobby.css, src/components/game-card.tsx]
+  external_references: [Taste Skill, Awesome Design PlayStation, Web Design Guidelines, Image2Code]
+visual_direction:
+  summary: Art-first game selection with consistent cards and immediate play actions
+tokens:
+  colors: {canvas: '#161c1a', sidebar: '#111714', surface: '#1f2725', ink: '#e3e2da', muted: '#aab7b0', accent: '#9fc7b8', border: '#34423b'}
+  typography: {display: Sora, body: Figtree, base: 16px, card: 22px, phone_hero: 36px}
+  spacing: [4, 8, 12, 16, 24, 32, 48]
+  radii: [8px, 12px, 20px]
+  motion: {entrance: 550ms, lift: 2px, zoom: 1.025}
+components:
+  navigation:
+    source: new
+    evidence: user request for homepage redesign
+    rationale: meaningful destinations replace numbered game rail
+  game_card:
+    source: derived
+    evidence: src/components/game-card.tsx
+    rationale: preserve game art and launch, unify geometry, add independent favorite action
+  mode_dialog:
+    source: observed
+    evidence: src/App.tsx
+    rationale: retain game-specific mode destinations and semantics
+iconography:
+  implementation_kit: lucide-react
+  evidence: existing package and source imports
+  limitations: no PlayStation marks or proprietary icon assets copied
+hero_or_stage:
+  applies: true
+  subject: generated ivory king and charcoal knight
+  background: deep green
+  constraints: live React text and actions, no screenshot as UI
+screens:
+  - name: Homepage
+    route: /
+    final_image: images/10-home-concept.png
+    states: [default, loading, error, maintenance, filtered, favorites, empty]
+    regions: [navigation, account, hero, benefits, promotions, library, footer]
+implementation_constraints:
+  - Preserve existing API and all game rules
+  - Preserve maintenance filtering and promotions
+  - Local favorites only
+  - Accessible 44px controls and reduced motion
+  - No horizontal page overflow at 320px
+
