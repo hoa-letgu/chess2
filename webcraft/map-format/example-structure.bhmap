@@ -1,0 +1,56 @@
+{
+  "format": "blockhaven.bhmap",
+  "formatVersion": 1,
+  "manifest": {
+    "kind": "structure",
+    "title": "Two Blocks",
+    "author": {
+      "name": "BLOCK HAVEN Example"
+    },
+    "license": "CC0-1.0",
+    "namespaces": [
+      "webcraft"
+    ],
+    "privacy": "geometry-only",
+    "size": [
+      2,
+      1,
+      1
+    ]
+  },
+  "palette": [
+    {
+      "block": "webcraft:stone",
+      "metadata": 0,
+      "nativeId": 1
+    },
+    {
+      "block": "webcraft:oak_stairs",
+      "metadata": 2,
+      "nativeId": 100
+    }
+  ],
+  "chunks": [
+    {
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2,
+        1,
+        1
+      ],
+      "compression": "none",
+      "encoding": "base64-u16le",
+      "byteLength": 4,
+      "sha256": "6b1e73a0094b7b812d3b9e22cffb4f8239319847522c4fa103753b6950020f93",
+      "data": "AAABAA=="
+    }
+  ],
+  "checksum": {
+    "algorithm": "sha256-bhcanonical-v1",
+    "value": "1a7c63ccd43153a267764a1066c9a550748bb8782c8d3ae786c0b7882bf53d6a"
+  }
+}

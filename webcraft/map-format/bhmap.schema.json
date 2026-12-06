@@ -1,0 +1,293 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:blockhaven:bhmap:1",
+  "title": "BLOCK HAVEN open map v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "formatVersion",
+    "manifest",
+    "palette",
+    "chunks",
+    "checksum"
+  ],
+  "properties": {
+    "format": {
+      "const": "blockhaven.bhmap"
+    },
+    "formatVersion": {
+      "const": 1
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "title",
+        "author",
+        "license",
+        "namespaces",
+        "privacy"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "structure",
+            "world"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "author": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          }
+        },
+        "license": {
+          "enum": [
+            "CC0-1.0",
+            "CC-BY-4.0",
+            "CC-BY-SA-4.0",
+            "MIT",
+            "Apache-2.0",
+            "LicenseRef-All-Rights-Reserved"
+          ]
+        },
+        "namespaces": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]{0,63}$"
+          }
+        },
+        "privacy": {
+          "const": "geometry-only"
+        },
+        "size": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 512
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "generator": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "revision",
+            "seed"
+          ],
+          "properties": {
+            "id": {
+              "const": "webcraft"
+            },
+            "revision": {
+              "const": "0107e601c3dfc03db509b15ee176b67ce6acee63"
+            },
+            "seed": {
+              "type": "integer",
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          }
+        },
+        "minecraftDataVersion": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10000000
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "structure"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "size"
+            ],
+            "properties": {
+              "generator": false,
+              "size": {}
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "world"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "generator"
+            ],
+            "properties": {
+              "size": false,
+              "generator": {},
+              "minecraftDataVersion": false
+            }
+          }
+        }
+      ]
+    },
+    "palette": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "block",
+          "metadata"
+        ],
+        "properties": {
+          "block": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 512,
+            "pattern": "^[a-z][a-z0-9_.-]{0,63}:[a-z0-9_/.-]+(\\[[a-z0-9_,=.-]+\\])?$"
+          },
+          "metadata": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255
+          },
+          "nativeId": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 65535
+          }
+        }
+      }
+    },
+    "chunks": {
+      "type": "array",
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "origin",
+          "size",
+          "compression",
+          "encoding",
+          "byteLength",
+          "sha256",
+          "data"
+        ],
+        "properties": {
+          "origin": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": -1000000,
+                "maximum": 1000000
+              },
+              {
+                "type": "integer",
+                "minimum": -1000000,
+                "maximum": 1000000
+              },
+              {
+                "type": "integer",
+                "minimum": -1000000,
+                "maximum": 1000000
+              }
+            ],
+            "items": false,
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "size": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 512
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "dimension": {
+            "enum": [
+              "overworld",
+              "nether",
+              "end"
+            ]
+          },
+          "compression": {
+            "enum": [
+              "gzip",
+              "none"
+            ]
+          },
+          "encoding": {
+            "const": "base64-u16le"
+          },
+          "byteLength": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 196608
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "data": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 400000,
+            "pattern": "^[A-Za-z0-9+/]*={0,2}$"
+          }
+        }
+      }
+    },
+    "checksum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "value"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "sha256-bhcanonical-v1"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  },
+  "$comment": "CC0-1.0, BLOCK HAVEN open map specification/schema. Map content licenses are separate."
+}

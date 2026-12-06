@@ -1,0 +1,4 @@
+.mcscreen:has(#bh-pirate-create){width:min(660px,94vw)!important;max-height:90dvh;overflow:auto;flex:0 0 auto}.mcscreen:has(#bh-pirate-create)>.mcbtn{width:100%!important;max-width:100%;box-sizing:border-box}.bh-pirate-download{display:block;text-align:center;text-decoration:none}#bh-pirate-status{color:#ffdd8a;overflow-wrap:anywhere}
+.mcscreen:has(#bh-pirate-create) .mclabel{width:100%;max-width:100%}.mcscreen:has(#bh-pirate-create) select{display:block;width:100%;padding:10px;background:#253e35;color:#fff;font:inherit}
+
+#bh-pirate-build-hint{max-width:400px;margin:8px 0;padding:8px;background:#12392de8;color:#fff;white-space:normal;font:12px/1.5 system-ui}.bh-touch #bh-pirate-build-hint{max-width:90vw}

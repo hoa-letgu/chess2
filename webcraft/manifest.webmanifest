@@ -1,0 +1,6 @@
+{
+  "id":"/blockhaven/", "name":"BLOCK HAVEN", "short_name":"BLOCK HAVEN", "lang":"vi",
+  "start_url":"/blockhaven/", "scope":"/blockhaven/", "display":"standalone", "orientation":"any",
+  "background_color":"#102620", "theme_color":"#102620",
+  "icons":[{"src":"assets/pwa/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/pwa/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"assets/pwa/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]
+}

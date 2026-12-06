@@ -1,0 +1,23 @@
+.bh-import-section { background: #182624e8; padding: 12px; margin-bottom: 12px; text-align: left; }
+.mcscreen:has(.bh-import-section) { flex: 0 0 auto; width: min(660px,94vw); box-sizing: border-box; overflow-x: hidden; }
+.bh-import-section { min-width: 0; overflow-wrap: anywhere; }
+.bh-import-section input:not([type=checkbox]), .bh-import-section select { min-width: 0; box-sizing: border-box; width: 100%; }
+.bh-import-section input:not([type=file]):not([type=checkbox]) { color: #fff; background: #15201e; border: 1px solid #98ac9b; padding: 9px; font: inherit; }
+.bh-import-section a { color: #aee8d5; }
+.bh-import-section .mcbtn, html[lang="vi"] .mcscreen #bh-import-back { width: 100%; max-width: 100%; box-sizing: border-box; }
+html[lang="vi"] .mcscreen:has(.bh-import-section) > .mcbtn { width: 100%; max-width: 100%; box-sizing: border-box; }
+.bh-import-section h3 { font-size: 16px; margin: 8px 0; }
+.bh-import-section p, #bh-map-detail li { font-size: 13px; line-height: 1.5; }
+.bh-import-section label { display: block; margin: 8px 0; }
+.bh-import-section select, .bh-import-section input[type=file] { max-width: 100%; width: 100%; box-sizing: border-box; margin: 6px 0; }
+.bh-import-section select, #bh-import-preview select, .bh-import-coords input { color: #fff; background: #15201e; border: 1px solid #98ac9b; padding: 7px; }
+.bh-import-coords { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.bh-import-coords label { display: flex; flex-direction: column; }
+.bh-import-coords input { box-sizing: border-box; min-width: 0; width: 100%; }
+#bh-map-detail ul { max-height: 160px; overflow-y: auto; overflow-wrap: anywhere; padding-left: 22px; }
+#bh-import-message { color: #ffe5a0; background: #10231fe8; padding: 8px 12px; max-width: 640px; font: 13px/1.5 "Segoe UI",sans-serif; }
+#bh-import-preview { position: fixed; z-index: 35; top: 10px; right: 10px; width: 320px; max-width: calc(100vw - 20px); max-height: calc(100vh - 30px); box-sizing: border-box; overflow-y: auto; background: #142a24f2; border: 1px solid #8acda8; padding: 12px; color: #fff; font: 13px/1.5 "Segoe UI",sans-serif; }
+#bh-import-preview label { display: block; margin: 8px 0; }
+#bh-import-preview .mcbtn { width: 100%; }
+#bh-import-preview h3 { margin-top: 0; }
+@media(max-width:680px) { .bh-import-section { padding: 8px; } #bh-import-preview { width: 290px; } }

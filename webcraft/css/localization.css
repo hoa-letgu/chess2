@@ -1,0 +1,29 @@
+/* Vietnamese labels need more room than the original compact Chinese UI. */
+html[lang="vi"] .mcscreen { width: 660px; }
+html[lang="vi"] .mcrow { width: 640px; }
+html[lang="vi"] .mcbtn { min-height: 44px; height: auto; padding: 8px 12px; line-height: 1.35; font-size: 15px; max-width: 100%; }
+html[lang="vi"] .mcbtn.half { min-width: 0; }
+html[lang="vi"] .mcslider { height: 44px; min-width: 0; }
+html[lang="vi"] .mcslider span { padding: 0 6px; line-height: 1.2; }
+html[lang="vi"] .mcscreen > .mcbtn { width: 640px; }
+html[lang="vi"] .mclabel { width: 640px; }
+html[lang="vi"] .mclabel input { box-sizing: border-box; }
+html[lang="vi"] .keylist div { gap: 12px; }
+html[lang="vi"] .keylist kbd { flex-shrink: 0; }
+html[lang="vi"] #tooltip { max-width: calc(100vw - 40px); white-space: pre-line; }
+@media (max-width: 680px) {
+  html[lang="vi"] .logo { font-size: clamp(32px, 9vw, 58px); letter-spacing: 0; }
+  html[lang="vi"] .title { max-width: 94vw; }
+  html[lang="vi"] .titlebtns { width: 94vw; }
+  html[lang="vi"] .titlebtns > .mcbtn { width: 100%; }
+  html[lang="vi"] .mcbtn { font-size: 13px; }
+  html[lang="vi"] .mcslider span { font-size: 12px; }
+  html[lang="vi"] .keylist { grid-template-columns: 1fr; }
+  html[lang="vi"] .splash { font-size: 13px; left: 40px; top: -48px; }
+  html[lang="vi"] .ver, html[lang="vi"] .copy { position: static; font-size: 10px; margin-top: 8px; }
+}
+
+#bh-save-status { position: fixed; bottom: 6px; left: 8px; max-width: min(480px, 92vw); color: #fff; background: #132b22de; font: 12px/1.4 "Segoe UI", sans-serif; padding: 4px 8px; z-index: 30; pointer-events: none; }
+#bh-save-status:empty { display: none; }
+#menu:has(#bh-storage-notice) { flex-direction: column; }
+#bh-storage-notice { max-width: 640px; padding: 8px 16px; color: #ffe6a0; background: #241a15ed; }

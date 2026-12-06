@@ -1,0 +1,19 @@
+#bh-performance{position:fixed;right:8px;top:160px;z-index:35;white-space:pre-line;padding:8px;background:#071e24e8;color:#c8ffe7;font:12px/1.5 monospace;pointer-events:none;max-width:92vw}
+.mcscreen:has(#bh-quality){width:min(660px,94vw)!important;flex:0 0 auto;overflow:auto;max-height:92dvh}
+.mcscreen:has(#bh-quality) .mclabel,.mcscreen:has(#bh-quality)>.mcbtn{width:100%!important;max-width:100%;box-sizing:border-box}.mcscreen:has(#bh-quality) select{display:block;width:100%;padding:10px;background:#23332f;color:white;font:inherit}.bh-check{display:block;padding:10px;text-align:left}
+#bh-touch-controls{position:fixed;inset:0;z-index:30;pointer-events:none;touch-action:none;user-select:none}#bh-touch-controls[hidden],#bh-touch-close[hidden],#bh-performance[hidden]{display:none}
+#bh-touch-controls button,#bh-touch-close{min-height:44px;background:#102a38cf;color:#fff;border:1px solid #9fced0;border-radius:12px;padding:9px;font:600 12px system-ui;pointer-events:auto;touch-action:none;-webkit-tap-highlight-color:transparent}
+.bh-touch-top{position:absolute;top:max(8px,env(safe-area-inset-top));left:8px;display:flex;gap:5px}.bh-touch-actions{position:absolute;right:max(10px,env(safe-area-inset-right));bottom:90px;display:grid;grid-template-columns:repeat(2,minmax(64px,1fr));gap:7px}
+#bh-stick{position:absolute;left:max(18px,env(safe-area-inset-left));bottom:92px;width:116px;height:116px;border:2px solid #b6e0db8a;border-radius:50%;background:#102a385a;pointer-events:auto;display:grid;place-items:center;touch-action:none}#bh-stick i{width:48px;height:48px;background:#dbfff899;border-radius:50%;pointer-events:none}
+#bh-touch-close{position:fixed;z-index:101;top:max(8px,env(safe-area-inset-top));right:10px}body.bh-touch #game canvas{touch-action:none}body.bh-touch #hotbar{pointer-events:auto;touch-action:none}body.bh-touch #bottom{width:360px;max-width:96vw;bottom:max(10px,env(safe-area-inset-bottom));zoom:1}body.bh-touch #hotbar .slot{width:calc((min(360px,96vw) - 4px)/9);height:40px;flex-shrink:0}body.bh-touch #hotbar .slot.sel{width:calc((min(360px,96vw) - 4px)/9 + 4px)}body.bh-touch #hotbar .slot img{max-width:85%;height:auto}body.bh-touch #bhmp-hud{top:62px;max-width:65vw}body.bh-touch #bh-save-status{bottom:60px;max-width:90vw;font-size:10px}body.bh-touch #minimap{transform:scale(.7);transform-origin:top right}body.bh-touch #screen .inv{max-width:95vw;overflow:auto;max-height:85dvh}
+@media(max-height:500px){#bh-stick{width:92px;height:92px;bottom:62px}.bh-touch-actions{bottom:62px}#bh-touch-controls button{min-height:40px;padding:6px}.bh-touch-top{left:120px}#bh-performance{top:58px;right:8px;font-size:10px}}
+body.bh-touch #chatlog{font-size:11px;bottom:220px;max-height:90px;overflow:hidden;max-width:48vw;pointer-events:none}
+body.bh-touch #screen .creative{max-width:96vw;max-height:88dvh;overflow:auto;zoom:1}
+body.bh-touch #screen .cpanel{width:min(370px,94vw);padding:8px}
+body.bh-touch #screen .grid9{width:100%;grid-template-columns:repeat(9,minmax(0,1fr))}
+body.bh-touch #screen .grid9 .slot{width:100%;height:36px;min-width:0}
+body.bh-touch #screen .grid9 .slot img{width:min(28px,90%);height:auto}
+body.bh-touch #screen .ctabs{max-width:94vw;overflow-x:auto;flex-shrink:0}
+body.bh-touch #screen .ctab{flex-shrink:0}
+
+.bh-touch-top{max-width:96vw;flex-wrap:wrap;padding-right:6px}.bh-touch-actions{bottom:85px;grid-template-columns:repeat(2,minmax(64px,1fr));max-width:48vw}#bigmapcv{touch-action:none}@media(max-height:500px){.bh-touch-actions{grid-template-columns:repeat(3,minmax(58px,1fr));max-width:52vw;bottom:60px}}
